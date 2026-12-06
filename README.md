@@ -21,11 +21,11 @@ The paper evaluates three tasks: 🍋 **lemon into a ring**, 🟥 **red block in
 
 | Evaluation | Training replay | Single-view Marker | Ego2Multi |
 | --- | --- | ---: | ---: |
-| Simulation · Setting 1 · Fig. 3 | Standalone gripper replay, then transfer to four simulated arms | 8.1% | **76.6%** |
-| Simulation · Setting 2 · Fig. 5 | Joint training on replay from four simulated robot embodiments | 13.8% | **84.2%** |
+| Simulation · Zero-shot cross-embodiment transfer (Fig. 3) | Standalone gripper replay, then transfer to four simulated arms | 8.1% | **76.6%** |
+| Simulation · Mixed-embodiment co-training (Fig. 5) | Joint training on replay from four simulated robot embodiments | 13.8% | **84.2%** |
 | Physical xArm and ARX R5 · Fig. 4 | Standalone gripper replay, then transfer to physical robots | 14.2% | **70.8%** |
 
-Both simulation settings evaluate xArm7, Franka Panda, UR5e, and ARX R5. The bundled Setting 2 summary covers **14,400** closed-loop trials across three tasks, four robots, three policy variants, and four test conditions. The paper reports **76.7%** overall on the physical robots across clear and occluded views. [Setting 2 success rates (CSV)](results/setting2_success_rates.csv)
+Both simulation experiments evaluate xArm7, Franka Panda, UR5e, and ARX R5. The bundled co-training results table covers **14,400** closed-loop trials across three tasks, four robots, three policy variants, and four test conditions. The paper reports **76.7%** overall on the physical robots across clear and occluded views. [Mixed-embodiment co-training results (CSV)](results/setting2_success_rates.csv)
 
 ## Quick start
 
@@ -69,7 +69,7 @@ python -m ego2multi doctor --workflow sim-eval --task lemon --strict \
   --sim-python /path/to/sim/bin/python
 ```
 
-The preflight flags configure the checks. The workflow scripts resolve their own runtime paths and verify artifacts during execution. [Setting 2 training and evaluation](docs/workflows/setting2.md) · [Hybrid-view training](docs/workflows/hybrid/README.md) · [Setting 1 source](engine/experiments/setting1/)
+The preflight flags configure the checks. The workflow scripts resolve their own runtime paths and verify artifacts during execution. [Mixed-embodiment co-training guide](docs/workflows/setting2.md) · [Hybrid-view training](docs/workflows/hybrid/README.md) · [Zero-shot cross-embodiment transfer scripts](engine/experiments/setting1/)
 
 ## Camera hardware
 
@@ -83,7 +83,7 @@ The hardware guide covers the adjustable head mount, printable parts, and assemb
 | [`engine/`](engine/README.md) | Task implementations, experiment scripts, shared code, models and scene assets |
 | [`docs/`](docs/) | Workflow guides, dependency snapshots, and provenance |
 | [`hardware/`](hardware/) | CAD generators, geometry reports, and assembly guides |
-| [`results/`](results/) | Setting 2 success rates |
+| [`results/`](results/) | Mixed-embodiment co-training results |
 | [`tests/`](tests/) | CLI and workspace setup regression tests |
 
 Run the tests with `python -m unittest discover -s tests -v`.

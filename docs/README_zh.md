@@ -19,6 +19,6 @@ python -m ego2multi doctor
 
 ## 复现与结果
 
-发布版源码按任务归类。运行依赖原目录的实验时，使用 `python -m ego2multi workspace /opt/ego2multi/workspace` 在 Linux 上创建历史布局，再按流程补齐外部文件。[Setting 2](workflows/setting2.md) · [混合视角训练](workflows/hybrid/README.md) · [来源与校验](provenance/README.md)
+发布版源码按任务归类。运行依赖原目录的实验时，使用 `python -m ego2multi workspace /opt/ego2multi/workspace` 在 Linux 上创建历史布局，再按流程补齐外部文件。[多本体联合训练](workflows/setting2.md) · [混合视角训练](workflows/hybrid/README.md) · [来源与校验](provenance/README.md)
 
-本仓库附带三任务、四种机器人、四种相机条件下共 14,400 次 Setting 2 仿真试验的成功率汇总。[成功率表](../results/setting2_success_rates.csv)
+本仓库附带三任务、四种机器人、四种相机条件下共 14,400 次多本体联合训练仿真评估的成功率汇总。[成功率表](../results/setting2_success_rates.csv)

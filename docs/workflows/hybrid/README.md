@@ -9,4 +9,4 @@
 
 发布版按任务组织源码和训练记录。[Lemon 源码](../../../engine/shared/humanego_core/preours/two_head_marker_ict/) · [红块源码](../../../engine/tasks/red/flow_matching/hybrid_2000/) · [历史训练配置、数据划分和验证记录](metadata/)
 
-复跑依赖原始录制、标定和动作数据，以及匹配的渲染、LaMa 和训练环境。通过 `python -m ego2multi workspace /opt/ego2multi/workspace` 恢复实验脚本所引用的历史目录，再根据任务配置运行。[路径映射](../../../engine/workspace-layout.json) · [Setting 2 仿真流程](../setting2.md)
+复跑依赖原始录制、标定和动作数据，以及匹配的渲染、LaMa 和训练环境。通过 `python -m ego2multi workspace /opt/ego2multi/workspace` 恢复实验脚本所引用的历史目录，再根据任务配置运行。[路径映射](../../../engine/workspace-layout.json) · [多本体联合训练流程](../setting2.md)

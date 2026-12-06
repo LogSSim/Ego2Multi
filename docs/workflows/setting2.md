@@ -1,4 +1,4 @@
-# Setting 2 仿真训练与测试
+# 多本体联合训练与仿真评估
 
 实验源码位于 [`engine/experiments/setting2/`](../../engine/experiments/setting2/)。历史脚本从 `/opt/ego2multi/workspace` 下的 `code/`、`data/` 和 `others/` 读取源码及实验文件。发布目录与历史目录的对照记录在 [路径映射](../../engine/workspace-layout.json)。
 
@@ -9,7 +9,7 @@
 | Stack Blocks 的数据准备和评估 | `stack/scripts-v1/prepare_stack_setting2_arx.py`、`eval_setting2_stack.py` |
 | 统一调度、训练与核验 | `scripts/run_setting2_arx_campaign.py`、`train_setting2_arx.py`、`audit_setting2_arx.py` |
 
-数据生成在三个任务中分别启动。总调度等待对应的 Marker 数据清单，再安排校验、HumanEgo 打包、训练和并行评估。柠檬的 Setting 1 近目标平滑是另一个已保留的处理入口。
+数据生成在三个任务中分别启动。总调度等待对应的 Marker 数据清单，再安排校验、HumanEgo 打包、训练和并行评估。柠檬任务的独立夹爪回放另有近目标平滑入口。
 
 仿真和训练使用各自的 Python 环境。仍需提供原始录制和训练 HDF5、六份正式检查点、红块和叠块的 `.mjb` 场景，以及核验历史结果用的原始试验记录。`python3 -m ego2multi doctor` 支持指定候选数据、结果和解释器位置，适合在启动前检查文件。
 

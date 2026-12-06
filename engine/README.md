@@ -3,7 +3,7 @@
 | Directory | Contents |
 | --- | --- |
 | [`tasks/`](tasks/) | Task-specific recording preparation, geometry, replay and policy scripts |
-| [`experiments/`](experiments/) | Paired training stages, Setting 1 and Setting 2, and earlier experiments |
+| [`experiments/`](experiments/) | Paired training stages, zero-shot cross-embodiment transfer, mixed-embodiment co-training, and earlier experiments |
 | [`shared/`](shared/) | Demonstration processing, trajectory optimization, shared HumanEgo-derived code and utilities |
 | [`assets/`](assets/) | Robot models and meshes used for simulation |
 | [`reference_data/`](reference_data/) | Bundled configurations, calibration, manifests and reference replay records |
