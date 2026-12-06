@@ -1,0 +1,95 @@
+<h1 align="center">📹 Ego2Multi</h1>
+
+<p align="center"><strong>Zero-Shot Transfer from Human Egocentric Demonstrations<br>to Multi-View Robot Manipulation</strong></p>
+
+<p align="center">
+  <a href="#quick-start"><img alt="Quick start" src="docs/assets/badge-quick-start.png" height="32"></a>
+  <a href="#benchmarks"><img alt="Benchmarks" src="docs/assets/badge-benchmarks.png" height="32"></a>
+  <a href="hardware/README.md"><img alt="Camera mount hardware" src="docs/assets/badge-hardware.png" height="32"></a>
+  <a href="docs/README_zh.md"><img alt="Chinese documentation" src="docs/assets/badge-zh.png" height="32"></a>
+</p>
+
+<p align="center">
+  <img src="docs/assets/ego2multi-overview.png" width="960" alt="Ego2Multi overview. A head-mounted camera records a human demonstration, MuJoCo replays it to generate a synchronized side view, and a robot executes the policy with fixed front and side cameras.">
+</p>
+
+**Ego2Multi trains multi-view robot policies from human demonstrations recorded with a single head-mounted RGB-D camera.** It maps 3D trajectories and gripper actions into a shared tabletop marker frame, then replays them in MuJoCo to render calibrated side views. A dual-view flow-matching policy learns from synchronized observations with shared action labels. Arm inpainting and a virtual-gripper overlay give the policy a consistent visual representation across human, simulated, and robot views.
+
+## Benchmarks
+
+The paper evaluates three tasks: 🍋 **lemon into a ring**, 🟥 **red block into a bowl**, and 🧱 **block stacking**. These results use the paper's hardest front-view occlusion condition in simulation and its physical occlusion condition on real robots.
+
+| Evaluation | Training replay | Single-view Marker | Ego2Multi |
+| --- | --- | ---: | ---: |
+| Simulation · Setting 1 · Fig. 3 | Standalone gripper replay, then transfer to four simulated arms | 8.1% | **76.6%** |
+| Simulation · Setting 2 · Fig. 5 | Joint training on replay from four simulated robot embodiments | 13.8% | **84.2%** |
+| Physical xArm and ARX R5 · Fig. 4 | Standalone gripper replay, then transfer to physical robots | 14.2% | **70.8%** |
+
+Both simulation settings evaluate xArm7, Franka Panda, UR5e, and ARX R5. The bundled Setting 2 summary covers **14,400** closed-loop trials across three tasks, four robots, three policy variants, and four test conditions. The paper reports **76.7%** overall on the physical robots across clear and occluded views. [Setting 2 success rates (CSV)](results/setting2_success_rates.csv)
+
+## Quick start
+
+Run the workflow browser from the repository root with **Python 3.10+**. It uses the standard library.
+
+```bash
+python -m ego2multi list
+python -m ego2multi plan sim-data --task lemon
+python -m ego2multi plan hybrid-train --task red
+python -m ego2multi doctor
+```
+
+`list` shows the workflows and supported tasks. `plan` locates the experiment scripts. `doctor` checks the availability of their sources and external inputs. Run the workflow scripts for actual training and evaluation.
+
+| Stage | CLI entry |
+| --- | --- |
+| Demonstration preprocessing and trajectory fitting | `plan preprocess`, `plan trajectory` |
+| MuJoCo scene reconstruction and replay rendering | `plan scene`, `plan sim-data` |
+| Simulation policy training and evaluation | `plan sim-train`, `plan sim-eval` |
+| Recorded head view with simulated right view | `plan hybrid-train` |
+
+Add `--task lemon`, `--task red`, or `--task stack` where supported. Hybrid-view recipes cover Lemon and Red. [Workflow index](docs/workflows/README.md)
+
+## Reproduce experiments
+
+1. **Prepare the runtimes.** The archived runs used separate Linux environments for simulation and training. The simulation environment used Python 3.11.13 and PyTorch 2.2.0+cu121. The training environment used Python 3.12.11 and PyTorch 2.8.0+cu128. The environment notes record installed versions and task-specific import paths. [Runtime snapshots](docs/environment/README.md)
+2. **Create the experiment workspace.** The command below copies bundled engine files into the historical layout expected by the experiment scripts. Use a fresh destination with a writable parent directory.
+
+   ```bash
+   python -m ego2multi workspace /opt/ego2multi/workspace
+   ```
+
+3. **Supply external artifacts.** Depending on the workflow, provide the original recordings and calibration, packed HDF5 episodes, checkpoints, compiled MuJoCo scenes, and matching runtime dependencies. Rechecking the historical results also requires the original experiment receipts. [Artifact provenance](docs/provenance/README.md)
+
+To check a specific experiment before launch, point `doctor` to your actual external paths.
+
+```bash
+python -m ego2multi doctor --workflow sim-eval --task lemon --strict \
+  --data-root /path/to/data/humanego \
+  --output-root /path/to/others/humanego \
+  --sim-python /path/to/sim/bin/python
+```
+
+The preflight flags configure the checks. The workflow scripts resolve their own runtime paths and verify artifacts during execution. [Setting 2 training and evaluation](docs/workflows/setting2.md) · [Hybrid-view training](docs/workflows/hybrid/README.md) · [Setting 1 source](engine/experiments/setting1/)
+
+## Camera hardware
+
+The hardware guide covers the adjustable head mount, printable parts, and assembly for ZED Mini and RealSense D435. The repository includes generator scripts, design parameters, and previews. Printable meshes are distributed in a separate optional archive. [Camera mount guide](hardware/README.md)
+
+## Repository map
+
+| Path | Contents |
+| --- | --- |
+| [`ego2multi/`](ego2multi/) | Workflow browser, preflight checks, and experiment workspace setup |
+| [`engine/`](engine/README.md) | Task implementations, experiment scripts, shared code, models and scene assets |
+| [`docs/`](docs/) | Workflow guides, dependency snapshots, and provenance |
+| [`hardware/`](hardware/) | CAD generators, geometry reports, and assembly guides |
+| [`results/`](results/) | Setting 2 success rates |
+| [`tests/`](tests/) | CLI and workspace setup regression tests |
+
+Run the tests with `python -m unittest discover -s tests -v`.
+
+## Acknowledgments
+
+Ego2Multi builds on HumanEgo's visual representation and policy pipeline, uses MuJoCo for replay and simulation, and uses LaMa for arm inpainting. [HumanEgo](https://github.com/TX-Leo/HumanEgo) · [MuJoCo](https://github.com/google-deepmind/mujoco) · [LaMa](https://github.com/advimman/lama)
+
+Bundled third-party code and assets retain their component licenses. The bundled HumanEgo code carries the PolyForm Noncommercial 1.0.0 license. [HumanEgo license](engine/shared/humanego_core/LICENSE)

@@ -1,0 +1,4 @@
+interface:
+  display_name: "new_skill_1118"
+  short_description: "双目中点与 HaWoR 捏取姿态、限改 2 cm 的 XYZ 平滑及夹爪点云复核"
+  default_prompt: "使用 $new_skill_1118，先核验数据，再按双目中点＋HaWoR 捏取方向生成 ours 动作、去手夹爪图像和点云可视化。"

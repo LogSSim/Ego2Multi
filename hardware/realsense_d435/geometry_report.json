@@ -1,0 +1,362 @@
+{
+  "base": "zed_mini/head_base.stl",
+  "camera_nominal_screw_insertion_mm": 2.3,
+  "side_plug_envelope_description": "Symmetric straight plug space at both ends; not a cable bend check.",
+  "hardware": [
+    {
+      "pitch_degrees": 0,
+      "m6_hardware_to_cradle_mm": 0.0,
+      "m6_tool_to_cradle_mm": 1.5999999999999996,
+      "m6_tool_and_hardware_to_camera_mm": 13.509824865342527,
+      "m3_hardware_to_cradle_mm": -0.0,
+      "m3_tool_to_cradle_mm": 2.299999999999998,
+      "m3_tool_and_hardware_to_base_mm": 2.0
+    },
+    {
+      "pitch_degrees": 15,
+      "m6_hardware_to_cradle_mm": 0.0,
+      "m6_tool_to_cradle_mm": 1.5999999999999996,
+      "m6_tool_and_hardware_to_camera_mm": 13.509824865342527,
+      "m3_hardware_to_cradle_mm": -0.0,
+      "m3_tool_to_cradle_mm": 2.299999999999998,
+      "m3_tool_and_hardware_to_base_mm": 10.570836634897717
+    },
+    {
+      "pitch_degrees": 30,
+      "m6_hardware_to_cradle_mm": 0.0,
+      "m6_tool_to_cradle_mm": 1.5999999999999996,
+      "m6_tool_and_hardware_to_camera_mm": 13.509824865342523,
+      "m3_hardware_to_cradle_mm": -0.0,
+      "m3_tool_to_cradle_mm": 2.299999999999998,
+      "m3_tool_and_hardware_to_base_mm": 17.50936454286819
+    },
+    {
+      "pitch_degrees": 45,
+      "m6_hardware_to_cradle_mm": 0.0,
+      "m6_tool_to_cradle_mm": 1.5999999999999996,
+      "m6_tool_and_hardware_to_camera_mm": 13.509824865342527,
+      "m3_hardware_to_cradle_mm": -0.0,
+      "m3_tool_to_cradle_mm": 2.299999999999998,
+      "m3_tool_and_hardware_to_base_mm": 17.50936454286819
+    }
+  ],
+  "assembly": {
+    "camera_to_cradle_mm": 1.6479492188636868e-06,
+    "side_plug_envelopes_to_cradle_mm": 14.0,
+    "locked": [
+      {
+        "pitch_degrees": 0,
+        "parts_mm": -0.02949733017323586,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 36.98316089122126
+      },
+      {
+        "pitch_degrees": 15,
+        "parts_mm": -0.02949733017323586,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 36.98316089122126
+      },
+      {
+        "pitch_degrees": 30,
+        "parts_mm": -0.029497330173236858,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 36.98316089122126
+      },
+      {
+        "pitch_degrees": 45,
+        "parts_mm": -0.029497330173236858,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 36.98316089122126
+      }
+    ],
+    "released": [
+      {
+        "pitch_degrees": 0,
+        "parts_mm": 1.970502669826764,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 1,
+        "parts_mm": 1.8673339450400264,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 2,
+        "parts_mm": 1.683333945040027,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 3,
+        "parts_mm": 1.5868279430690886,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 4,
+        "parts_mm": 1.4090406220979756,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 5,
+        "parts_mm": 1.2405648209285431,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 6,
+        "parts_mm": 1.0614869627035846,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 7,
+        "parts_mm": 0.879991867789057,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 8,
+        "parts_mm": 0.8799964550447386,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 9,
+        "parts_mm": 1.0543333260381824,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 10,
+        "parts_mm": 1.238333326038183,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 11,
+        "parts_mm": 1.4175708868221,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 12,
+        "parts_mm": 1.6015708868220941,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 13,
+        "parts_mm": 1.7049774634082213,
+        "camera_to_base_mm": 4.347157413945858,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 14,
+        "parts_mm": 1.8889774634082266,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 15,
+        "parts_mm": 1.970502669826764,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 16,
+        "parts_mm": 1.8673339450400264,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 17,
+        "parts_mm": 1.683333945040032,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 18,
+        "parts_mm": 1.586827943069088,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 19,
+        "parts_mm": 1.4090406220979794,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 20,
+        "parts_mm": 1.2405648209285456,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 21,
+        "parts_mm": 1.0614869627035846,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 22,
+        "parts_mm": 0.8799918677890558,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 23,
+        "parts_mm": 0.8799964550447348,
+        "camera_to_base_mm": 4.347157413945858,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 24,
+        "parts_mm": 1.0543333260381824,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 25,
+        "parts_mm": 1.2383333260381844,
+        "camera_to_base_mm": 4.347157413945858,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 26,
+        "parts_mm": 1.4175708868220949,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 27,
+        "parts_mm": 1.601570886822099,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 28,
+        "parts_mm": 1.7049774634082262,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 29,
+        "parts_mm": 1.888977463408228,
+        "camera_to_base_mm": 4.3471574139458475,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 30,
+        "parts_mm": 1.9705026698267631,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 31,
+        "parts_mm": 1.8673339450400288,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 32,
+        "parts_mm": 1.6833339450400246,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 33,
+        "parts_mm": 1.5868279430690888,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 34,
+        "parts_mm": 1.409040622097972,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 35,
+        "parts_mm": 1.240564820928539,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 36,
+        "parts_mm": 1.0614869627035846,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 37,
+        "parts_mm": 0.8799918677890534,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 38,
+        "parts_mm": 0.8799964550447386,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 39,
+        "parts_mm": 1.0543333260381824,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 40,
+        "parts_mm": 1.2383333260381844,
+        "camera_to_base_mm": 4.3471574139458475,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 41,
+        "parts_mm": 1.4175708868220975,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 42,
+        "parts_mm": 1.601570886822099,
+        "camera_to_base_mm": 4.347157413945855,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 43,
+        "parts_mm": 1.7049774634082262,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 44,
+        "parts_mm": 1.8889774634082255,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      },
+      {
+        "pitch_degrees": 45,
+        "parts_mm": 1.9705026698267631,
+        "camera_to_base_mm": 4.347157413945851,
+        "side_plug_envelopes_to_base_mm": 35.038377945347385
+      }
+    ]
+  },
+  "stl": {
+    "watertight": true,
+    "components": 1,
+    "triangles": 204996,
+    "print_dimensions_mm": [
+      51.0,
+      30.0,
+      60.0
+    ],
+    "volume_cm3": 10.777495146373234
+  }
+}

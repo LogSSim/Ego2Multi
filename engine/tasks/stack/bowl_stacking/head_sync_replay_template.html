@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>叠碗回放 · HEAD 同视角对照</title>
+<style>
+  :root { color-scheme: dark; background:#09111c; color:#edf5ff; font:14px/1.5 system-ui,sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; }
+  main { width:min(100%,1340px); margin:auto; padding:22px 24px 36px; }
+  h1 { margin:0 0 2px; font-size:25px; font-weight:640; }
+  h2 { font-size:15px; margin:0; color:#dcecff; font-weight:600; }
+  p { margin:0; }
+  .muted { color:#adbed5; }
+  .nav { display:flex; gap:10px 18px; flex-wrap:wrap; align-items:center; margin:18px 0 12px; }
+  label { display:flex; gap:8px; align-items:center; }
+  select,button { border:1px solid #3c5673; border-radius:6px; font:inherit; color:#edf5ff;
+                   background:#182a3e; padding:5px 9px; min-height:34px; }
+  select { max-width: min(100%,285px); }
+  button:not(:disabled):hover { background:#284159; cursor:pointer; }
+  button:focus-visible,select:focus-visible,input:focus-visible { outline:2px solid #8ae5cb; outline-offset:2px; }
+  button:disabled { opacity:.48; }
+  .controls { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:10px 0 15px; }
+  #seek { flex:1; min-width:120px; accent-color:#7fe0c3; }
+  #framePosition { min-width:139px; text-align:right; font-variant-numeric:tabular-nums; }
+  .views { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .view { background:#122033; border:1px solid #2c425b; border-radius:8px; overflow:hidden; min-width:0; }
+  .view h2 { padding:8px 12px; }
+  .simulated h2 { color:#97edd3; }
+  canvas { background:#0a1420; display:block; width:100%; height:auto; aspect-ratio:16/9; }
+  .meta { background:#122033; border:1px solid #2c425b; padding:11px 12px; border-radius:8px; margin-top:12px; }
+  #error { color:#ffb4a9; margin:4px 0; }
+  #error:empty { display:none; }
+  #marker { margin-top:2px; font-size:12px; }
+  @media(max-width:740px) {
+    main { padding:13px; }
+    .views { grid-template-columns:1fr; }
+    h1 { font-size:21px; }
+    #framePosition { min-width:0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>叠碗回放 · HEAD 同视角对照</h1>
+  <p class="muted">下碗固定 · 手掌跟随姿态 · 50 段中 20 段稳定叠碗</p>
+  <nav class="nav" aria-label="选择回放片段和动作时刻">
+    <label>片段 <select id="episode"></select></label>
+    <div>
+      <button id="closeFrame">闭爪</button>
+      <button id="liftFrame">起抬</button>
+      <button id="openFrame">松爪</button>
+      <button id="lastFrame">末帧</button>
+    </div>
+  </nav>
+  <div class="controls">
+    <button id="previous" aria-label="上一帧">◀</button>
+    <button id="play">播放</button>
+    <button id="next" aria-label="下一帧">▶</button>
+    <label>速度
+      <select id="speed"><option value="1">1×</option><option value=".5">0.5×</option><option value=".25">0.25×</option></select>
+    </label>
+    <input type="range" id="seek" min="0" max="0" aria-label="查看采集源帧">
+    <span id="framePosition"></span>
+  </div>
+  <p id="error" role="alert"></p>
+  <section class="views" aria-label="真实和仿真画面对照">
+    <div class="view"><h2>真实 HEAD 左目</h2><canvas id="real" width="640" height="360"></canvas></div>
+    <div class="view simulated"><h2>MuJoCo · 同一 HEAD 相机位姿</h2><canvas id="simulation" width="640" height="360"></canvas></div>
+  </section>
+  <div class="meta">
+    <p id="frameDetails" aria-live="polite"></p>
+    <p id="marker" class="muted"></p>
+  </div>
+</main>
+<script id="recordings" type="application/json">HEAD_REPLAY_REVIEW_DATA</script>
+<script>
+(() => {
+  'use strict';
+  const get = id => document.getElementById(id);
+  const embedded = get('recordings');
+  const episodes = JSON.parse(embedded.textContent);
+  embedded.remove();
+  const contexts = ['real','simulation'].map(id => get(id).getContext('2d'));
+  let active = episodes[0];
+  let row = 0;
+  let currentRequest = 0;
+  let playing = false;
+  let run = 0;
+
+  for (const episode of episodes) {
+    const suffix = episode.full ? '逐帧' : '关键帧';
+    get('episode').add(new Option(`${episode.id} · ${episode.label} · ${suffix}`,episode.id));
+  }
+
+  async function show(index) {
+    const request = ++currentRequest;
+    row = Math.max(0,Math.min(index,active.frames.length-1));
+    get('seek').value = row;
+    const data = active.frames[row];
+    const src = new Image();
+    src.src = data.image;
+    try {
+      await src.decode();
+      if (request !== currentRequest) return;
+      const half = src.naturalWidth / 2;
+      for (const [side, drawing] of contexts.entries()) {
+        drawing.drawImage(src,half*side,0,half,src.naturalHeight,0,0,drawing.canvas.width,drawing.canvas.height);
+      }
+      const count = active.full ? '' : ` · 关键帧 ${row+1}/${active.frames.length}`;
+      get('framePosition').textContent = `源帧 ${data.i} / ${active.source_frames-1}${count}`;
+      const jaw = data.closed ? '闭合' : '打开';
+      get('frameDetails').textContent = `${active.id} · ${data.time_s.toFixed(3)} s · 开合指令 ${jaw} · 模拟上碗抬升 ${data.lift_mm.toFixed(1)} mm · 整段${active.label}`;
+      const discrepancies = Object.entries(data.tag_center_error_px)
+        .map(([id,pixels]) => `marker ${id} ${pixels.toFixed(1)} px`);
+      get('marker').textContent = discrepancies.length
+        ? `两幅画面共视的桌面标记中心差（320 × 180 像素） · ${discrepancies.join(' · ')}` : '';
+      get('previous').disabled = row === 0;
+      get('next').disabled = row === active.frames.length - 1;
+      get('error').textContent = '';
+    } catch (error) {
+      if (request !== currentRequest) return;
+      stop();
+      get('error').textContent = `画面读取失败 · ${error.message}`;
+    }
+  }
+
+  function stop() {
+    playing = false;
+    run++;
+    get('play').textContent = '播放';
+  }
+  function jump(frame) {
+    stop();
+    const found = active.frames.findIndex(value => value.i === frame);
+    if (found >= 0) show(found);
+  }
+  async function playback(token) {
+    if (token !== run || !playing) return;
+    if (row >= active.frames.length-1) { stop(); return; }
+    const dt = (active.frames[row+1].time_s-active.frames[row].time_s)*1000;
+    const duration = dt / Number(get('speed').value);
+    const start = performance.now();
+    await show(row+1);
+    if (token === run && playing) {
+      setTimeout(() => playback(token),Math.max(0,duration-(performance.now()-start)));
+    }
+  }
+  function play() {
+    if (!active.full) return;
+    if (playing) { stop(); return; }
+    if (row >= active.frames.length-1) row = -1;
+    playing = true;
+    get('play').textContent = '暂停';
+    if (row < 0) {
+      const token = ++run;
+      show(0).then(() => playback(token));
+    } else {
+      playback(++run);
+    }
+  }
+  function select(id) {
+    stop();
+    active = episodes.find(value => value.id === id);
+    get('seek').max = active.frames.length-1;
+    get('play').disabled = !active.full;
+    get('speed').disabled = !active.full;
+    get('liftFrame').textContent = active.lifted ? '起抬' : '最高处';
+    jump(active.focus);
+  }
+
+  get('episode').onchange = event => select(event.target.value);
+  get('closeFrame').onclick = () => jump(active.markers.close);
+  get('liftFrame').onclick = () => jump(active.markers.lift);
+  get('openFrame').onclick = () => jump(active.markers.open);
+  get('lastFrame').onclick = () => jump(active.markers.end);
+  get('previous').onclick = () => { stop(); show(row-1); };
+  get('next').onclick = () => { stop(); show(row+1); };
+  get('play').onclick = play;
+  get('seek').oninput = event => { stop(); show(Number(event.target.value)); };
+  window.addEventListener('keydown', event => {
+    if (['INPUT','SELECT','BUTTON'].includes(document.activeElement.tagName)) return;
+    if (event.key === 'ArrowLeft') get('previous').click();
+    if (event.key === 'ArrowRight') get('next').click();
+    if (event.code === 'Space') { event.preventDefault(); play(); }
+  });
+  select(active.id);
+})();
+</script>
+</body>
+</html>

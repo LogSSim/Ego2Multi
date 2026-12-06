@@ -1,0 +1,15 @@
+{
+  "task": "paired",
+  "run": "/opt/ego2multi/workspace/others/humanego/stack_drawer_new_demos_20261202/stack_blocks/run",
+  "source": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/marker",
+  "data": "/opt/ego2multi/workspace/others/humanego/stack_drawer_new_demos_20261202/stack_blocks/run",
+  "upstream": "/opt/ego2multi/workspace/code/HumanEgo/humanego_paper_repro_20261130/upstream",
+  "packed_data": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/paper",
+  "calibration": "/opt/ego2multi/workspace/others/humanego/two_head_marker_ICT_20261125/eval_fix_calibration_20261125.json",
+  "reference_scene": "/opt/ego2multi/workspace/others/humanego/camera_marker_rgb_20261126/realsense_1057/scene/reconstruction.json",
+  "humanego_config": "/opt/ego2multi/workspace/others/humanego/stack_blocks_20261201/policy_trial_20261201/humanego_training/config.json",
+  "batch_size": 64,
+  "paired_task": "stack",
+  "setting": "four",
+  "r5_paper_helper": "/opt/ego2multi/workspace/others/humanego/setting2_arx_20261203/stack/scripts-v1/prepare_stack_setting2_arx.py"
+}

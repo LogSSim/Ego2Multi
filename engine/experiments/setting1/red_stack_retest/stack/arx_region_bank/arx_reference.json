@@ -1,0 +1,24 @@
+{
+  "controls": {
+    "stack100_037": {
+      "success": true,
+      "numerical_warning": false,
+      "lift_mm": 97.30153033908566
+    },
+    "stack100_060": {
+      "success": true,
+      "numerical_warning": false,
+      "lift_mm": 97.47232412041681
+    },
+    "stack100_083": {
+      "success": true,
+      "numerical_warning": false,
+      "lift_mm": 97.21515630248035
+    }
+  },
+  "verified_resets": 100,
+  "exact_parent_sha256": "f4de4eba29c8130fbb04505cf24b3b87ce8d3f7750e4b1dd5ab69fb2eb03d192",
+  "derivative_bank_sha256": "0c2d4533e2e30b5eaf2d7651c45614dff3645f151855310f38dec94693008566",
+  "prior_reference_successes": 100,
+  "num_parent_cases": 100
+}

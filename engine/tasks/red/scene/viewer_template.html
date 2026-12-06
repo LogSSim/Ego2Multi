@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>红块入碗 · 实测点云回放</title>
+<style>*{box-sizing:border-box}body{margin:0;height:100vh;background:#09111c;color:#edf5ff;font:13px/1.5 system-ui;display:flex;flex-direction:column}header{padding:10px 14px;background:#17273b}h1{font-size:17px;margin:0}.bar{padding:8px 12px;display:flex;gap:9px;align-items:center;flex-wrap:wrap;background:#142132;border-bottom:1px solid #364b63}button,select{border:1px solid #4b6481;background:#243b55;color:#fff;padding:4px 8px;border-radius:4px;font:inherit}.bar label{display:flex;gap:4px;align-items:center}input{accent-color:#48d9e7}#seek{flex:1;min-width:100px}.panels{flex:1;min-height:300px;display:grid;grid-template-columns:1fr 1fr;gap:1px}.panel{position:relative;min-width:0;min-height:0;overflow:hidden}canvas{width:100%;height:100%;display:block;touch-action:none}#cloud{cursor:grab}.caption{position:absolute;top:9px;left:9px;pointer-events:none;background:#101c2dde;padding:5px 8px;font-size:11px;border-radius:4px}.legend{position:absolute;top:9px;right:9px;pointer-events:none;background:#101c2dde;padding:5px 8px;font-size:11px}#details,footer{padding:8px 13px;background:#132235;font-size:11px;white-space:pre-wrap}footer{background:#101a29;color:#aac5df}#error{color:#ffb6ad;background:#4b2031;white-space:pre-wrap}#error:empty{display:none}@media(max-width:800px){.panels{grid-template-columns:1fr;grid-template-rows:1fr 1fr}body{height:120vh}.legend{max-width:140px}}
+.bar[hidden]{display:none}#datasetEpisode{max-width:min(470px,80vw)}
+</style>
+<header><h1>红块入碗 · 实测点云回放</h1><div id="subtitle" aria-live="polite">载入中…</div></header><div id="error" role="alert"></div>
+<nav class="bar" id="datasetNavigation" aria-label="切换采集条次" hidden><button id="datasetPrevious">上一条</button><button id="datasetNext">下一条</button><label>采集 <select id="datasetEpisode" aria-label="采集条次"></select></label></nav>
+<div class="bar"><button id="previous" aria-label="上一帧">◀</button><button id="play">▶ 播放</button><button id="next" aria-label="下一帧">▶</button><button id="close">闭合帧</button><button id="reopen">松爪帧</button><button id="breakpoint" hidden>采集断点</button><select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option></select><input id="seek" type="range" min="0" max="0" value="0" aria-label="帧号"><span id="frameText"></span></div>
+<div class="bar">
+<label>当前动作 <select id="action"><option value="optimized" selected>1118</option><option value="raw">raw</option><option value="baseline">normal</option></select></label>
+<label><input id="skeleton" type="checkbox" checked>手部骨架</label>
+<label><input id="synthetic" type="checkbox" checked>虚拟夹爪</label>
+<label><input id="waypoints" type="checkbox" checked>路径点</label>
+<label><input id="rgbOverlays" type="checkbox">RGB 同步叠加</label></div>
+<div class="bar"><label><input id="raw" type="checkbox">raw 橙</label><label><input id="baseline" type="checkbox">normal 绿</label><label><input id="optimized" type="checkbox" checked>1118 紫</label><label><input id="scene" type="checkbox" checked>场景点云</label><button id="headView">当前相机视角</button><button id="stableView">固定 marker 视角</button><button id="oblique">斜视</button><button id="focus">聚焦夹持点</button></div>
+
+<main class="panels"><section class="panel"><canvas id="cloud" aria-label="可旋转的实测 RGB-D 点云"></canvas><div id="cloudCaption" class="caption"></div><div class="legend"><span style="color:#ff7770">●</span> 当前夹持点<br><span style="color:#bd8cff">•</span> 1118 路径点<br><span style="color:#42dbe8">━</span> HaWoR 手部骨架</div></section><section class="panel"><canvas id="rgb" aria-label="同帧 RGB 对照"></canvas><div class="caption" id="rgbCaption"></div></section></main>
+<div id="details"></div><footer>拖动旋转，Shift 拖动平移，滚轮缩放。点云来自同帧头戴左目实测深度。骨架的夹持中点对齐到 1118 路径点。</footer>
+<script>
+(async()=>{'use strict';
+if(window.self!==window.top)return;
+try{
+ const response=await fetch('../../../pointcloud_status.json',{cache:'no-store'});if(!response.ok)return;const manifest=await response.json();
+ const episodes=[...new Set(Object.values(manifest.tasks||{}).map(task=>task.episode))].sort();
+ const parts=location.pathname.split('/'),currentEpisode=decodeURIComponent(parts.at(-2)),row=episodes.indexOf(currentEpisode);
+ if(row<0)return;
+ const element=id=>document.getElementById(id),select=element('datasetEpisode');
+ select.replaceChildren(...episodes.map((episode,index)=>{
+  const option=document.createElement('option');
+  const time=episode.split('_')[2].match(/../g).join(':');
+  option.value=episode;
+  option.textContent=`${index+1} / ${episodes.length} · ${time}`;
+  option.title=episode;
+  return option;
+ }));
+ select.value=currentEpisode;
+ const navigate=episode=>{const viewer=manifest.tasks[episode+'_head']?.viewer;if(viewer)location.assign(new URL('../../../'+viewer,location.href))};
+ select.onchange=()=>navigate(select.value);
+ element('datasetPrevious').disabled=row===0;element('datasetNext').disabled=row===episodes.length-1;
+ element('datasetPrevious').onclick=()=>navigate(episodes[row-1]);element('datasetNext').onclick=()=>navigate(episodes[row+1]);
+
+ element('datasetNavigation').hidden=false;
+}catch(error){console.warn('采集选择暂不可用',error)}
+})();
+</script>
+<script>
+(()=>{'use strict';const element=id=>document.getElementById(id),enabled=id=>element(id).checked,chains=[[0,1,2,3,4],[0,5,6,7,8],[0,9,10,11,12],[0,13,14,15,16],[0,17,18,19,20]],colors={raw:'#ffab50',baseline:'#49efac',optimized:'#bd8cff'},identity=[[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]];
+const state={data:null,frame:null,assets:null,row:0,requested:0,token:0,playing:false,playToken:0,cache:new Map(),yaw:0,pitch:0,zoom:1,pan:[0,0],stable:false,target:null,drag:null};
+const finite=point=>Array.isArray(point)&&point.length===3&&point.every(Number.isFinite),pointOf=pose=>pose?.slice(0,3).map(row=>row[3]),apply=(matrix,point)=>matrix.slice(0,3).map(row=>row[0]*point[0]+row[1]*point[1]+row[2]*point[2]+row[3]);
+function fail(error){element('error').textContent=String(error.message||error);state.playing=false;element('play').textContent='▶ 播放'}
+function context(id){const canvas=element(id),box=canvas.getBoundingClientRect(),ratio=Math.min(devicePixelRatio||1,1.5),width=Math.max(1,Math.round(box.width*ratio)),height=Math.max(1,Math.round(box.height*ratio));if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height}const context=canvas.getContext('2d');context.setTransform(ratio,0,0,ratio,0,0);context.fillStyle='#080e17';context.fillRect(0,0,box.width,box.height);return{context,width:box.width,height:box.height}}
+function cameraTransform(rgb=false){if(!state.frame?.marker_valid)return identity;return rgb||!state.stable?state.frame.T_head_marker:state.data.initial_T_head_marker}
+function project(width,height,rgb=false){const matrix=state.data.K,[imageWidth,imageHeight]=state.data.image_size,scale=Math.min(width/imageWidth,height/imageHeight),left=(width-imageWidth*scale)/2,top=(height-imageHeight*scale)/2,view=cameraTransform(rgb),target=state.target&&state.frame.marker_valid?apply(view,state.target):[0,0,1],cosYaw=Math.cos(state.yaw),sinYaw=Math.sin(state.yaw),cosPitch=Math.cos(state.pitch),sinPitch=Math.sin(state.pitch);return point=>{if(!finite(point))return null;let camera=apply(view,point);if(!rgb){const delta=camera.map((value,index)=>value-target[index]),side=cosYaw*delta[0]+sinYaw*delta[2],depth=-sinYaw*delta[0]+cosYaw*delta[2];camera=[side+target[0],cosPitch*delta[1]-sinPitch*depth+target[1],sinPitch*delta[1]+cosPitch*depth+target[2]]}if(camera[2]<=.01)return null;const result=[left+scale*(matrix[0][0]*camera[0]/camera[2]+matrix[0][2]),top+scale*(matrix[1][1]*camera[1]/camera[2]+matrix[1][2]),camera[2]];return rgb?result:[(result[0]-width/2)*state.zoom+width/2+state.pan[0],(result[1]-height/2)*state.zoom+height/2+state.pan[1],result[2]]}}
+function line(context,points,projection,color,width=2){context.beginPath();context.strokeStyle=color;context.lineWidth=width;let begun=false;for(const point of points){const screen=projection(point);if(!screen||Math.max(Math.abs(screen[0]),Math.abs(screen[1]))>100000){begun=false;continue}if(begun)context.lineTo(screen[0],screen[1]);else context.moveTo(screen[0],screen[1]);begun=true}context.stroke()}
+function circle(context,point,projection,color,radius){const screen=projection(point);if(!screen)return;context.beginPath();context.arc(screen[0],screen[1],radius,0,2*Math.PI);context.fillStyle=color;context.fill()}
+function overlays(context,projection){
+ const frame=state.frame;
+ if(frame.marker_valid){
+  const rows=state.data.frames_data;
+  for(const key of ['raw','baseline','optimized']){
+   if(!enabled(key))continue;
+   const points=rows.flatMap(row=>row.path_break_before?[null,pointOf(row[key])]:[pointOf(row[key])]);
+   line(context,points,projection,colors[key],key==='raw'?1.4:2);
+  }
+  if(enabled('waypoints')){
+   const key=element('action').value;
+   for(let index=0;index<rows.length;index++){
+    const row=rows[index];
+    const graspEvent=index>0&&row.grasp_state!==rows[index-1].grasp_state;
+    if(index%5===0||index===rows.length-1||row.path_break_before||graspEvent){
+     circle(context,pointOf(row[key]),projection,colors[key],graspEvent?3.5:2.5);
+    }
+   }
+  }
+  for(const [axis,color]of [[0,'#f66'],[1,'#5e7'],[2,'#6af']]){
+   const endpoint=[0,0,0];endpoint[axis]=.1;
+   line(context,[[0,0,0],endpoint],projection,color,2);
+  }
+  const pose=frame[element('action').value],center=pointOf(pose);
+  if(finite(center)){
+   circle(context,center,projection,'#ff3c38',6);
+   for(let axis=0;axis<3;axis++){
+    line(context,[center,center.map((value,index)=>value+.035*pose[index][axis])],projection,['#f66','#5e7','#6af'][axis],1.7);
+   }
+  }
+ }
+ if(enabled('skeleton')&&frame.skeleton){
+  for(const chain of chains)line(context,chain.map(index=>frame.skeleton[index]),projection,'#42dbe8',1.7);
+ }
+ const selectedGripper=frame.grippers?.[element('action').value];
+ if(enabled('synthetic')&&frame.marker_valid&&selectedGripper){
+  const color=frame.grasp_state===1?'#f4beff':'#ffd552';
+  for(const segment of selectedGripper){
+   for(let sample=0;sample<6;sample++){
+    const fraction=sample/5,point=segment[0].map((value,axis)=>value+(segment[1][axis]-value)*fraction);
+    circle(context,point,projection,color,3.2);
+   }
+  }
+ }
+}
+function renderCloud(){if(!state.assets)return;const{context:canvas,width,height}=context('cloud'),projection=project(width,height),{xyz,rgb}=state.assets,frame=state.frame,drawn=[];for(let index=0;index<frame.point_count;index++){if(index>=frame.local_count&&!enabled('scene'))continue;const screen=projection([xyz[index*3],xyz[index*3+1],xyz[index*3+2]]);if(screen&&screen[0]>-3&&screen[1]>-3&&screen[0]<width+3&&screen[1]<height+3)drawn.push({index,screen})}drawn.sort((first,second)=>second.screen[2]-first.screen[2]);for(const{index,screen}of drawn){canvas.fillStyle=`rgb(${rgb[index*3]},${rgb[index*3+1]},${rgb[index*3+2]})`;const size=index<frame.local_count?2:1.6;canvas.fillRect(screen[0]-size/2,screen[1]-size/2,size,size)}overlays(canvas,projection);element('cloudCaption').textContent=!frame.marker_valid?`marker 无效：本帧 ${state.data.camera} 相机坐标点云`:state.stable?`${state.data.camera} 实测点云 · 固定 marker 观察视角`:`${state.data.camera} 实测点云 · 当前相机视角`}
+function renderRgb(){if(!state.assets)return;const{context:canvas,width,height}=context('rgb'),image=state.assets.image,scale=Math.min(width/image.naturalWidth,height/image.naturalHeight);canvas.drawImage(image,(width-image.naturalWidth*scale)/2,(height-image.naturalHeight*scale)/2,image.naturalWidth*scale,image.naturalHeight*scale);if(enabled('rgbOverlays'))overlays(canvas,project(width,height,true));element('rgbCaption').textContent='头戴左目 · 同帧 RGB'}
+function render(){renderCloud();renderRgb();renderDetails()}
+async function buffer(path){const response=await fetch(path);if(!response.ok)throw Error('资源读取失败 '+path);return response.arrayBuffer()}
+async function assets(frame){
+ const key=frame.row;
+ if(state.cache.has(key))return state.cache.get(key);
+ const promise=Promise.all([buffer(frame.cloud),new Promise((resolve,reject)=>{
+  const image=new Image();
+  image.onload=()=>resolve(image);
+  image.onerror=()=>reject(Error('图像读取失败'));
+  image.src=frame.rgb;
+ })]).then(([cloud,image])=>{
+  if(cloud.byteLength!==frame.point_count*15)throw Error('点云字节数不符');
+  return{xyz:new Float32Array(cloud,0,frame.point_count*3),rgb:new Uint8Array(cloud,frame.point_count*12,frame.point_count*3),image};
+ }).catch(error=>{state.cache.delete(key);throw error});
+ state.cache.set(key,promise);
+ while(state.cache.size>8)state.cache.delete(state.cache.keys().next().value);
+ return promise;
+}
+const format=point=>finite(point)?point.map(value=>(value*1000).toFixed(1)).join(', '):'无效';
+function renderDetails(){
+ const frame=state.frame;
+ if(!frame)return;
+ const key=element('action').value;
+ const name=element('action').selectedOptions[0].textContent;
+ const gap=frame.path_break_before?` · 采集间隔 ${frame.gap_ms.toFixed(1)} ms`:'';
+ element('frameText').textContent=`帧 ${frame.index} / ${state.data.frames_data.at(-1).index} · ${frame.time_s.toFixed(3)} s`;
+ element('details').textContent=`${name} · marker XYZ [${format(pointOf(frame[key]))}] mm · 夹爪 ${frame.grasp_valid?frame.phase:'无效'} · ${frame.replayed?'仿真片段内':'仿真片段外'}${gap}`;
+}
+async function loadFrame(row){
+ row=Math.max(0,Math.min(state.data.frames-1,row));
+ state.requested=row;
+ const token=++state.token,frame=state.data.frames_data[row];
+ element('seek').value=row;
+ try{
+  const loaded=await assets(frame);
+  if(token!==state.token)return;
+  state.row=row;state.frame=frame;state.assets=loaded;
+  if(!state.target&&frame.marker_valid)state.target=pointOf(frame.optimized)||[0,0,0];
+  element('error').textContent='';
+  render();
+ }catch(error){
+  if(token===state.token)fail(error);
+ }
+}
+function reset(stable){state.stable=stable;state.yaw=0;state.pitch=0;state.zoom=1;state.pan=[0,0];renderCloud()}
+function eventFrame(value){const rows=state.data.frames_data,index=rows.findIndex((frame,index)=>index>0&&frame.grasp_valid&&frame.grasp_state===value&&rows[index-1].grasp_state===1-value);if(index>=0)loadFrame(index)}
+async function tick(token){
+ if(!state.playing||token!==state.playToken)return;
+ const next=state.requested+1,start=performance.now();
+ if(next>=state.data.frames){
+  state.playing=false;element('play').textContent='▶ 播放';return;
+ }
+ await loadFrame(next);
+ if(state.playing&&token===state.playToken){
+  const gap=state.data.frames_data[next+1]?.gap_ms??1000/state.data.fps;
+  setTimeout(()=>tick(token),Math.max(0,gap/Number(element('speed').value)-(performance.now()-start)));
+ }
+}
+function play(){state.playing=!state.playing;element('play').textContent=state.playing?'⏸ 暂停':'▶ 播放';if(state.playing){if(state.requested===state.data.frames-1)state.requested=-1;tick(++state.playToken)}else state.playToken++}
+element('previous').onclick=()=>loadFrame(state.requested-1);element('next').onclick=()=>loadFrame(state.requested+1);element('play').onclick=play;element('seek').oninput=event=>loadFrame(Number(event.target.value));element('close').onclick=()=>eventFrame(1);element('reopen').onclick=()=>eventFrame(0);element('headView').onclick=()=>reset(false);element('stableView').onclick=()=>reset(true);element('oblique').onclick=()=>{state.yaw=.5;state.pitch=.3;renderCloud()};element('focus').onclick=()=>{const center=pointOf(state.frame?.[element('action').value]);if(!finite(center))return;state.target=center;state.yaw=0;state.pitch=0;state.pan=[0,0];state.zoom=3;const box=element('cloud').getBoundingClientRect(),screen=project(box.width,box.height)(center);if(screen)state.pan=[box.width/2-screen[0],box.height/2-screen[1]];renderCloud()};for(const key of ['waypoints','skeleton','synthetic','rgbOverlays','raw','baseline','optimized','scene','action'])element(key).onchange=render;
+const cloud=element('cloud');cloud.oncontextmenu=event=>event.preventDefault();cloud.onpointerdown=event=>{state.drag={x:event.clientX,y:event.clientY,pan:event.shiftKey||event.button===2};cloud.setPointerCapture(event.pointerId)};cloud.onpointermove=event=>{if(!state.drag)return;const horizontal=event.clientX-state.drag.x,vertical=event.clientY-state.drag.y;if(state.drag.pan){state.pan[0]+=horizontal;state.pan[1]+=vertical}else{state.yaw+=horizontal*.007;state.pitch=Math.max(-1.56,Math.min(1.56,state.pitch+vertical*.007))}state.drag.x=event.clientX;state.drag.y=event.clientY;renderCloud()};for(const key of ['pointerup','pointercancel'])cloud.addEventListener(key,()=>{state.drag=null});cloud.addEventListener('wheel',event=>{event.preventDefault();state.zoom=Math.max(.15,Math.min(12,state.zoom*Math.exp(-event.deltaY*.001)));renderCloud()},{passive:false});window.onresize=render;window.onkeydown=event=>{if(['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName))return;if(event.code==='Space'){event.preventDefault();play()}else if(event.key==='ArrowLeft')loadFrame(state.requested-1);else if(event.key==='ArrowRight')loadFrame(state.requested+1)};
+async function init(){
+ try{
+  const response=await fetch('episode.json');
+  if(!response.ok)throw Error('采集数据读取失败');
+  state.data=await response.json();
+  const data=state.data;
+  element('seek').max=data.frames-1;
+  element('subtitle').textContent=`${data.episode} · ${data.replay_success?'仿真通过':'仿真未通过'} · 回放 ${data.replay_frame_count} / ${data.frames} 帧`;
+  const breakpoint=data.frames_data.findIndex(frame=>frame.path_break_before&&!frame.replayed);
+  if(breakpoint>=0){
+   element('breakpoint').hidden=false;
+   element('breakpoint').onclick=()=>loadFrame(breakpoint);
+  }
+  const requested=Number(new URLSearchParams(location.search).get('frame'));
+  await loadFrame(Number.isInteger(requested)?requested:0);
+ }catch(error){fail(error)}
+}
+init();
+})();
+</script></html>

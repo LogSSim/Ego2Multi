@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/ARXroboticsX/ARX_Model/tree/a45e8dbb4b1844ae7aef62d16182e5f1724da6d3/R5/R5a",
+  "commit": "a45e8dbb4b1844ae7aef62d16182e5f1724da6d3",
+  "urdf_sha256": "600c945f2a631d10beb6473892818325ce40ad03d80f29517f2692eaaa008f36",
+  "mesh_sha256": {
+    "base_link.STL": "1ea7ba47065195c7cc12d5372977fea91e96972d806542f90450462e13019306",
+    "link1.STL": "65659b3f97f89c22f674bd38567b599ba2e35f7b305085145a232f642aa179cb",
+    "link2.STL": "c7d693a9c74fba586c6941aa2754116bf1cb1eeb51bea4c31dda7a79d2bd88a9",
+    "link3.STL": "3c5c590f64cc944dd4f843d52b86c393d2a6a222be25f68a063835a04dfd9562",
+    "link4.STL": "da6e53e00ffbf5c3b3ab5bbdb980a74f580bb76298b63bdebf72a0b0505d6ced",
+    "link5.STL": "03a789782b7527bd075d99cc0828d5b0e7d4351ffdb574d28f20681d265a24f7",
+    "link6.STL": "6e33442021162b8e2d035cd6a1700184280118a10e85519264d402bcb94bac12",
+    "link7.STL": "cf13153c5a4058980a472983b80ce73fb0cb7c10a0ff9b7107b88c72b6e6766f",
+    "link8.STL": "19d1dcc773a32f003d9b9d8794f7f821661b5488f35198028db5d1885ca7cc8b"
+  },
+  "simulation_mjcf_sha256": "4765b37ec5a2c77d5e8ebec50c2c49c48d9332e28b0c2f215dc18b36ba0b8285",
+  "native_kinematic_links": 9,
+  "rotary_axes": 6,
+  "fingers": 2,
+  "simulation_position_controller": true,
+  "symmetric_prismatic_fingers": true,
+  "collision_geometry": "CAD-aligned capsules for the links, a cylinder for the base, and boxes for the gripper",
+  "fingertip_boxes": "Axis-aligned contact rectangles fitted to the forward portion of the official finger meshes",
+  "simulated_joint_bounds_rad": "-3.141592653589793 3.141592653589793"
+}

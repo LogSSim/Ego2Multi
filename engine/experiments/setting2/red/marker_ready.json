@@ -1,0 +1,29 @@
+{
+  "task": "red",
+  "checkpoint": "/opt/ego2multi/workspace/others/humanego/setting2_arx_20261203/red/marker/policy.pt",
+  "sha256": "cc7ddd16c9c93a174280e78bb5c83a9c705386beba81ab353ee5ea3ec01bfa76",
+  "checkpoint_sha256": "cc7ddd16c9c93a174280e78bb5c83a9c705386beba81ab353ee5ea3ec01bfa76",
+  "robots": [
+    "xarm7",
+    "arx_r5",
+    "panda",
+    "ur5e"
+  ],
+  "manifest": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/red/four_arx_r5/marker/manifest.json",
+  "manifest_sha256": "5467b1fea3e7f109c4b783e8dc14de0dbdc1730b4bd7c1b5a4f9f37fed41d30d",
+  "epochs": 48,
+  "steps": 10320,
+  "trained_embodiments": [
+    "xarm7",
+    "arx_r5",
+    "panda",
+    "ur5e"
+  ],
+  "arm_token_indices": {
+    "xarm7": 1,
+    "arx_r5": 2,
+    "panda": 3,
+    "ur5e": 4
+  },
+  "action_representation": null
+}

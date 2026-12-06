@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="HumanEgo stack blocks">
+  <compiler angle="radian" meshdir="assets" texturedir="assets" />
+  <option timestep=".002" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" />
+  <statistic center="-.22 .20 .06" extent="1.30" />
+  <visual>
+    <global offwidth="1280" offheight="720" azimuth="155" elevation="-38" />
+    <quality shadowsize="1536" offsamples="2" />
+    <map znear=".008" zfar="8" />
+    <headlight active="1" ambient=".36 .36 .36" diffuse=".14 .14 .14" specular=".01 .01 .01" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".73 .76 .79" rgb2=".57 .60 .64" width="128" height="768" />
+    <texture type="2d" name="observed_table" file="desk.png" />
+    <material name="table_surface" texture="observed_table" texuniform="false" specular="0" shininess="0" />
+    <material name="matte" specular=".035" shininess=".12" />
+    <mesh name="desk" file="desk.obj" />
+  </asset>
+  <worldbody>
+    <light name="softbox" pos="-.45 -.2 1.9" dir=".18 .13 -1" directional="true" diffuse=".43 .43 .43" ambient=".02 .02 .02" specular=".04 .04 .04" castshadow="true" />
+    <light name="fill" pos="0 .8 1.2" dir="0 -.35 -1" directional="true" diffuse=".16 .16 .16" ambient=".04 .04 .04" specular="0 0 0" castshadow="false" />
+    <geom name="background_floor" type="plane" pos="0 0 -.74" size="0 0 .1" rgba=".55 .56 .58 1" contype="0" conaffinity="0" />
+    <geom name="support" type="box" pos="-0.2332722155 0.2534740785 -0.016" size="0.4378967252 0.5290462498 0.016" friction=".72 .008 .0002" rgba=".40 .41 .42 1" solref=".004 1" solimp=".96 .99 .001 .5 2" priority="1" />
+    <geom name="desk_color" type="mesh" mesh="desk" material="table_surface" pos="0 0 .00015" contype="0" conaffinity="0" />
+    <camera name="wrist_cam" pos="-0.4862645863 -0.3266825758 0.435" quat="0.8810890083 0.4319791446 -0.08476455666 -0.1728905668" resolution="1280 720" sensorsize="1.28 0.72" focalpixel="725.6970215 725.6970215" principalpixel="-15.82800293 2.299835205" />
+    <body name="gripper_target" mocap="true" pos="0 0 1.6" />
+    <body name="gripper" pos="0 0 1.6">
+      <freejoint name="gripper_free" />
+      <geom name="palm" type="box" pos="0 -.071 0" size="0.054 0.014 0.017" rgba=".21 .24 .27 1" />
+      <geom name="wrist" type="box" pos="0 -.101 0" size=".023 .018 .022" rgba=".67 .69 .71 1" />
+      <body name="left_jaw" pos="-0.047 0 0">
+        <joint name="left_slide" type="slide" axis="-1 0 0" range="-0.04 0" damping="2" solreflimit=".004 1" solimplimit=".96 .99 .001 .5 2" />
+        <geom name="left_finger" type="box" pos="0.0 -0.014 0.0" size="0.0045 0.024 0.016" mass=".035" friction="0.95 0.008 0.0002" condim="4" rgba=".26 .30 .32 1" solref=".004 1" solimp=".96 .99 .001 .5 2" priority="1" />
+      </body>
+      <body name="right_jaw" pos="0.047 0 0">
+        <joint name="right_slide" type="slide" axis="1 0 0" range="-0.04 0" damping="2" solreflimit=".004 1" solimplimit=".96 .99 .001 .5 2" />
+        <geom name="right_finger" type="box" pos="0.0 -0.014 0.0" size="0.0045 0.024 0.016" mass=".035" friction="0.95 0.008 0.0002" condim="4" rgba=".26 .30 .32 1" solref=".004 1" solimp=".96 .99 .001 .5 2" priority="1" />
+      </body>
+    </body>
+    <camera name="side" pos="-0.0123047579 -0.5263457008 0.5418625434" quat="0.8146220939 0.5773728449 -0.02006581771 0.05127187399" resolution="640 480" sensorsize="0.64 0.48" focalpixel="392.9666748 392.3973999" principalpixel="-0.3361206055 11.56558228" />
+    <camera name="head" pos="-0.5422533437 0.2418552886 0.7481348278" quat="0.7030903028 0.1040276514 -0.1226462584 -0.6926760925" resolution="1280 720" sensorsize="1.28 0.72" focalpixel="725.8326416 725.8326416" principalpixel="-15.83624268 2.289642334" />
+    <camera name="fix" pos="-0.8265215046 -0.05384975902 0.3988698782" quat="0.7362235372 0.3304696115 -0.2622524133 -0.5291393114" resolution="1280 720" sensorsize="1.28 0.72" focalpixel="728.2121582 728.2121582" principalpixel="10.14562988 -5.6300354" />
+    <body name="red_body" pos="-0.4097412766 0.2380298542 0.02493327207" quat="0.9996953122 0 0 -0.02468365528">
+      <freejoint name="red_free" />
+      <geom name="red_cube" type="box" size="0.02393327207 0.02393327207 0.02393327207" mass="0.045" rgba="0.8 0.08 0.05 1" condim="6" friction="0.8 0.007 0.0012" material="matte" solref=".004 1" solimp=".96 .99 .001 .5 2" priority="1" />
+    </body>
+    <body name="green_body" pos="-0.3477550143 0.09705704884 0.02493327207" quat="0.9997601057 0 0 -0.02190276291">
+      <freejoint name="green_free" />
+      <geom name="green_cube" type="box" size="0.0249332720745779 0.0249332720745779 0.02393327207" mass="0.045" rgba="0.12 0.76 0.1 1" condim="6" friction="0.8 0.007 0.0012" material="matte" solref=".004 1" solimp=".96 .99 .001 .5 2" priority="1" />
+    </body>
+    <body name="lemon_distractor" pos="-0.1770857261 0.2953925038 0.021" quat="0.7535197905 0 0 0.6574252242">
+      <geom name="lemon" type="ellipsoid" size="0.04075999048 0.0296435638 0.021" rgba="0.88 0.76 0.1 1" condim="4" friction="0.72 0.008 0.0002" />
+    </body>
+    <body name="grapes_distractor" pos="-0.1991336013 0.4627974428 0.035" quat="-0.03880199263 0 0 0.9992469191">
+      <geom name="grape_0_0" type="sphere" size="0.018" pos="-0.07165470104 -0.02522548176 -0.007" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_0_1" type="sphere" size="0.018" pos="-0.07165470104 0 0.001" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_0_2" type="sphere" size="0.018" pos="-0.07165470104 0.02522548176 -0.007" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_1_0" type="sphere" size="0.018" pos="-0.03582735052 -0.02245067877 -0.007" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_1_1" type="sphere" size="0.018" pos="-0.03582735052 0 0.001" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_1_2" type="sphere" size="0.018" pos="-0.03582735052 0.02245067877 -0.007" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_2_0" type="sphere" size="0.018" pos="0 -0.01967587578 -0.007" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_2_1" type="sphere" size="0.018" pos="0 0 0.001" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_2_2" type="sphere" size="0.018" pos="0 0.01967587578 -0.007" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_3_0" type="sphere" size="0.01605601914" pos="0.03582735052 -0.01690107278 -0.008943980857" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_3_1" type="sphere" size="0.01605601914" pos="0.03582735052 0 -0.000943980857" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_3_2" type="sphere" size="0.01605601914" pos="0.03582735052 0.01690107278 -0.008943980857" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_4_0" type="sphere" size="0.0134199563" pos="0.07165470104 -0.01412626979 -0.0115800437" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_4_1" type="sphere" size="0.0134199563" pos="0.07165470104 0 -0.003580043701" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_4_2" type="sphere" size="0.0134199563" pos="0.07165470104 0.01412626979 -0.0115800437" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+    </body>
+    <body name="cup_distractor" pos="-0.103222332 0.2323314125 0.04177323485" euler="0 0 1.212496302">
+      <geom name="cup" type="ellipsoid" size="0.06 0.04622617265 0.04177323485" rgba="0.4666666667 0.5490196078 0.5607843137 1" condim="4" />
+      <geom name="cup_rim" type="cylinder" pos="0 0 0.03592498198" size="0.03466962948 0.003" rgba="0.4666666667 0.5490196078 0.5607843137 1" condim="4" />
+      <geom name="cup_interior" type="cylinder" pos="0 0 0.03902498198" size="0.02912248877 0.0002" rgba="0.2706666667 0.3184313725 0.325254902 1" contype="0" conaffinity="0" />
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="gripper" body2="left_jaw" />
+    <exclude body1="gripper" body2="right_jaw" />
+  </contact>
+  <equality>
+    <weld body1="gripper_target" body2="gripper" solref="0.008 1" />
+  </equality>
+  <actuator>
+    <position name="left_drive" joint="left_slide" kp="550" ctrlrange="-.030 0" forcerange="-22 22" />
+    <position name="right_drive" joint="right_slide" kp="550" ctrlrange="-.030 0" forcerange="-22 22" />
+  </actuator>
+</mujoco>

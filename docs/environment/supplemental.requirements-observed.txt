@@ -1,0 +1,15 @@
+# Observed H20 PYTHONPATH package overlays. Keep the groups separate.
+
+# stack_source_dependency
+# Vendored sam2 source, version metadata unavailable. SHA256 acca7fb223862c408063ab249f6c604192a807319ff70398cc73db6057dec1e2 for 38 source files.
+
+# runtime_matching
+chumpy==0.70
+pyglet==2.1.16
+timm==1.0.29
+ultralytics==8.4.156
+
+# paper_runtime
+coacd==1.0.14
+mujoco==3.16.0
+python-box==8.0.1

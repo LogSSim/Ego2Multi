@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="HumanEgo 1112 tabletop">
+  <compiler angle="radian" meshdir="assets" texturedir="assets" />
+  <option timestep=".002" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" />
+  <statistic center="-.22 .20 .06" extent="1.30" />
+  <visual>
+    <global offwidth="1280" offheight="720" azimuth="155" elevation="-38" />
+    <quality shadowsize="1536" offsamples="2" />
+    <map znear=".008" zfar="8" />
+    <headlight active="1" ambient=".36 .36 .36" diffuse=".14 .14 .14" specular=".01 .01 .01" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".73 .76 .79" rgb2=".57 .60 .64" width="128" height="768" />
+    <texture type="2d" name="observed_table" file="desk.png" />
+    <material name="table_surface" texture="observed_table" texuniform="false" specular="0" shininess="0" />
+    <material name="matte" specular=".035" shininess=".12" />
+    <texture type="2d" name="observed_lemon" file="lemon.png" />
+    <material name="fruit_surface" texture="observed_lemon" specular=".025" shininess=".12" />
+    <mesh name="desk" file="desk.obj" />
+    <mesh name="lemon" file="lemon.obj" />
+    <mesh name="ring" file="ring.obj" />
+  </asset>
+  <worldbody>
+    <light name="softbox" pos="-.45 -.2 1.9" dir=".18 .13 -1" directional="true" diffuse=".43 .43 .43" ambient=".02 .02 .02" specular=".04 .04 .04" castshadow="true" />
+    <light name="fill" pos="0 .8 1.2" dir="0 -.35 -1" directional="true" diffuse=".16 .16 .16" ambient=".04 .04 .04" specular="0 0 0" castshadow="false" />
+    <geom name="background_floor" type="plane" pos="0 0 -.74" size="0 0 .1" rgba=".55 .56 .58 1" contype="0" conaffinity="0" />
+    <geom name="support" type="box" pos="-0.2332722155 0.2534740785 -0.016" size="0.4378967252 0.5290462498 0.016" friction=".72 .008 .0002" rgba=".40 .41 .42 1" />
+    <geom name="desk_color" type="mesh" mesh="desk" material="table_surface" pos="0 0 .00015" contype="0" conaffinity="0" />
+    <geom name="blue_ring" type="mesh" mesh="ring" material="matte" rgba="0.2549019608 0.3529411765 0.6078431373 1" contype="0" conaffinity="0" />
+    <geom name="rim_00" type="capsule" fromto="-0.215210683 0.0463023599 0.005109207517 -0.2151989077 0.05363436672 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_01" type="capsule" fromto="-0.2151989077 0.05363436672 0.005109207517 -0.2156385336 0.06097176328 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_02" type="capsule" fromto="-0.2156385336 0.06097176328 0.005109207517 -0.2165400845 0.06828687684 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_03" type="capsule" fromto="-0.2165400845 0.06828687684 0.005109207517 -0.21791244 0.0755493558 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_04" type="capsule" fromto="-0.21791244 0.0755493558 0.005109207517 -0.2197618533 0.08272643373 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_05" type="capsule" fromto="-0.2197618533 0.08272643373 0.005109207517 -0.2220911101 0.08978343638 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_06" type="capsule" fromto="-0.2220911101 0.08978343638 0.005109207517 -0.2248989125 0.09668446482 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_07" type="capsule" fromto="-0.2248989125 0.09668446482 0.005109207517 -0.2281795329 0.1033931688 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_08" type="capsule" fromto="-0.2281795329 0.1033931688 0.005109207517 -0.2319227489 0.1098735209 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_09" type="capsule" fromto="-0.2319227489 0.1098735209 0.005109207517 -0.2361140261 0.1160905105 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_10" type="capsule" fromto="-0.2361140261 0.1160905105 0.005109207517 -0.2407348943 0.1220107035 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_11" type="capsule" fromto="-0.2407348943 0.1220107035 0.005109207517 -0.245763437 0.1276026376 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_12" type="capsule" fromto="-0.245763437 0.1276026376 0.005109207517 -0.2511748179 0.1328370618 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_13" type="capsule" fromto="-0.2511748179 0.1328370618 0.005109207517 -0.2569417757 0.13768705 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_14" type="capsule" fromto="-0.2569417757 0.13768705 0.005109207517 -0.2630350406 0.1421280425 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_15" type="capsule" fromto="-0.2630350406 0.1421280425 0.005109207517 -0.2694236568 0.1461378687 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_16" type="capsule" fromto="-0.2694236568 0.1461378687 0.005109207517 -0.2760752173 0.1496968045 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_17" type="capsule" fromto="-0.2760752173 0.1496968045 0.005109207517 -0.2829560461 0.1527876916 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_18" type="capsule" fromto="-0.2829560461 0.1527876916 0.005109207517 -0.2900313703 0.1553961286 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_19" type="capsule" fromto="-0.2900313703 0.1553961286 0.005109207517 -0.2972655265 0.1575107121 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_20" type="capsule" fromto="-0.2972655265 0.1575107121 0.005109207517 -0.3046222372 0.1591232857 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_21" type="capsule" fromto="-0.3046222372 0.1591232857 0.005109207517 -0.3120649692 0.1602291426 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_22" type="capsule" fromto="-0.3120649692 0.1602291426 0.005109207517 -0.319557365 0.1608271247 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_23" type="capsule" fromto="-0.319557365 0.1608271247 0.005109207517 -0.3270637147 0.1609195713 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_24" type="capsule" fromto="-0.3270637147 0.1609195713 0.005109207517 -0.3345494162 0.1605120944 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_25" type="capsule" fromto="-0.3345494162 0.1605120944 0.005109207517 -0.3419813674 0.1596131817 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_26" type="capsule" fromto="-0.3419813674 0.1596131817 0.005109207517 -0.3493282347 0.1582336607 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_27" type="capsule" fromto="-0.3493282347 0.1582336607 0.005109207517 -0.3565605584 0.1563860794 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_28" type="capsule" fromto="-0.3565605584 0.1563860794 0.005109207517 -0.363650678 0.1540840783 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_29" type="capsule" fromto="-0.363650678 0.1540840783 0.005109207517 -0.3705724879 0.1513418302 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_30" type="capsule" fromto="-0.3705724879 0.1513418302 0.005109207517 -0.3773010595 0.1481736178 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_31" type="capsule" fromto="-0.3773010595 0.1481736178 0.005109207517 -0.3838121894 0.1445936013 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_32" type="capsule" fromto="-0.3838121894 0.1445936013 0.005109207517 -0.3900819404 0.1406157997 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_33" type="capsule" fromto="-0.3900819404 0.1406157997 0.005109207517 -0.3960862509 0.1362542804 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_34" type="capsule" fromto="-0.3960862509 0.1362542804 0.005109207517 -0.4018006705 0.1315235249 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_35" type="capsule" fromto="-0.4018006705 0.1315235249 0.005109207517 -0.4072002696 0.1264389148 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_36" type="capsule" fromto="-0.4072002696 0.1264389148 0.005109207517 -0.4122597406 0.1210172694 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_37" type="capsule" fromto="-0.4122597406 0.1210172694 0.005109207517 -0.416953689 0.1152773631 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_38" type="capsule" fromto="-0.416953689 0.1152773631 0.005109207517 -0.421257087 0.1092403591 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_39" type="capsule" fromto="-0.421257087 0.1092403591 0.005109207517 -0.4251458478 0.1029301059 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_40" type="capsule" fromto="-0.4251458478 0.1029301059 0.005109207517 -0.4285974684 0.09637326612 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_41" type="capsule" fromto="-0.4285974684 0.09637326612 0.005109207517 -0.4315916867 0.08959926354 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_42" type="capsule" fromto="-0.4315916867 0.08959926354 0.005109207517 -0.4341111039 0.08264005207 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_43" type="capsule" fromto="-0.4341111039 0.08264005207 0.005109207517 -0.4361417299 0.07552972601 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_44" type="capsule" fromto="-0.4361417299 0.07552972601 0.005109207517 -0.4376734204 0.06830399832 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_45" type="capsule" fromto="-0.4376734204 0.06830399832 0.005109207517 -0.438700182 0.06099957965 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_46" type="capsule" fromto="-0.438700182 0.06099957965 0.005109207517 -0.4392203322 0.05365349299 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_47" type="capsule" fromto="-0.4392203322 0.05365349299 0.005109207517 -0.4392365016 0.0463023599 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_48" type="capsule" fromto="-0.4392365016 0.0463023599 0.005109207517 -0.4387554756 0.03898169512 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_49" type="capsule" fromto="-0.4387554756 0.03898169512 0.005109207517 -0.4377878712 0.03172524815 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_50" type="capsule" fromto="-0.4377878712 0.03172524815 0.005109207517 -0.4363476552 0.02456443257 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_51" type="capsule" fromto="-0.4363476552 0.02456443257 0.005109207517 -0.4344515165 0.01752788514 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_52" type="capsule" fromto="-0.4344515165 0.01752788514 0.005109207517 -0.4321181176 0.01064119541 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_53" type="capsule" fromto="-0.4321181176 0.01064119541 0.005109207517 -0.429367267 0.003926841042 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_54" type="capsule" fromto="-0.429367267 0.003926841042 0.005109207517 -0.4262190659 -0.002595647997 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_55" type="capsule" fromto="-0.4262190659 -0.002595647997 0.005109207517 -0.4226930987 -0.008909290683 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_56" type="capsule" fromto="-0.4226930987 -0.008909290683 0.005109207517 -0.4188077423 -0.01499903951 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_57" type="capsule" fromto="-0.4188077423 -0.01499903951 0.005109207517 -0.4145796667 -0.02085099193 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_58" type="capsule" fromto="-0.4145796667 -0.02085099193 0.005109207517 -0.4100235894 -0.02645149756 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_59" type="capsule" fromto="-0.4100235894 -0.02645149756 0.005109207517 -0.4051523244 -0.03178624981 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_60" type="capsule" fromto="-0.4051523244 -0.03178624981 0.005109207517 -0.3999771358 -0.03683946225 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_61" type="capsule" fromto="-0.3999771358 -0.03683946225 0.005109207517 -0.3945083718 -0.04159322855 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_62" type="capsule" fromto="-0.3945083718 -0.04159322855 0.005109207517 -0.3887563219 -0.04602715163 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_63" type="capsule" fromto="-0.3887563219 -0.04602715163 0.005109207517 -0.3827322091 -0.05011830073 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_64" type="capsule" fromto="-0.3827322091 -0.05011830073 0.005109207517 -0.376449211 -0.05384152006 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_65" type="capsule" fromto="-0.376449211 -0.05384152006 0.005109207517 -0.3699233995 -0.0571700725 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_66" type="capsule" fromto="-0.3699233995 -0.0571700725 0.005109207517 -0.363174493 -0.06007656268 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_67" type="capsule" fromto="-0.363174493 -0.06007656268 0.005109207517 -0.3562263434 -0.06253405208 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_68" type="capsule" fromto="-0.3562263434 -0.06253405208 0.005109207517 -0.3491071072 -0.06451725805 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_69" type="capsule" fromto="-0.3491071072 -0.06451725805 0.005109207517 -0.3418490909 -0.06600372267 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_70" type="capsule" fromto="-0.3418490909 -0.06600372267 0.005109207517 -0.3344882951 -0.0669748468 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_71" type="capsule" fromto="-0.3344882951 -0.0669748468 0.005109207517 -0.3270637147 -0.06741670633 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_72" type="capsule" fromto="-0.3270637147 -0.06741670633 0.005109207517 -0.3196164725 -0.06732059923 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_73" type="capsule" fromto="-0.3196164725 -0.06732059923 0.005109207517 -0.3121888695 -0.06668330668 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_74" type="capsule" fromto="-0.3121888695 -0.06668330668 0.005109207517 -0.3048234334 -0.06550708451 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_75" type="capsule" fromto="-0.3048234334 -0.06550708451 0.005109207517 -0.2975620299 -0.06379942669 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_76" type="capsule" fromto="-0.2975620299 -0.06379942669 0.005109207517 -0.2904450804 -0.06157265816 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_77" type="capsule" fromto="-0.2904450804 -0.06157265816 0.005109207517 -0.2835109077 -0.05884341749 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_78" type="capsule" fromto="-0.2835109077 -0.05884341749 0.005109207517 -0.2767952104 -0.055632083 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_79" type="capsule" fromto="-0.2767952104 -0.055632083 0.005109207517 -0.2703306554 -0.05196218129 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_80" type="capsule" fromto="-0.2703306554 -0.05196218129 0.005109207517 -0.2641465713 -0.04785979943 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_81" type="capsule" fromto="-0.2641465713 -0.04785979943 0.005109207517 -0.2582687328 -0.04335300595 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_82" type="capsule" fromto="-0.2582687328 -0.04335300595 0.005109207517 -0.2527192318 -0.0384712754 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_83" type="capsule" fromto="-0.2527192318 -0.0384712754 0.005109207517 -0.2475164461 -0.03324490865 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_84" type="capsule" fromto="-0.2475164461 -0.03324490865 0.005109207517 -0.2426751248 -0.02770444717 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_85" type="capsule" fromto="-0.2426751248 -0.02770444717 0.005109207517 -0.2382066129 -0.02188009238 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_86" type="capsule" fromto="-0.2382066129 -0.02188009238 0.005109207517 -0.2341192337 -0.01580115678 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_87" type="capsule" fromto="-0.2341192337 -0.01580115678 0.005109207517 -0.2304188327 -0.00949558874 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_88" type="capsule" fromto="-0.2304188327 -0.00949558874 0.005109207517 -0.2271094651 -0.002989621096 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_89" type="capsule" fromto="-0.2271094651 -0.002989621096 0.005109207517 -0.2241941861 0.003692406011 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_90" type="capsule" fromto="-0.2241941861 0.003692406011 0.005109207517 -0.2216758756 0.01052800911 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_91" type="capsule" fromto="-0.2216758756 0.01052800911 0.005109207517 -0.2195580149 0.01749629446 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_92" type="capsule" fromto="-0.2195580149 0.01749629446 0.005109207517 -0.2178453233 0.02457747111 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_93" type="capsule" fromto="-0.2178453233 0.02457747111 0.005109207517 -0.2165441724 0.03175218613 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_94" type="capsule" fromto="-0.2165441724 0.03175218613 0.005109207517 -0.2156627128 0.03900075248 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <geom name="rim_95" type="capsule" fromto="-0.2156627128 0.03900075248 0.005109207517 -0.215210683 0.0463023599 0.005109207517" size="0.005109207517" rgba="0 0 0 0" group="3" friction=".65 .008 .0002" />
+    <camera name="head" pos="-0.6195917932 0.2402038447 0.417313505" quat="0.691287604 0.2251618303 -0.2215507831 -0.6498760261" resolution="1280 720" sensorsize="1.28 0.72" focalpixel="725.6970215 725.6970215" principalpixel="-15.82800293 2.299835205" />
+    <camera name="wrist_cam" pos="-0.4862645863 -0.3266825758 0.435" quat="0.8810890083 0.4319791446 -0.08476455666 -0.1728905668" resolution="1280 720" sensorsize="1.28 0.72" focalpixel="725.6970215 725.6970215" principalpixel="-15.82800293 2.299835205" />
+    <body name="lemon_body" pos="-0.2454654579 0.2803324885 0.02051700929" quat="-0.7007029264 0 0 0.7134531582">
+      <freejoint name="lemon_free" />
+      <geom name="fruit" type="mesh" mesh="lemon" mass=".055" material="fruit_surface" friction=".8 .007 .0012" condim="6" />
+    </body>
+    <body name="gripper_target" mocap="true" pos="0 0 1.6" />
+    <body name="gripper" pos="0 0 1.6">
+      <freejoint name="gripper_free" />
+      <geom name="palm" type="box" pos="0 -.071 0" size="0.054 0.014 0.017" rgba=".21 .24 .27 1" />
+      <geom name="wrist" type="box" pos="0 -.101 0" size=".023 .018 .022" rgba=".67 .69 .71 1" />
+      <body name="left_jaw" pos="-0.047 0 0">
+        <joint name="left_slide" type="slide" axis="-1 0 0" range="-0.04 0" damping="2" />
+        <geom name="left_finger" type="box" pos="0 -0.018 0.018" size="0.0045 0.046 0.016" mass=".035" friction="0.95 0.008 0.0002" condim="4" rgba=".26 .30 .32 1" />
+      </body>
+      <body name="right_jaw" pos="0.047 0 0">
+        <joint name="right_slide" type="slide" axis="1 0 0" range="-0.04 0" damping="2" />
+        <geom name="right_finger" type="box" pos="0 -0.018 0.018" size="0.0045 0.046 0.016" mass=".035" friction="0.95 0.008 0.0002" condim="4" rgba=".26 .30 .32 1" />
+      </body>
+    </body>
+  <camera name="side" pos="-0.0123047579 -0.5263457008 0.5418625434" quat="0.8146220939 0.5773728449 -0.02006581771 0.05127187399" resolution="640 480" sensorsize="0.64 0.48" focalpixel="392.9666748 392.3973999" principalpixel="-0.3361206055 11.56558228" /></worldbody>
+  <contact>
+    <exclude body1="gripper" body2="left_jaw" />
+    <exclude body1="gripper" body2="right_jaw" />
+  </contact>
+  <equality>
+    <weld body1="gripper_target" body2="gripper" solref="0.008 1" />
+  </equality>
+  <actuator>
+    <position name="left_drive" joint="left_slide" kp="550" ctrlrange="-0.04 0" forcerange="-22 22" />
+    <position name="right_drive" joint="right_slide" kp="550" ctrlrange="-0.04 0" forcerange="-22 22" />
+  </actuator>
+</mujoco>

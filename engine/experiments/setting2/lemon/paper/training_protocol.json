@@ -1,0 +1,18 @@
+{
+  "initialization": "random",
+  "front_image_batches": {
+    "clear": 0.8,
+    "masked": 0.125,
+    "dropout": 0.075
+  },
+  "source_manifest_sha256": "476515be60615ac7035ef2801f6ca0ecd94f289b792c732bc8a684528ff8b1e6",
+  "packed_manifest_sha256": "c3cd3f71af52fa956d29abfcbe8d632fffc050557040a5dd0b74ed6fb86d0471",
+  "observation_windows": {
+    "train": 11921,
+    "validation": 2346
+  },
+  "action_label_rate_hz": 30,
+  "camera": "fixed front optical",
+  "selection": "final EMA",
+  "per_episode_last_action_padding": true
+}

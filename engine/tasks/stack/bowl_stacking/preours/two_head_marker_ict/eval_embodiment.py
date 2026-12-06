@@ -1,0 +1,360 @@
+"""Run the lemon policies with a physical arm, native gripper, and optional soft fruit."""
+
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+from types import SimpleNamespace
+
+import cv2
+import h5py
+import mujoco
+import numpy as np
+from scipy.spatial.transform import Rotation
+import torch
+
+from eval_camera_mix import BOARD_SEED, LEMON_SEED, SOLVER_BATCH, FixedBatchVelocity, evaluate_cell
+from eval_fixed_dual import ExperimentalRig
+from eval_humanego_fix import CameraFrameRig
+from eval_rollout import FPS, XY_BOUNDS, Trial, predict
+from ict_6d_policy import make_policy
+from replay_dataset import SIZE, Scene, write_json
+from two_view_policy import TwoHeadMarkerICT
+from embodiment_scene import (LEMON_FLEX, MOUNT_YAW_DEG, PREFIX, ROBOTS, SOFT_CELLS, SOFT_DAMPING_S,
+                              SOFT_MASS_KG, SOFT_POISSON, SOFT_RADIUS, TABLE_MOUNT, TCP_SITE,
+                              build_model, jaw_geoms)
+from model import quat
+
+
+MAX_JOINT_SPEED = 3.0
+IK_TOLERANCE_M = .001
+IK_TOLERANCE_RAD = np.deg2rad(1)
+
+
+class ArmController:
+    def __init__(self, model, robot):
+        self.model = model
+        self.robot = robot
+        self.actuators = np.array([model.actuator(PREFIX + actuator).id for actuator in robot.arm])
+        self.gripper = model.actuator(PREFIX + robot.grip).id
+        joints = model.actuator_trnid[self.actuators, 0]
+        self.dofs = model.jnt_dofadr[joints]
+        self.qpos = model.jnt_qposadr[joints]
+        self.limits = model.jnt_range[joints]
+        self.arm_ranges = model.actuator_ctrlrange[self.actuators]
+        self.position_gains = model.actuator_gainprm[self.actuators, 0]
+        self.robot_qpos_start = min(model.jnt_qposadr[i] for i in range(model.njnt)
+                                    if model.joint(i).name.startswith(PREFIX))
+        self.tcp = model.site(TCP_SITE).id
+        self.home = model.key(PREFIX + robot.home)
+        self.ik_data = mujoco.MjData(model)
+        self.jac_pos = np.zeros((3, model.nv))
+        self.jac_rot = np.zeros_like(self.jac_pos)
+        self.reset_q = None
+        self.reference = ()
+        self.commanded_joints = {}
+        self.ik_calls = 0
+        self.ik_misses = 0
+        self.rate_limited = 0
+
+    def solve(self, seed, position, rotation, iterations=24):
+        q = np.clip(seed, *self.limits.T)
+        best = (np.inf, q, np.inf, np.inf)
+        d = self.ik_data
+        for _ in range(iterations):
+            d.qpos[self.qpos] = q
+            mujoco.mj_kinematics(self.model, d)
+            pos_error = position - d.site_xpos[self.tcp]
+            rot_error = Rotation.from_matrix(rotation @ d.site_xmat[self.tcp].reshape(3, 3).T).as_rotvec()
+            distance, angle = np.linalg.norm(pos_error), np.linalg.norm(rot_error)
+            score = distance + .16 * angle
+            if score < best[0]:
+                best = (score, q, distance, angle)
+            if distance <= IK_TOLERANCE_M and angle <= IK_TOLERANCE_RAD:
+                break
+            mujoco.mj_comPos(self.model, d)
+            mujoco.mj_jacSite(self.model, d, self.jac_pos, self.jac_rot, self.tcp)
+            jac = np.vstack((self.jac_pos[:, self.dofs], .16 * self.jac_rot[:, self.dofs]))
+            correction = jac.T @ np.linalg.solve(jac @ jac.T + .008**2 * np.eye(6),
+                                               np.r_[pos_error, .16 * rot_error])
+            blocked = ((q <= self.limits[:, 0] + 1e-8) & (correction < 0) |
+                       (q >= self.limits[:, 1] - 1e-8) & (correction > 0))
+            if blocked.any():
+                jac[:, blocked] = 0
+                correction = jac.T @ np.linalg.solve(jac @ jac.T + .008**2 * np.eye(6),
+                                                   np.r_[pos_error, .16 * rot_error])
+            correction *= min(1., .30 / max(np.max(np.abs(correction)), 1e-12))
+            next_q = np.clip(q + correction, *self.limits.T)
+            if np.linalg.norm(next_q - q) < 1e-8:
+                break
+            q = next_q
+        return best
+
+    def prepare_reset(self, initial):
+        seeds = [self.home.qpos[self.qpos]]
+        rng = np.random.default_rng(9152)
+        seeds.extend(rng.uniform(*self.limits.T) for _ in range(40))
+        candidates = []
+        for seed in seeds:
+            _, q, distance, angle = self.solve(seed, initial[:3, 3], initial[:3, :3], iterations=80)
+            if distance > IK_TOLERANCE_M or angle > IK_TOLERANCE_RAD:
+                continue
+            scratch = self.ik_data
+            scratch.qpos[self.qpos] = q
+            mujoco.mj_forward(self.model, scratch)
+            if any(item.dist < -.003 for item in scratch.contact):
+                continue
+            if any(np.linalg.norm(q - candidate) < .05 for _, candidate in candidates):
+                continue
+            current = q
+            misses = 0
+            tracking = 0.
+            for pose in self.reference:
+                _, current, distance, angle = self.solve(current, pose[:3, 3], pose[:3, :3], iterations=40)
+                tracking += distance + .16 * angle
+                misses += int(distance > .005 or angle > np.deg2rad(5))
+            mid = self.limits.mean(axis=1)
+            posture_cost = np.linalg.norm((q - mid) / np.ptp(self.limits, axis=1))
+            candidates.append(((misses, tracking + .002 * posture_cost), q))
+            if len(candidates) >= 12:
+                break
+        if not candidates:
+            raise ValueError(f"Could not reach a collision-free initial pose with {self.robot.xml}")
+        self.reference_ik_score, self.reset_q = min(candidates, key=lambda candidate: candidate[0])
+
+    def reset(self, d, initial):
+        if self.reset_q is None:
+            self.ik_data.qpos[self.robot_qpos_start:] = self.home.qpos[self.robot_qpos_start:]
+            self.prepare_reset(initial)
+        d.qpos[self.robot_qpos_start:] = self.home.qpos[self.robot_qpos_start:]
+        d.qpos[self.qpos] = self.reset_q
+        d.ctrl[:] = self.home.ctrl
+        d.ctrl[self.actuators] = self.reset_q
+        d.ctrl[self.gripper] = self.robot.opening[0]
+        d.mocap_pos[0] = initial[:3, 3]
+        d.mocap_quat[0] = quat(initial[:3, :3])
+        self.commanded_joints[id(d)] = self.reset_q
+        mujoco.mj_forward(self.model, d)
+        self.apply(d, 0., (self.reset_q, np.zeros_like(self.reset_q)))
+
+    def command(self, d, goal, quaternion, closed):
+        rotation = Rotation.from_quat(quaternion[[1, 2, 3, 0]]).as_matrix()
+        start = self.commanded_joints[id(d)]
+        _, target, distance, angle = self.solve(start, goal, rotation)
+        self.ik_calls += 1
+        self.ik_misses += int(distance > .005 or angle > np.deg2rad(5))
+        limit = MAX_JOINT_SPEED / FPS
+        delta = target - start
+        self.rate_limited += int(np.any(np.abs(delta) > limit))
+        d.ctrl[self.gripper] = self.robot.opening[closed]
+        delta = np.clip(delta, -limit, limit)
+        self.commanded_joints[id(d)] = start + delta
+        return start, delta
+
+    def apply(self, data, fraction, motion):
+        start, delta = motion
+        feedforward = data.qfrc_bias[self.dofs] / self.position_gains
+        data.ctrl[self.actuators] = np.clip(start + fraction * delta + feedforward, *self.arm_ranges.T)
+
+
+class SoftLemon:
+    def __init__(self, model):
+        self.id = mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_FLEX, LEMON_FLEX)
+        if self.id < 0:
+            raise ValueError(f"Missing soft body {LEMON_FLEX}")
+        start, count = model.flex_vertadr[self.id], model.flex_vertnum[self.id]
+        self.vertices = slice(start, start + count)
+        start, count = model.flex_nodeadr[self.id], model.flex_nodenum[self.id]
+        self.bodies = model.flex_nodebodyid[start:start + count]
+        assert (model.body_jntnum[self.bodies] == 3).all()
+        joints = model.body_jntadr[self.bodies, None] + np.arange(3)
+        self.qpos = model.jnt_qposadr[joints]
+        self.dofs = model.jnt_dofadr[joints]
+        self.axes = model.jnt_axis[joints]
+        self.spawn_xy = model.body_pos[self.bodies].mean(axis=0)[:2]
+
+    def start(self, data, xy):
+        offset = np.r_[np.asarray(xy) - self.spawn_xy, 0.]
+        data.qpos[self.qpos] += self.axes @ offset
+        return SoftLemonState(self, data)
+
+
+class SoftLemonState:
+    def __init__(self, lemon, data):
+        self.lemon = lemon
+        self.data = data
+
+    @property
+    def points(self):
+        return self.data.flexvert_xpos[self.lemon.vertices]
+
+    @property
+    def qpos(self):
+        return self.points.mean(axis=0)
+
+    @property
+    def qvel(self):
+        velocity = np.einsum("nki,nk->ni", self.lemon.axes, self.data.qvel[self.lemon.dofs])
+        center = velocity.mean(axis=0)
+        nodes = self.data.xpos[self.lemon.bodies]
+        point = nodes - nodes.mean(axis=0)
+        inertia = np.sum(point**2) * np.eye(3) - point.T @ point
+        angular = np.linalg.solve(inertia, np.cross(point, velocity - center).sum(axis=0))
+        return np.r_[center, angular]
+
+
+class EmbodiedRig(ExperimentalRig):
+    def __init__(self, scene, folder, calibration, robot, method):
+        self.robot = robot
+        self.humanego = method == "humanego"
+        super().__init__(scene, folder, calibration)
+        views = "fix_right" if method == "dual_axis" else "fix"
+        self.options = SimpleNamespace(rgb_views=views, pose_views=views, pose_screen="match", align_axis=True)
+        self.ring_consensus = views == "fix_right"
+
+    def configure_hand(self):
+        self.controller = ArmController(self.model, self.robot)
+        robot_bodies = [i for i in range(self.model.nbody) if self.model.body(i).name.startswith(PREFIX)]
+        self.hand_geoms = set(np.flatnonzero(np.isin(self.model.geom_bodyid, robot_bodies)))
+        left, right = [jaw_geoms(self.model, self.model.body(PREFIX + name).id) for name in self.robot.jaws]
+        self.jaws = {left[0], right[0]}
+        self.jaw_map = {geom: side[0] for side in (left, right) for geom in side}
+
+    def configure_fruit(self):
+        self.soft = SoftLemon(self.model) if self.model.nflex else None
+        if self.soft is None:
+            super().configure_fruit()
+
+    def hand_pose(self, data):
+        pose = np.eye(4)
+        site = data.site(TCP_SITE)
+        pose[:3, :3], pose[:3, 3] = site.xmat.reshape(3, 3), site.xpos
+        return pose
+
+    def reset_hand(self, data, initial):
+        self.controller.reset(data, initial)
+
+    def begin_hand_motion(self, data, goal, quaternion, closed):
+        return self.controller.command(data, goal, quaternion, closed)
+
+    def set_hand_target(self, data, position, quaternion, fraction, motion):
+        super().set_hand_target(data, position, quaternion, fraction, motion)
+        self.controller.apply(data, fraction, motion)
+
+    def reset_fruit(self, data, xy, initial_pose):
+        if self.soft is None:
+            return super().reset_fruit(data, xy, initial_pose)
+        if initial_pose is not None:
+            raise ValueError("The soft model uses the scene's common initial lemon orientation")
+        return self.soft.start(data, xy)
+
+    def contact(self, data):
+        contacts, table_hit = set(), False
+        for con in data.contact:
+            a, b = int(con.geom[0]), int(con.geom[1])
+            table_hit |= (a == self.support and b in self.hand_geoms) or (b == self.support and a in self.hand_geoms)
+            if self.soft is None:
+                if a == self.fruit:
+                    contacts.add(self.jaw_map.get(b, b))
+                elif b == self.fruit:
+                    contacts.add(self.jaw_map.get(a, a))
+            elif con.flex[0] == self.soft.id and b >= 0:
+                contacts.add(self.jaw_map.get(b, b))
+            elif con.flex[1] == self.soft.id and a >= 0:
+                contacts.add(self.jaw_map.get(a, a))
+        return contacts, table_hit
+
+    def clearance(self, data):
+        if self.soft is None:
+            return super().clearance(data)
+        xyz = data.flexvert_xpos[self.soft.vertices]
+        return float(self.inner - SOFT_RADIUS - np.linalg.norm(xyz[:, :2] - self.ring, axis=1).max())
+
+    def action_to_world(self, trial):
+        return self.cameras[0] if self.humanego else super().action_to_world(trial)
+
+    def observe(self, trial, mean, std):
+        if self.humanego:
+            return CameraFrameRig.observe(self, trial, mean, std)
+        return super().observe(trial, mean, std)
+
+    @staticmethod
+    def predict_group(model, trials, env, cfg, mean, std, device):
+        return predict(model, trials, env, cfg, mean, std, device, single_model=env.humanego)
+
+
+def make_env(scene_folder, calibration, menagerie, robot_name, young, method):
+    meta = json.loads((scene_folder / "reconstruction.json").read_text())
+    model = build_model(scene_folder, meta, menagerie, robot_name, young)
+    scene = Scene(scene_folder, SIZE[0], model=model)
+    env = EmbodiedRig(scene, scene_folder, calibration, ROBOTS[robot_name], method)
+    scene.class_by_geom[list(env.hand_geoms)] = 4
+    return env
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("scene", "calibration", "reset-episode", "menagerie", "checkpoint", "out"):
+        parser.add_argument("--" + name, required=True, type=Path)
+    parser.add_argument("--robot", choices=ROBOTS, required=True)
+    parser.add_argument("--method", choices=("humanego", "single_axis", "dual_axis"), required=True)
+    parser.add_argument("--young-pa", type=float, help="Enable FEM with this Young's modulus")
+    parser.add_argument("--condition", choices=("fixed", "moved", "fixed_screen", "fixed_black"), default="fixed")
+    parser.add_argument("--first-trial", type=int, default=0)
+    parser.add_argument("--trials", type=int, default=100, help="Exclusive final trial ID")
+    args = parser.parse_args()
+    if not 0 <= args.first_trial < args.trials or args.young_pa is not None and args.young_pa <= 0:
+        parser.error("Invalid trial IDs or material stiffness")
+    args.out.mkdir(parents=True, exist_ok=False)
+    cv2.setNumThreads(1)
+    torch.set_num_threads(2)
+    torch.set_float32_matmul_precision("high")
+    saved = torch.load(args.checkpoint, map_location="cpu", weights_only=True)
+    cfg = SimpleNamespace(**saved["cfg"])
+    if args.method == "humanego":
+        assert saved["variant"] == "head_obj_ICT" and cfg.frame_mode == "camera_frame"
+        model = make_policy(dict(horizon=cfg.pred_horizon, max_ict=cfg.max_ict, image_size=cfg.image_size))
+    else:
+        model = TwoHeadMarkerICT(cfg)
+    model.load_state_dict(saved["model"], strict=True)
+    model = FixedBatchVelocity(model.cuda().eval()).eval()
+    with h5py.File(args.reset_episode) as source:
+        reference = source["T_marker_grasp"][:]
+        initial = reference[0]
+    xy = np.random.default_rng(LEMON_SEED).uniform(*XY_BOUNDS, (args.trials, 2))[args.first_trial:]
+    env = make_env(args.scene, args.calibration, args.menagerie, args.robot, args.young_pa, args.method)
+    try:
+        env.controller.reference = reference[np.arange(8, len(reference), 8)]
+        material = None if args.young_pa is None else dict(
+            young_pa=args.young_pa, poisson=SOFT_POISSON, damping_s=SOFT_DAMPING_S,
+            contact_radius_m=SOFT_RADIUS, mass_kg=SOFT_MASS_KG,
+            vertices=int(env.model.nflexvert), tetrahedra=int(env.model.nflexelem),
+            interpolation_cells=SOFT_CELLS, nodes=int(env.model.nflexnode),
+        )
+        protocol = dict(robot=args.robot, method=args.method, condition=args.condition,
+                        robot_file=ROBOTS[args.robot].xml, mount_xyz_m=TABLE_MOUNT.tolist(),
+                        mount_yaw_deg=MOUNT_YAW_DEG, native_gripper=True,
+                        long_axis=args.method != "humanego", xy_correction=False,
+                        material=material, timestep_s=env.dt, mujoco=mujoco.__version__,
+                        checkpoint_sha256=sha256(args.checkpoint.read_bytes()).hexdigest(),
+                        inputs={k: sha256(p.read_bytes()).hexdigest() for k, p in
+                                (("reset", args.reset_episode), ("calibration", args.calibration),
+                                 ("scene", args.scene / "scene.xml"))},
+                        first_trial=args.first_trial, stop_trial=args.trials, lemon_seed=LEMON_SEED,
+                        board_seed=BOARD_SEED, ik_tol_m=IK_TOLERANCE_M, ik_tol_rad=IK_TOLERANCE_RAD,
+                        max_joint_speed_rad_s=MAX_JOINT_SPEED, camera_views=env.options.rgb_views)
+        write_json(args.out / "protocol.json", protocol)
+        result = evaluate_cell(env, model, cfg, saved["stats"], initial, xy, env.options.rgb_views,
+                               args.condition, args.out, SOLVER_BATCH, first_trial=args.first_trial)
+        result.update(protocol, ik_calls=env.controller.ik_calls, ik_misses=env.controller.ik_misses,
+                      joint_rate_limits=env.controller.rate_limited,
+                      reference_ik_misses=env.controller.reference_ik_score[0],
+                      initial_arm_joints=env.controller.reset_q.tolist())
+        write_json(args.out / "summary.json", result)
+        print(json.dumps(result), flush=True)
+    finally:
+        env.close()
+
+
+if __name__ == "__main__":
+    main()

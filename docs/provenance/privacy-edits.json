@@ -1,0 +1,1994 @@
+{
+  "source_files": 4276,
+  "omitted": {
+    "superseded navigation documentation": 3,
+    "hybrid copy of same source or asset": 44,
+    "code/HumanEgo/embodied_camera_benchmark_20261130": 153,
+    "code/HumanEgo/embodiment_contact_20261130": 40,
+    "code/HumanEgo/embodiment_eval_20261130": 39,
+    "code/HumanEgo/stack_bowls_20261130/install_stack_bowls_replay27.py": 1,
+    "code/HumanEgo/stack_bowls_20261130/replay27_20261201": 397
+  },
+  "changed_bytes": [
+    {
+      "path": "workflows/hybrid/README.md",
+      "original_sha256": "255e4465c5e5814e1b0ea25f4d21f782187d0866f83129d62648e58ad3390a3d",
+      "sanitized_sha256": "fa45704c0be070f8cc066c540ad7e3dfd694fdb7ae9bcc14c4680527f97b0596"
+    },
+    {
+      "path": "workflows/hybrid/metadata/data/humanego/ours_head_right_20261127_maskfix_final/manifest.json",
+      "original_sha256": "512b7eef3cedc7d4e589d8023d05dd6bdafabb71197d3dccff5284bb4b51f32f",
+      "sanitized_sha256": "fc1161bd746ef3c9d6b3ef0817b90a7382c46b0bf15992a96923b326638e5b4e"
+    },
+    {
+      "path": "workflows/hybrid/metadata/others/humanego/ours_head_right_20261127/maskfix/ours_rgb/config.json",
+      "original_sha256": "73b2fd6fad382dc585a4607f67b142614741eb3c73f0da92cfc5b54173e09f99",
+      "sanitized_sha256": "bef055609d38971a891c9dc5838fefeef3b6fb55a35c0bc3490b0cb9ff85b61a"
+    },
+    {
+      "path": "workflows/hybrid/metadata/others/humanego/ours_head_right_20261127/maskfix/ours_rgbd/config.json",
+      "original_sha256": "44b99562e44d1a386a628a692120a3cdb795db76e7209d1038a694bfffca1ee7",
+      "sanitized_sha256": "d3844dbe4008a56e5e9261f2f906c246c80868a9453475b436ab27624b951050"
+    },
+    {
+      "path": "workflows/hybrid/metadata/others/humanego/red_block_bowl_flowmatching_20261130/hybrid_2000_20261201/training/config.json",
+      "original_sha256": "6e33c2201bf62cb5ef0bc9ee59f967a090f2e0f54063a15ef084dc4fe655206f",
+      "sanitized_sha256": "cac08f9f838faf2e5bc4e941fffacac23d7759d3a5190f7d02f7b1da1c70c518"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_100_1_replay_20261202/native_red100.py",
+      "original_sha256": "1b0a2a554d7ffb6cb51b7f0c694541a3439d2c0547b40e2bdb2c3e7051375705",
+      "sanitized_sha256": "f43e7c9cee4f2bbaec0dc829754b07383dfc51691c2cfba9341d76b2dfa03763"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_100_1_replay_20261202/red_adapter100.py",
+      "original_sha256": "7f377e5c3da4bf6a5efb7fb23113c8eb5fbe8f26b50d4b6f581954db33dd0967",
+      "sanitized_sha256": "646cf4a777c4b9489b563290d896fa8c1c407a0adc6dd8251f6b325f4ce35637"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_100_1_replay_20261202/setting100.py",
+      "original_sha256": "f7ca6c6ad9d6874ab2a6be7d98db2337c836faaabb4043ce421f544d322bf298",
+      "sanitized_sha256": "a33c0e986a7872cc418018d8d91178a43c0df86cb57f40538b48f158dc0106da"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_2000ep_20261202/native_red2000.py",
+      "original_sha256": "b116773c99d254a67086a41e48b28f835f29cd19bd7412ceaed26cf84e40f902",
+      "sanitized_sha256": "c6e579b835b2a13825f60718355ebe32e39ab11c4cba05594e22e9e1d23b19ac"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_2000ep_20261202/red_adapter2000.py",
+      "original_sha256": "a78ea044dcc565c06dc2525c978b684ea2b9f702b410c297bf0fe8e2d07cae25",
+      "sanitized_sha256": "8f95305ad5714c70fd4ea2dcb035f3be7e8869bf56b4308fc895e41890c7dcc0"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_2000ep_20261202/setting2000.py",
+      "original_sha256": "da410bda91c2eb5813e69f7be160672ddeba249d343e5046bc4a6dd660cc41d5",
+      "sanitized_sha256": "f8251d5f80a24d33599d195fb639d97f4766835de347e56468ba2f68b4c9d996"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_20261202/native_red49.py",
+      "original_sha256": "528c6039f3de07b1541771ce68471ac5dadbd5925c928951ed6ee77355485d8d",
+      "sanitized_sha256": "957a7dc330fc9877752682aeebe8744a8ef6fd74fcae3871aa9b8383f1ff4006"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_20261202/piper_calibrated.xml",
+      "original_sha256": "606051e6c54f04ed3ee0ed984543f61cb9456941a90852d59552ed58c1c57842",
+      "sanitized_sha256": "94c8980e5d1ad06fa771bfd058509401e7fdb6bc6ef2cbb8f4a8c96e41a308d4"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_20261202/prepare_lemon49.py",
+      "original_sha256": "96d2506d9a8f35ae6d75c2b020b22472e92117f0de6dd1b029c35f1573288576",
+      "sanitized_sha256": "3cbda15f8d9ea5112d2d7aada8ece64c11a58b67c5eac8e1b224469beb1acf6b"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_20261202/setting49.py",
+      "original_sha256": "571053b537529198548589d9a6589556a1d5659d3638823f12b303f429c59645",
+      "sanitized_sha256": "e89810d6a5d31aeacae8e3c62a2e0565ce1fcf7ce51f0a29cb084dd32f8d7dbd"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_front_20261202/front_geometry.py",
+      "original_sha256": "55ad7f811c5ef3daecb3bc9d173017c3e5930fa020409aab596521223e573864",
+      "sanitized_sha256": "58e0b78f4787b1a84285a4715a416e5f2253576542a7df65c0e2c4cefa3b0f8a"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_front_20261202/report_front.py",
+      "original_sha256": "cd13bb27654d1eeb75922d833d1a8e86f1c0af53f14d0c7a823a8d2a03ca82de",
+      "sanitized_sha256": "a04ecadd70861c65dea0dfff0741aaef4c345b4d8efca4222d14dcce2346c85c"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_front_20261202/sweep.py",
+      "original_sha256": "44c5e3046fc6fdb7bfcf7d8b18c3210ec1c8be24a299a693c89f964f2feb3413",
+      "sanitized_sha256": "95c1f4ac8bf6355e13ceb49c93f82636bf6963a02b73e3d09db11b2a59e4e30c"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_front_20261202/train_front.py",
+      "original_sha256": "8cbae9c57a8325f4b25f2c257bbfc9ec45857807d71d9950ecf872b9a1eb9aa2",
+      "sanitized_sha256": "c47a0cf1ef7ebbce4ea560ed6bd0517e85566b241fa5cfa9c5211d73d7971dc5"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_front_20261202/virtual_front.py",
+      "original_sha256": "b9710946e9a36148e5a1d41e23e4cc1b07f0bec227ff9143e8c7820855b71c93",
+      "sanitized_sha256": "ee2ce3be6fb3617591150bbcfe613b08d9d722bcf44afca0344b075e3674d3eb"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_replay_retest_20261202/red_adapter_mount.py",
+      "original_sha256": "962d251f8b4ff58838189c34c6c121c1615eeb735c67f208714fa9ce627aa370",
+      "sanitized_sha256": "d52cff92c773ae84a188f75c5f3543da2f697739a6edeede2b921d8ef802e825"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_replay_retest_20261202/red_adapter_retest.py",
+      "original_sha256": "7b415507ee826d5dd436d34c1fe22081e1d63b45ea0e296f10f2d63fe4d3fd0b",
+      "sanitized_sha256": "e5348541a93f206a1f1241c0d7ec5017efccb46653edeb246b0b5f0c08e6c294"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_replay_retest_20261202/red_mount_retest.py",
+      "original_sha256": "c7f1c929f7a1c692a996e8d2439f01ed6b975c24f474c015cb283a63164ae9ce",
+      "sanitized_sha256": "d86979a0d263af8f4d4c3d7bee26c62aa5341e3be956a84948cafd1ae295d680"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_replay_retest_20261202/red_retest.py",
+      "original_sha256": "5d1f13c317103aa3b4092d86c0c0d5646789e8554b4506b8bb99f0c2ca061294",
+      "sanitized_sha256": "444cb17982505397d17226cc1380e2dee95c50aa9af004c7217624b091098120"
+    },
+    {
+      "path": "engine/code/HumanEgo/ego_49_1_replay_retest_20261202/replay_native.py",
+      "original_sha256": "a110199709f5e39341da778d05cbdf03d742fad2f2a50d7fea13b014fa21f091",
+      "sanitized_sha256": "986544e5de34b014aae7f6b906fb9118e2dc0ba0600e6f9c6c08fde3adb56112"
+    },
+    {
+      "path": "engine/code/HumanEgo/embodiment_contact_v2_20261130/launch_contact_benchmark.py",
+      "original_sha256": "74084363376bbb5ec4bcaedf4e4d04e1455a01fe65fb862ed766463a3920db6e",
+      "sanitized_sha256": "6be2c18dc31b8c88a5f0f490802d9cf036acf0da374f308a2dc68dba996b901d"
+    },
+    {
+      "path": "engine/code/HumanEgo/embodiment_contact_v2_20261130/preours/ego_scene_v1/reconstruct.py",
+      "original_sha256": "142da7cc4ddf9db9116578804fd072ac14179f04a806a8a6dca3d6e4acec258c",
+      "sanitized_sha256": "c8771b56e17f84e19d10b9be3bb5e3835267f61c26156af5433f07567b3c80c2"
+    },
+    {
+      "path": "engine/code/HumanEgo/embodiment_contact_v2_20261130/preours/two_head_marker_ict/prepare_hybrid.py",
+      "original_sha256": "5a77fec38c379a8e99cdf7b1728939d6dec8f16059f1440e7bf6f2bdb21cc2a8",
+      "sanitized_sha256": "f1f42b7107b790c89561f06e01d98713234e54bd5b23a7cb56be4528c3629a27"
+    },
+    {
+      "path": "engine/code/HumanEgo/embodiment_contact_v2_20261130/preours/two_head_marker_ict/replay_dataset.py",
+      "original_sha256": "29c4d2351033241f7d4dca10f2c4d96b7fe45ae15b9a91474636c106794f73c5",
+      "sanitized_sha256": "bcb513d70bf5b48e83179a0b690a60e09a108becf4fb2acc196f7f84d3c525dd"
+    },
+    {
+      "path": "engine/code/HumanEgo/embodiment_contact_v2_20261130/preours/two_head_marker_ict/train.py",
+      "original_sha256": "315b64fb2538bf51f81e673e7d975875b17bdd37d98dd75419adbd8094128cd1",
+      "sanitized_sha256": "a0152c91f4d8a63abefc1c5434318104ed0097def76f254277f1d61304240e0d"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/run_lemon_30hz_evaluations.sh",
+      "original_sha256": "4a893403c09bd7e68f9ef0a5bd13181cacc0d0f5be7ebeab80cdaa631c3dbd1d",
+      "sanitized_sha256": "6717474b0a947ff6b241d18e7933217ae33297ab0110f398afa879879bfaba7e"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/run_lemon_30hz_training.sh",
+      "original_sha256": "6c1668e00d8133372bba17cdbe7345016ceb623ed167ccee5cc168b213ed8bfc",
+      "sanitized_sha256": "224b8e6f39bfc5c32db0b495bea91e9db97d1e760dcb9e40d926356e237b332d"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/run_lemon_cam0_evaluations.sh",
+      "original_sha256": "7123c95f34c37829b4310c0f31f201eb58e7f886a538f1fa77d2987b209df848",
+      "sanitized_sha256": "5a67072c7a4b3230ff0fa0cda8cb91ca1cb6f8c42a3d1e9b52269eac53301f37"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/run_lemon_cam0_training.sh",
+      "original_sha256": "02042cbb6a9b6b8bd0a87758ad140b2a9992e8a6fc036e3a165cd368b5de4e32",
+      "sanitized_sha256": "87983031fd6a07abe3abc44b7bc70f16cb43b1ba2e1e6871e6a9b7cac5e5803b"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/run_lemon_evaluations.sh",
+      "original_sha256": "65d1f406ce70cc09e1380414f6336177bc8b15a037e465a46f7bd793d47c2947",
+      "sanitized_sha256": "51112747e380a86a949d787454f008dedbb6b8709d2d71f586c3ea419635e8d7"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/run_lemon_training.sh",
+      "original_sha256": "79ffb36dfb60f9f274e2286a58bdc11b77d4abc32bcb9d0bced19f92759ac9bc",
+      "sanitized_sha256": "e2f3def71c4895aa62317785c8aeac0ae015601224461772da09dab00039e393"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/run_official_bread.sh",
+      "original_sha256": "70583e960430a6b66358b04aa30ac6b6ab0aa3d05ecbc576ad77c8046ce9ab37",
+      "sanitized_sha256": "f824f95238ef970820bbb42cef87881c6890a961c5539255103108ebc287fed1"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/run_official_bread_single.sh",
+      "original_sha256": "d73c542dd75d5cff3781ff7cf083660d7d5564d67b4347d928cd89bc7ba7cfdf",
+      "sanitized_sha256": "451ff01d7a682d1e6fdc110c3854c51de0323b85ae088a44b88cb10de2daa4b2"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/run_official_bread_single_default.sh",
+      "original_sha256": "146259af1160b825fb0475bb01e421ec5386854fdabc9da2c5ef621221ca9f59",
+      "sanitized_sha256": "a861143975e2561576fbfb2bff92fe6fc5e9145743ef8c948a195fed9df82360"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/upstream/cfg/inference/example_dualarm/RobotArmTrossenLeft.yaml",
+      "original_sha256": "5acc0eb0869b698701a4db8be4e57d4a4573f3c98af70c2fa792e24a006a956a",
+      "sanitized_sha256": "96ada46a893374a37b4878478e19e993e379a227d7da2fb8f8ece97bbb842c4d"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/upstream/cfg/inference/example_dualarm/RobotArmTrossenRight.yaml",
+      "original_sha256": "c958ca2fafa065fbf50aa6310167bd63a46ebc917366f08706f8eb4b993fc3e4",
+      "sanitized_sha256": "39712aceebf7fda996f215f68a3455039c926dad80e2db08aadb2a6e008b93d2"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/upstream/docs/proposed_scene.json",
+      "original_sha256": "194261fdc835c8bf708719c636d6646c3b337cf00a8d68164cb8ee8bffc32e01",
+      "sanitized_sha256": "cea20ce0e970d3507fed4b61bc36ee77c1adbb8eae001445ebc8f52298f97251"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/upstream/simulation/docs/upgrade/real.md",
+      "original_sha256": "10c94a529a678b66f74348beafa5498aff48c90d41756858421af8ad1433793f",
+      "sanitized_sha256": "9776dfcc783867299abc4ad2639519f1fcccb8395a41f2967a7fc1627af854e8"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/upstream/simulation/docs/upgrade/real_notes/human_object_stats.md",
+      "original_sha256": "b306f5daa9909d329b4efecf758c65da88deba93801197440c84524f9f0edb01",
+      "sanitized_sha256": "e2d11d1421c751e4da30119fb6becfe972066ff7a8f4c62e3f3609f14ca51cf4"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/upstream/simulation/docs/upgrade/real_notes/paper_real_numbers.md",
+      "original_sha256": "2f1d7fe80d08265a479da105e6c4660005d6f1557e4cfb885c48a7077eeda696",
+      "sanitized_sha256": "4a504a266dde8e30763d0a913cdcffa806e767ebee03d889290702580e97a915"
+    },
+    {
+      "path": "engine/code/HumanEgo/humanego_paper_repro_20261130/upstream/simulation/docs/upgrade/real_notes/video_inventory.md",
+      "original_sha256": "a2d928ff342c30c5f65109c6c91dd3369ffb163ad08a0906fa351aeb3429f940",
+      "sanitized_sha256": "c330193cf9bde898884116ef3d211c4f75faba4ba54a6c69d2c3b2ca038f1ec5"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_arx_r5_20261201/arx_contact_diagnosis.py",
+      "original_sha256": "f10825e18a4ad32d3600421bef19829b6a509ac5c63e3dd1da50df86318fce18",
+      "sanitized_sha256": "1ff36587681b02630c971cb1f043051f3adf004bae1b03872ab4aa93f643ae7a"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_arx_r5_20261201/mount_screen.py",
+      "original_sha256": "3315324c64863ee5c4d33cd154ac43e3fbc0e58f2e172fec0d6b78abdb7f1406",
+      "sanitized_sha256": "65a7145d0f485079e9d57c97be449d874a8c0a0eec73e2e6ad033ea39a6c3e54"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_arx_r5_20261201/mount_screen_v2.py",
+      "original_sha256": "624185c8ee436941f5fce384a0ac3b6137007235d65617ce55308f7bae2e86a2",
+      "sanitized_sha256": "0d9aa30ec62df994217927e6cbbecbf862ed51f28e16974f724cf6e1ed0c3812"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_grasp_control_eval_20261130/launch_grasp_control.py",
+      "original_sha256": "ba115fb1d6d60b4610cbc690cdb302a61b080286fc807c23bcbc1c8e4bb66d5c",
+      "sanitized_sha256": "270d43a4c0a677ff4dc958fc236d11545cb1ccbef6392d60d37562e0d32b3387"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_grasp_control_eval_20261130/recover_rigid_trace.py",
+      "original_sha256": "f6dfd89c826d6e2f2cdd0fe576cf5367e534e57416e254b43ad444e2172c0b2e",
+      "sanitized_sha256": "d3c77488f462aeffafbfa2a5621ac655357d93f15ce03553d2d385217856b59e"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_grasp_control_eval_20261130/retry_rigid.py",
+      "original_sha256": "0dfb9b516db8b48cf6a0a2c0b6a13b7dec28a0a8c6b1f4c2779bf21d40c17060",
+      "sanitized_sha256": "3fe60ee6c39ac754396ecc5decde83b70d9698e738d2c1c86b7a3561ab085e1e"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_native_replay_20261130/geometry_replay/launch_native.py",
+      "original_sha256": "d15c4f1a6aa525091266e277c5e0b7e488eab475a0d8fe4d6cabc5e99fecf3c3",
+      "sanitized_sha256": "03168760d28507a2a8b32e89e4315c139f3eba3eaaea7fde99a4269041a11256"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_native_replay_20261130/launch_native.py",
+      "original_sha256": "7fc4c7c1d159fb6e78c86793a5633b35f3c7bfa1ea61d280c0e217d9c9cc740c",
+      "sanitized_sha256": "f6467a072d2886974b41a1554b0edf801fce971263484e20ed58ee8de0b795c0"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_right_rgbd_benchmark_20261130/preours/ego_scene_v1/reconstruct.py",
+      "original_sha256": "142da7cc4ddf9db9116578804fd072ac14179f04a806a8a6dca3d6e4acec258c",
+      "sanitized_sha256": "c8771b56e17f84e19d10b9be3bb5e3835267f61c26156af5433f07567b3c80c2"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_right_rgbd_benchmark_20261130/preours/two_head_marker_ict/prepare_hybrid.py",
+      "original_sha256": "5a77fec38c379a8e99cdf7b1728939d6dec8f16059f1440e7bf6f2bdb21cc2a8",
+      "sanitized_sha256": "f1f42b7107b790c89561f06e01d98713234e54bd5b23a7cb56be4528c3629a27"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_right_rgbd_benchmark_20261130/preours/two_head_marker_ict/replay_dataset.py",
+      "original_sha256": "29c4d2351033241f7d4dca10f2c4d96b7fe45ae15b9a91474636c106794f73c5",
+      "sanitized_sha256": "bcb513d70bf5b48e83179a0b690a60e09a108becf4fb2acc196f7f84d3c525dd"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_right_rgbd_benchmark_20261130/preours/two_head_marker_ict/train.py",
+      "original_sha256": "315b64fb2538bf51f81e673e7d975875b17bdd37d98dd75419adbd8094128cd1",
+      "sanitized_sha256": "a0152c91f4d8a63abefc1c5434318104ed0097def76f254277f1d61304240e0d"
+    },
+    {
+      "path": "engine/code/HumanEgo/lemon_right_rgbd_benchmark_20261130/reference_metadata.json",
+      "original_sha256": "004b41d68b06787a611ecae2bdcdb2416c417b72d76bf445b68378d2442e05c7",
+      "sanitized_sha256": "e7547387851d1dfa2c61538359c79e7ee980ab9ccb2ca2ab41705d9e908a6b31"
+    },
+    {
+      "path": "engine/code/HumanEgo/matched_humanego_replay_20261202/run_lemon_matched.sh",
+      "original_sha256": "c75af7a99cf9f50187eef4dba8039f7a4df2c520e7c83f783308257ebef2e418",
+      "sanitized_sha256": "528e000d5b11661dcdc09f5b5387ec9a9c7d231beb0109c4347a50327a7348a8"
+    },
+    {
+      "path": "engine/code/HumanEgo/matched_humanego_replay_20261202/verify_matched_lemon.py",
+      "original_sha256": "8079cf8311cfc629b33fd8fbf9a1b0474b5e053af041c09fb83451a5bef3ed66",
+      "sanitized_sha256": "9ef4f3cdffbe159794c1d4be88cd8fa81f9318a4cfe27c77b80bc4b7f012b395"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/audit_results.py",
+      "original_sha256": "b2ab5fcf29bbc714ec592dd9e3e03d27a5c19bb6014f08b1770daeb53f8c673c",
+      "sanitized_sha256": "1f839e5c82983d5c5fb3242efe53e8866f1140ef84c735f82e30ce043e56c2b0"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/audit_training.py",
+      "original_sha256": "51bb23f9c4783aad948e0f173c7c2d836bb301ee9ff5ab44d5c580665cdaae19",
+      "sanitized_sha256": "e2303965f13b02930350cd5f592592f06c398d68a3c6b2944421996958dc6fab"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/audit_training_region.py",
+      "original_sha256": "1227c45ba98dcdfda61438ba45ace3659c550e73e4fee859399f7aa9722a4340",
+      "sanitized_sha256": "d04b0fdc3e5242a0e33aea261c10bca29b37d007c6aa04236301db37752cfd9b"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/drawer_native.py",
+      "original_sha256": "5a9bb995813b9c58c8cd899e1c70ca8366f05819e6d98164b3c8163b1e505b42",
+      "sanitized_sha256": "cdafc42aa94c8c20b15e120a6fef900e480302e39ad6154d9fa1cb1d84a56996"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/env_run.py",
+      "original_sha256": "608cf2eb078e02b70b891eb8730173d7f667a93014091008d34892c6992fb5ba",
+      "sanitized_sha256": "d7112e9a9df1d8604547e51b9706e38ed626646053c8bfc43adb2f64e341278b"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/native_stack.py",
+      "original_sha256": "204512b473a49a4946a47e3e156c90c33f581b92198c7cdf45ce9f8857dff4b2",
+      "sanitized_sha256": "cd28f2e2c29f5913afd1e257c583f913f02b3b9d360fff8c81008b6ac3d062a9"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/paired_cameras.py",
+      "original_sha256": "a3a51f5e4b5bb550a22622f9a8113ba6857d8f99fe691852104ffabd6ddf14cf",
+      "sanitized_sha256": "05040b190639067202b926c9966890852d832626fbc8d13bc757cb1869bda922"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/paired_red_engine.py",
+      "original_sha256": "eb4659148c9dd12bea52dff06f17398f9db93b91f30aea229a7a5e7cc2db33c5",
+      "sanitized_sha256": "317ee142994dacacbac5877223d585c3f97cad4b6f6b323f1f2be688a7c2809e"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/red_data.py",
+      "original_sha256": "42d820e9d17b998f462c519cf7ac82048623184e787bc98cf4d9193b9a4b282d",
+      "sanitized_sha256": "2cb364e63ebd5458f69959123a37dd57e1a78bc1d9af6f58c353ab30518efad6"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/red_replay.py",
+      "original_sha256": "e75577823b7479ac1c028f834adaea4a091a15fe34aacee7a6045afca4394c09",
+      "sanitized_sha256": "cb4e7f2bed5ade1a2d353b5084e2ddfe2a332c2734ac2e1c82585059d79ff76e"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/settings.py",
+      "original_sha256": "c91fc6dce57129c3837c675a403875b412eee56b8fd237808101fe85698ef57d",
+      "sanitized_sha256": "de3c7016fa09fc613a49cda2e6f1f3a45e01bb48694f6faca298368c7e644be5"
+    },
+    {
+      "path": "engine/code/HumanEgo/paired_settings_20261202/sitecustomize.py",
+      "original_sha256": "c396de0dd277502b87216e860903a75fb510e4351e08b6da79b6d3726951ffee",
+      "sanitized_sha256": "77565cff75052b8093a1770d40cba0de9d3b2b3b6aa40e59a7859244ebc56898"
+    },
+    {
+      "path": "engine/code/HumanEgo/preprocess/EmbodimentCleanRGB.md",
+      "original_sha256": "d0b2c35807ce309b968d08a2492cf5b643392919e92e74a6b9bd023da28017e8",
+      "sanitized_sha256": "df92b4399da7a23f3425769f57b60002874d566248678ffc4e54c1e2a8165bcd"
+    },
+    {
+      "path": "engine/code/HumanEgo/preprocess/HumanEgoZED_README.md",
+      "original_sha256": "911adafc3c05a8620089397882c008dd11ebd8ec22a77bcbb5c776d7484093a5",
+      "sanitized_sha256": "953508b4dade5bbd2b5bdbd187fdf18e1e6c6a8a59b38025c1c9db88f92edd77"
+    },
+    {
+      "path": "engine/code/HumanEgo/red_block_bowl_51_20261130/reuse_existing.py",
+      "original_sha256": "010c108d13e36de1b698f953f2a7c35d557f5e046700ac776299a8263612814b",
+      "sanitized_sha256": "e5f3e6582c19c5172b5db3e8b17e4fb0e8f33e57f2f21235b2e5bd414017ea16"
+    },
+    {
+      "path": "engine/code/HumanEgo/red_block_bowl_flowmatching_20261130/arx_r5_20261201/evaluate_native_red.py",
+      "original_sha256": "7db1bbfdc9c0580fcadbd247faa97713ef052189d850c2d4e19a72eb0138b8f6",
+      "sanitized_sha256": "0d6bf0804e1ade418cd7624c61dde1391e542d349205e150831649ac72c1092a"
+    },
+    {
+      "path": "engine/code/HumanEgo/red_block_bowl_flowmatching_20261130/arx_r5_virtual_gripper_20261202/evaluate_native_red.py",
+      "original_sha256": "da830a8668627b6acf6ce703066675dc673e6fe7c686e96e52a69378d05525fa",
+      "sanitized_sha256": "85fa82e829134d41d320fe50a2ce59963fdcc73420fa6687e94ac95476a9f0cb"
+    },
+    {
+      "path": "engine/code/HumanEgo/red_block_bowl_flowmatching_20261130/evaluate_red_humanego.py",
+      "original_sha256": "2ba079c7144febb2a9745704c1dc7a6d192d70017535e79f2e4dcfdd44953a30",
+      "sanitized_sha256": "34f24e28eac8ce190aeda39bbc37fd57c2358751649c8c821048879c6ec41f27"
+    },
+    {
+      "path": "engine/code/HumanEgo/red_block_bowl_flowmatching_20261130/hybrid_2000_20261201/red_hybrid_geometry.py",
+      "original_sha256": "da0a43a4ef97e338ca93e62db710dcfea83828f853bc50a0e43f008fdf97ebba",
+      "sanitized_sha256": "44cf0b7887fff6565e702cd0cff2371cbcda144b5c82ec1eee1df709c6c55b17"
+    },
+    {
+      "path": "engine/code/HumanEgo/red_block_bowl_flowmatching_20261130/native_four_20261201/evaluate_native_red.py",
+      "original_sha256": "de391ea87b5a670c8d56896a8ea9b4085199246a92cd2015a16a2bef8e157549",
+      "sanitized_sha256": "a826088f665e11e1b8db337c3ddcaaec22225cb36aeb60c91a5fbdf23439bba9"
+    },
+    {
+      "path": "engine/code/HumanEgo/red_block_bowl_flowmatching_20261130/sr100_20261201/evaluate_red_humanego.py",
+      "original_sha256": "29edaf626292644cf8fc8b28146e21001cafaebd6f7dd7bd9c73c6d08da079aa",
+      "sanitized_sha256": "e51ad07f849cadf42c86b14586d2aa27ed2750d1c403aec77f026d4b38d1cec7"
+    },
+    {
+      "path": "engine/code/HumanEgo/red_block_bowl_flowmatching_20261130/test_red_humanego.sh",
+      "original_sha256": "c18eae7a63b7484490bb1db02535d10c6cf4021fe9750ee689f88b0bfb93eb40",
+      "sanitized_sha256": "37a132d392fb87212b168ec2c4ca6296635cd4703b31d59c1adeea47d0816c00"
+    },
+    {
+      "path": "engine/code/HumanEgo/red_block_bowl_flowmatching_20261130/test_red_ours.sh",
+      "original_sha256": "1b90c9354944d5f558bce2f5359311be4230b128ce92700c51a1dadee0187b3a",
+      "sanitized_sha256": "bab880d3caa72d0c24587e44b4298d00d5b40640eebf1c19a0183aeae78c2e8c"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/best_post_process/README.md",
+      "original_sha256": "0663ce422f15a5f6fa1ac2fd3dcab6630daee2f55f590eb772508e6fbcbc2ac0",
+      "sanitized_sha256": "ac84f23df9bd06afa524ab9de3d4585ef325b8970895adc268b7be8c0d8ffb6d"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/cfg/inference/example_dualarm/RobotArmTrossenLeft.yaml",
+      "original_sha256": "5acc0eb0869b698701a4db8be4e57d4a4573f3c98af70c2fa792e24a006a956a",
+      "sanitized_sha256": "96ada46a893374a37b4878478e19e993e379a227d7da2fb8f8ece97bbb842c4d"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/cfg/inference/example_dualarm/RobotArmTrossenRight.yaml",
+      "original_sha256": "c958ca2fafa065fbf50aa6310167bd63a46ebc917366f08706f8eb4b993fc3e4",
+      "sanitized_sha256": "39712aceebf7fda996f215f68a3455039c926dad80e2db08aadb2a6e008b93d2"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/docs/proposed_scene.json",
+      "original_sha256": "194261fdc835c8bf708719c636d6646c3b337cf00a8d68164cb8ee8bffc32e01",
+      "sanitized_sha256": "cea20ce0e970d3507fed4b61bc36ee77c1adbb8eae001445ebc8f52298f97251"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/preours/ego_scene_v1/README.md",
+      "original_sha256": "45b3ab71ff4daa8713de10fa3b7981155d6124aa595dc87fba7ae2682c93f777",
+      "sanitized_sha256": "298cbeca4575a5bd375f7155062b7d992a0bb96f3111597a07b1bf92c540d5b1"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/preours/ego_scene_v1/reconstruct.py",
+      "original_sha256": "142da7cc4ddf9db9116578804fd072ac14179f04a806a8a6dca3d6e4acec258c",
+      "sanitized_sha256": "c8771b56e17f84e19d10b9be3bb5e3835267f61c26156af5433f07567b3c80c2"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/preours/two_head_marker_ict/README.md",
+      "original_sha256": "9de421ad5e35cc549e25a609bc01fe011160d3fcaf9a91d7f4c89c63f5e3f3a7",
+      "sanitized_sha256": "cf704ab1767490b50231a89c49eda1458c060815d752cacf3cf17397b02082c1"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/preours/two_head_marker_ict/prepare_hybrid.py",
+      "original_sha256": "5a77fec38c379a8e99cdf7b1728939d6dec8f16059f1440e7bf6f2bdb21cc2a8",
+      "sanitized_sha256": "f1f42b7107b790c89561f06e01d98713234e54bd5b23a7cb56be4528c3629a27"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/preours/two_head_marker_ict/replay_dataset.py",
+      "original_sha256": "29c4d2351033241f7d4dca10f2c4d96b7fe45ae15b9a91474636c106794f73c5",
+      "sanitized_sha256": "bcb513d70bf5b48e83179a0b690a60e09a108becf4fb2acc196f7f84d3c525dd"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/preours/two_head_marker_ict/train.py",
+      "original_sha256": "315b64fb2538bf51f81e673e7d975875b17bdd37d98dd75419adbd8094128cd1",
+      "sanitized_sha256": "a0152c91f4d8a63abefc1c5434318104ed0097def76f254277f1d61304240e0d"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/preprocess/EmbodimentCleanRGB.md",
+      "original_sha256": "d0b2c35807ce309b968d08a2492cf5b643392919e92e74a6b9bd023da28017e8",
+      "sanitized_sha256": "df92b4399da7a23f3425769f57b60002874d566248678ffc4e54c1e2a8165bcd"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/preprocess/HumanEgoZED_README.md",
+      "original_sha256": "911adafc3c05a8620089397882c008dd11ebd8ec22a77bcbb5c776d7484093a5",
+      "sanitized_sha256": "953508b4dade5bbd2b5bdbd187fdf18e1e6c6a8a59b38025c1c9db88f92edd77"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/ACT_HUMANEGO_RGB.md",
+      "original_sha256": "6e94de9150c42c3ac785f9b8a11581e31d2e32c4d9a34429efbce281140a13ad",
+      "sanitized_sha256": "31860e5e18f42cb16237421b6a9797828fea754e4b18bbf21c9a7bed51fab1d5"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/ACT_HUMANEGO_RGB_ABSOLUTE.md",
+      "original_sha256": "6c563309fee7686b76470996d93cce1410f84161b565189cd47a93a16e5903a6",
+      "sanitized_sha256": "e3c4565ffc287241969f2d404ce069b1cf85ead52008b8dde7638689f361d6ef"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/ACT_RGB_DELTA.md",
+      "original_sha256": "183402165c2968bbe03f49cb0c35205f54f4a68ded422a373cc9b8f8cc501881",
+      "sanitized_sha256": "31fb180b1732412335fba86d32358efeae2dfe047448c42ea175d2bdfc3b9a7e"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/activate_wilor_binary_gripper_remote.py",
+      "original_sha256": "6e5e265b0c4d047ab8ec89862f363b95d20207077b369f6d4ebc2e8b9eb58730",
+      "sanitized_sha256": "5a59169a1bbcdfecda9a73bba12bf6334cb019bb5f56b90061a2f045ce4700ad"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/activate_wilor_v5_remote.py",
+      "original_sha256": "ea7bc6ff0289d08c3c882e1402d3f242b7aa1515860cb0ee1567d95a031fb45b",
+      "sanitized_sha256": "7e40b96fc7f2776faa002f1b7348d8bbc58671d569573f9074a7a1f045770631"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/activate_wilor_v6_remote.py",
+      "original_sha256": "117509dda26c1abcd3904df2823d7cb277003e3514c6f1560839b4373522e19c",
+      "sanitized_sha256": "fb270ec057f7c432ec5e382177f351eaa1a676662cb88db3409685ce363e055c"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/audit_1110_remote.py",
+      "original_sha256": "49dc865189bffaaa28453d6853e802fc8f735c26c7eca126e065c429ffe5c97b",
+      "sanitized_sha256": "f1159b25d2cf0974c804b8e9e6fb478e591e87f26c92f5a2bfcc9102900ea067"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/audit_remote_data_stability.py",
+      "original_sha256": "d1e759a0c05233ebfbdaf9f4e609f84750c24105ac785d4cde03743aa0b0208b",
+      "sanitized_sha256": "4c7c2404981194182288242a30522b5b073b9b0cdfe730a6e6b50632a44a3e09"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/audit_remote_npz_stability.py",
+      "original_sha256": "ceca1649aa54773a618152dc4cc782a8ab24f5c6015f7facd991ae82dc81be0f",
+      "sanitized_sha256": "a29e2e57160f69d2c6ff763171ba48099e756cada83bcbcbc5fcb53370669afb"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/check_our_data_robot_act.py",
+      "original_sha256": "277dc789745bd94c22f044bff838bd99d67ba5d33a1c7aab0f68f86bc6c9d297",
+      "sanitized_sha256": "68cbec699d55ed37be01313a1adc61a677b62cd7b4bcb83e823dae8f7476e8dd"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/export_humanego_head_1118.py",
+      "original_sha256": "baf6a69459115e3c11386189f4f366841223f52836a3f8749f206eb4efeb9177",
+      "sanitized_sha256": "3d9a15288f4c5a5ad27293d59035dac462d24b3983477226a2b02a730904922c"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/grasp_nn_v5_replay_entry.py",
+      "original_sha256": "6304dc8ccab78f1a2e332036ae76cfea0cb276882a897f62ff3950681dd97796",
+      "sanitized_sha256": "a944d1c72925779a5a32ba015d395c941f0d91dcc4262f5efb463bc5bcaf96fb"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/package_grasp_act_humanego_absolute.py",
+      "original_sha256": "ed5286d232b54042d3b2a039f17c8c3bade28bb6e90b00d204c7460de52bae90",
+      "sanitized_sha256": "53c05a8e7c7908fc3689a868410d5ec0e2636e671f4ef0bfbcc5a17a154ecce5"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/package_grasp_act_humanego_dual_rgbd.py",
+      "original_sha256": "6551590351fdb036647d7a10043c555e4f72a686ff4eb74c78d04d7ed45aa942",
+      "sanitized_sha256": "84568cbc14c605fc748f1871d4ad91dc463ea86c3833f0db11cf09273b9da2d0"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/package_grasp_act_rgb.py",
+      "original_sha256": "50a49e9b7b25f88c4a8e499dc6c8b2ce7d116b5ee28906c63232bc279797c0ef",
+      "sanitized_sha256": "dcf8beb39043b3b5159f880c923dfd59c32508540bed55bc2892f0f3f6a24f40"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/package_grasp_act_rgb_delta.py",
+      "original_sha256": "914377cb1306429863a4c02a33c549916c04618209ad3f34d6de152a05f6cdb3",
+      "sanitized_sha256": "b6d1e2b894ac90d22eabe50123bd5246970f3b231fe73b80a410419c6e67eb31"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/package_lemon_stereo_marker.py",
+      "original_sha256": "4b0c5bbf39ca2c291cde34d097ccb5d7e30efb2ba61f422578bb2a1d4da6ec47",
+      "sanitized_sha256": "8d7d5f5fd18fcb7acd44d34e316c5218e25c1f93d889c96acad3befe50763629"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/package_oct19_n_v2.py",
+      "original_sha256": "07f0b9001768fdb389a44aadaa6743dad624ec6715e7b7b9499ae716ba73339e",
+      "sanitized_sha256": "4d6c6c77d2b8abe380084223738d03c5ed297a4e118e49d449bb235aaa651d7e"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/package_oct19_replay_3.py",
+      "original_sha256": "44064f7dbc2e5a1d69fa3d80f9a5fde3b6a9c26384e80956a98cc56fc629a2d6",
+      "sanitized_sha256": "6515a5d7f10a21966a891d9fc8a8dead833e62ed02f2a7fd526a74bc65ed3127"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/package_oct22_replay_2.py",
+      "original_sha256": "d54513f526fd84bd3a3f5565e501716f7a8f69d65eb998c75662972d94346608",
+      "sanitized_sha256": "99263200f350baeedf43b474e8d025156297c36c2d1dcc904523fd078b142375"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/prepare_lemon_close090_act_rgbd.py",
+      "original_sha256": "ca60dd7d314d1dad2395f3034ff1bbbee96e60cd5579f7777702bf671d1ef5be",
+      "sanitized_sha256": "2c41e327424356f027a29bf4731cdac49c0f0aaa0c3b07ad48e9bb2595498b92"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/prepare_our_data_robot_act.py",
+      "original_sha256": "9d1f67c6dd525e1f1baf752147a90d7bb374b02499ab9cd3fbb6b47a1ae42928",
+      "sanitized_sha256": "026ec5de012f4fffd4ac3a434611a6d0bcfa11ed5eb595912db85fb95151cdf4"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/process_grasp_nn_v5.py",
+      "original_sha256": "5d3b2fdd26e45eb9240876e6f3bda27bcac2fd3c057b77770dc4cc37adb50dea",
+      "sanitized_sha256": "6f48db5199bbd2daec41262b7026c3fcdce2b3db1f91a249d138aaa954cbab15"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/repair_grasp_transfer_file.py",
+      "original_sha256": "9219ef442f3020480fad64eb7feea75d00c31ad998fbf3ccafe8544b6e08287a",
+      "sanitized_sha256": "09ada5465ab0733ac57835d740ae5bc75f6b359568569e62598d23e40340ae0b"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/resume_grasp_act_dual.py",
+      "original_sha256": "ef40946c5690bf36b12df5bc4f5766e6fa8e4150a45ae8fb737f96b883c33805",
+      "sanitized_sha256": "976e1512c7077e7302bfca4efaecd2fad4583f8a2e09ea553a8fac0e3e4c21c9"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/run_1110_local_pipeline.py",
+      "original_sha256": "4a6889140419962a058a4baeb519f9bf0fe8a0ef14e012e274b80a46b5b90d78",
+      "sanitized_sha256": "80dc644750b0a3f9fce5f560671461e3af88adad0e41820c14681f7681637cf1"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/run_grasp_act_dual.py",
+      "original_sha256": "c521d31152bbee20540b1652bd66b0085086791544b21933b85f5913ca29e7df",
+      "sanitized_sha256": "5d08440f86dd9ffdd8bba3479cfee6da0fb4dea8a11d08b89cd1439955990dc8"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/run_grasp_act_humanego_rgb.py",
+      "original_sha256": "64d624e7708f48236e337af49cce50eeeeadf0a6b507229cdd6d213d63bf8cbd",
+      "sanitized_sha256": "a6e886c1ea8dc42b86548563961bf62843dd18dd29d8ad79e87ae54e4d782543"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/run_grasp_act_humanego_rgb_absolute.py",
+      "original_sha256": "3912d54a6186c3a8e8caf718a113ce805e3d15ffd11a1c6a69e4bcbb9944870c",
+      "sanitized_sha256": "e8f21ade63c4bfb595b20caf5d8c6600a51b8c26098181d798d92b6a11ea4b80"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/run_grasp_act_rgb_delta.py",
+      "original_sha256": "08d2c71c85bfb81b572f7c405e6f2bf80e3bd6da9cf8b91ea323e8c1fadf0bb4",
+      "sanitized_sha256": "90c3962455a10a4fcbb06e11470a71b4ab344747fd88447aa6b23d5950a01491"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/run_humanego_head_1118_experiments.py",
+      "original_sha256": "290c099b5d45e22a2e47113f6678b575b699108ffdc7b1bf0e5d97ad829cbed6",
+      "sanitized_sha256": "73b916059656bebef6b38f6f65530e7d925603a78fafdd6cb095abed1275c917"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/run_lemon_close090_act_rgbd.py",
+      "original_sha256": "b94e73ade5e9418a3c0dfb7de23418ceeef1b8c2cfd44501a0a1fa02d915415f",
+      "sanitized_sha256": "fda8e455dfd711f63de6d32e26d704111e1a33421d8bf62930db50ac74eefaec"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/run_new_skill_1118_remote.py",
+      "original_sha256": "6a3023f8abcdfe980e30422151866c2f8d4032e6e11acd8a63ee2bbf04d9723c",
+      "sanitized_sha256": "2b1015b611bcf2c75572130922d660700ea8de1358a9d59632203f76f4d5a9a2"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/run_nn_v5_stereo.py",
+      "original_sha256": "3ee790867f8c871eed72098c0dc4968001b3aa798a7f250a0680dcc5cbcd7958",
+      "sanitized_sha256": "90f341e785d538a3ca91e0b4dda0955ae87990e55127582bdccc4791c71f7e7d"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/run_postprocessed_act_rgbd.py",
+      "original_sha256": "61d8dee34259ddbd53fda737c74adad1d7ae81fd737f93a50515ebc730f076bc",
+      "sanitized_sha256": "2c70fd3445b2a20bd167ca2e3eaab18f5888c3ffd8b008563eca88a91ee48de2"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/supervise_grasp_transfer.py",
+      "original_sha256": "1bf2e963488469d7c8b0a7ef99da90384e6b5691a3ea3de6eb089565aaef0118",
+      "sanitized_sha256": "e406003c5e492bb770646407fb6fe1feb47ae0a95c179db175c95ab8c643e19a"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/sync_1110_head_review.py",
+      "original_sha256": "c7ce6e459fc01071cb7cca1aefd6aea923ef66412d63853d85a65f3ddc4b9f1c",
+      "sanitized_sha256": "344990274a0acc4beb495cf17e30e61a9e2f69dbf5c09d215183799568da7096"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/sync_lemon_multiview_remote.py",
+      "original_sha256": "e0f44834a94e71af6d7789a0d5a2fcee69887ba508b3f7f3c88fe1504be517ec",
+      "sanitized_sha256": "ab5e553508de6fb4d4cb5f90fd28faa917b16a2fd9343384c4cfc746d20e0c70"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/train_humanego_head_1118.py",
+      "original_sha256": "341d233d834bd6bd4b0c99efc51cc748d4b008ff1906a79789f26019028ed11d",
+      "sanitized_sha256": "c763ae0889b8cb60e4d2b00f952d97ae083455497ec242a800b61bd62f6a2924"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/train_our_data_act.md",
+      "original_sha256": "c6e4fe500e9553376a97d7454cdb97120745eb078d0c8da65441ecd798e6f300",
+      "sanitized_sha256": "80797df06215afe5f49ccc09b33b70774ca0736456d11a5f34cb543ad7740b0f"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/transfer_our_data_lossless.py",
+      "original_sha256": "c27e0c4d2dfaa3b7cc65c4a2452de93b936c7ddd4532cf3572614295529991fc",
+      "sanitized_sha256": "1945689e5e19ae741377418c7ffec44960a7bc8b39a49ab27713fd5f6983a7c9"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/upload_grasp_act_humanego_absolute.py",
+      "original_sha256": "322c677c8163c40bccd7a7a19fedc9462eaff94af3349dcbb46876ddd0561ddd",
+      "sanitized_sha256": "179577d6157a2bb8dbefe209bc335765299b6d220191bdc812d81593107b978e"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/upload_grasp_act_humanego_dual_rgbd.py",
+      "original_sha256": "4fcb52697e829c9ceaf25e38e53d785d90240d726736a3081690e6d8e567ab92",
+      "sanitized_sha256": "2802128ca363b38a4ad0895d777ee7ea536a2b9b63bd1e17ba5b3a966115ba30"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/upload_grasp_rgb_delta_policy.py",
+      "original_sha256": "bbb34b26b7d9d2fa76537dd65e8a70f287299a9e066108377516973190a73c87",
+      "sanitized_sha256": "c30f322907f484c6b2816c1d35c17c8bfda8cea98080f5ab699a0c5f9687fda5"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/upload_grasp_rgb_policy.py",
+      "original_sha256": "bd00b266b36e2226f55fa58156665c7dff85e89836ab19454aea5ba2e89a47f7",
+      "sanitized_sha256": "7ff4cc9fdc8ce5fc7cb5fe35ece4e1bc97989d80b44967cd76444d5468dd5f68"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/upload_nn_v1.py",
+      "original_sha256": "5229439dc4b76af10710920a05729a3e1f813ad79bd09c2268c4bccb6da313c4",
+      "sanitized_sha256": "94dbe507c2897c5cf2f8ddd5bdb610f882aa8ec6d19c8c7783e1ff0235d1bd7e"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/upload_oct22_nv34_videos.py",
+      "original_sha256": "4308e795e8334cccd15c1aed40c09e4c47881151cf2d1bbaebdadd0f89d02842",
+      "sanitized_sha256": "8ad2472d322469d951ed1de3b3108769361dfc9ea12be3458d244d1357a8712a"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/upload_verified_hand_release.py",
+      "original_sha256": "e7e5db977577ea454c8d98e210ff079bf4fc89f4a925740d553907c6cd9edba6",
+      "sanitized_sha256": "ff1676952eff19d52028650c3aac91cd402d9f1871831d11d90010f1a83451e3"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/verify_1109_transfer.py",
+      "original_sha256": "bf54a20a7147ed8c74ecb42f56191db2139828598f23b1c2913a9e59d0a96956",
+      "sanitized_sha256": "6cf6a0b6f620f57ec3e7f37f239fd7b63e879463f39cc7f425965b325dcfb3ff"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/visualize_our_data_robot_replay.py",
+      "original_sha256": "8aa540b10d7afe9fcecbf788bc6a40dff9767e716086631c81adf590a1373227",
+      "sanitized_sha256": "72170955d16c835648baf39eca5e9fa81fe895d085e6ec9b854e0d70e4fdac1f"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/scripts/wilor_v3_orientation_basis.json",
+      "original_sha256": "0659c241e9f69ae47792e007772f8f038363b84e6025b4b5cd5138f5d0b70332",
+      "sanitized_sha256": "2ff7e01fcb54fa96e2ba18199f14668ee9c4ce8490765d3eef3030f77ae8abda"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/simulation/docs/upgrade/real.md",
+      "original_sha256": "10c94a529a678b66f74348beafa5498aff48c90d41756858421af8ad1433793f",
+      "sanitized_sha256": "9776dfcc783867299abc4ad2639519f1fcccb8395a41f2967a7fc1627af854e8"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/simulation/docs/upgrade/real_notes/human_object_stats.md",
+      "original_sha256": "b306f5daa9909d329b4efecf758c65da88deba93801197440c84524f9f0edb01",
+      "sanitized_sha256": "e2d11d1421c751e4da30119fb6becfe972066ff7a8f4c62e3f3609f14ca51cf4"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/simulation/docs/upgrade/real_notes/paper_real_numbers.md",
+      "original_sha256": "2f1d7fe80d08265a479da105e6c4660005d6f1557e4cfb885c48a7077eeda696",
+      "sanitized_sha256": "4a504a266dde8e30763d0a913cdcffa806e767ebee03d889290702580e97a915"
+    },
+    {
+      "path": "engine/code/HumanEgo/repo/simulation/docs/upgrade/real_notes/video_inventory.md",
+      "original_sha256": "a2d928ff342c30c5f65109c6c91dd3369ffb163ad08a0906fa351aeb3429f940",
+      "sanitized_sha256": "c330193cf9bde898884116ef3d211c4f75faba4ba54a6c69d2c3b2ca038f1ec5"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/ACT_HUMANEGO_RGB.md",
+      "original_sha256": "6e94de9150c42c3ac785f9b8a11581e31d2e32c4d9a34429efbce281140a13ad",
+      "sanitized_sha256": "31860e5e18f42cb16237421b6a9797828fea754e4b18bbf21c9a7bed51fab1d5"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/ACT_HUMANEGO_RGB_ABSOLUTE.md",
+      "original_sha256": "6c563309fee7686b76470996d93cce1410f84161b565189cd47a93a16e5903a6",
+      "sanitized_sha256": "e3c4565ffc287241969f2d404ce069b1cf85ead52008b8dde7638689f361d6ef"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/ACT_RGB_DELTA.md",
+      "original_sha256": "183402165c2968bbe03f49cb0c35205f54f4a68ded422a373cc9b8f8cc501881",
+      "sanitized_sha256": "31fb180b1732412335fba86d32358efeae2dfe047448c42ea175d2bdfc3b9a7e"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/activate_wilor_binary_gripper_remote.py",
+      "original_sha256": "6e5e265b0c4d047ab8ec89862f363b95d20207077b369f6d4ebc2e8b9eb58730",
+      "sanitized_sha256": "5a59169a1bbcdfecda9a73bba12bf6334cb019bb5f56b90061a2f045ce4700ad"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/activate_wilor_v5_remote.py",
+      "original_sha256": "ea7bc6ff0289d08c3c882e1402d3f242b7aa1515860cb0ee1567d95a031fb45b",
+      "sanitized_sha256": "7e40b96fc7f2776faa002f1b7348d8bbc58671d569573f9074a7a1f045770631"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/activate_wilor_v6_remote.py",
+      "original_sha256": "117509dda26c1abcd3904df2823d7cb277003e3514c6f1560839b4373522e19c",
+      "sanitized_sha256": "fb270ec057f7c432ec5e382177f351eaa1a676662cb88db3409685ce363e055c"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/audit_1110_remote.py",
+      "original_sha256": "49dc865189bffaaa28453d6853e802fc8f735c26c7eca126e065c429ffe5c97b",
+      "sanitized_sha256": "f1159b25d2cf0974c804b8e9e6fb478e591e87f26c92f5a2bfcc9102900ea067"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/audit_remote_data_stability.py",
+      "original_sha256": "d1e759a0c05233ebfbdaf9f4e609f84750c24105ac785d4cde03743aa0b0208b",
+      "sanitized_sha256": "4c7c2404981194182288242a30522b5b073b9b0cdfe730a6e6b50632a44a3e09"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/audit_remote_npz_stability.py",
+      "original_sha256": "ceca1649aa54773a618152dc4cc782a8ab24f5c6015f7facd991ae82dc81be0f",
+      "sanitized_sha256": "a29e2e57160f69d2c6ff763171ba48099e756cada83bcbcbc5fcb53370669afb"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/check_our_data_robot_act.py",
+      "original_sha256": "277dc789745bd94c22f044bff838bd99d67ba5d33a1c7aab0f68f86bc6c9d297",
+      "sanitized_sha256": "68cbec699d55ed37be01313a1adc61a677b62cd7b4bcb83e823dae8f7476e8dd"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/grasp_nn_v5_replay_entry.py",
+      "original_sha256": "6304dc8ccab78f1a2e332036ae76cfea0cb276882a897f62ff3950681dd97796",
+      "sanitized_sha256": "a944d1c72925779a5a32ba015d395c941f0d91dcc4262f5efb463bc5bcaf96fb"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/package_grasp_act_humanego_absolute.py",
+      "original_sha256": "ed5286d232b54042d3b2a039f17c8c3bade28bb6e90b00d204c7460de52bae90",
+      "sanitized_sha256": "53c05a8e7c7908fc3689a868410d5ec0e2636e671f4ef0bfbcc5a17a154ecce5"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/package_grasp_act_humanego_dual_rgbd.py",
+      "original_sha256": "6551590351fdb036647d7a10043c555e4f72a686ff4eb74c78d04d7ed45aa942",
+      "sanitized_sha256": "84568cbc14c605fc748f1871d4ad91dc463ea86c3833f0db11cf09273b9da2d0"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/package_grasp_act_rgb.py",
+      "original_sha256": "50a49e9b7b25f88c4a8e499dc6c8b2ce7d116b5ee28906c63232bc279797c0ef",
+      "sanitized_sha256": "dcf8beb39043b3b5159f880c923dfd59c32508540bed55bc2892f0f3f6a24f40"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/package_grasp_act_rgb_delta.py",
+      "original_sha256": "914377cb1306429863a4c02a33c549916c04618209ad3f34d6de152a05f6cdb3",
+      "sanitized_sha256": "b6d1e2b894ac90d22eabe50123bd5246970f3b231fe73b80a410419c6e67eb31"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/package_lemon_stereo_marker.py",
+      "original_sha256": "4b0c5bbf39ca2c291cde34d097ccb5d7e30efb2ba61f422578bb2a1d4da6ec47",
+      "sanitized_sha256": "8d7d5f5fd18fcb7acd44d34e316c5218e25c1f93d889c96acad3befe50763629"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/package_oct19_n_v2.py",
+      "original_sha256": "07f0b9001768fdb389a44aadaa6743dad624ec6715e7b7b9499ae716ba73339e",
+      "sanitized_sha256": "4d6c6c77d2b8abe380084223738d03c5ed297a4e118e49d449bb235aaa651d7e"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/package_oct19_replay_3.py",
+      "original_sha256": "44064f7dbc2e5a1d69fa3d80f9a5fde3b6a9c26384e80956a98cc56fc629a2d6",
+      "sanitized_sha256": "6515a5d7f10a21966a891d9fc8a8dead833e62ed02f2a7fd526a74bc65ed3127"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/package_oct22_replay_2.py",
+      "original_sha256": "d54513f526fd84bd3a3f5565e501716f7a8f69d65eb998c75662972d94346608",
+      "sanitized_sha256": "99263200f350baeedf43b474e8d025156297c36c2d1dcc904523fd078b142375"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/prepare_lemon_close090_act_rgbd.py",
+      "original_sha256": "ca60dd7d314d1dad2395f3034ff1bbbee96e60cd5579f7777702bf671d1ef5be",
+      "sanitized_sha256": "2c41e327424356f027a29bf4731cdac49c0f0aaa0c3b07ad48e9bb2595498b92"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/prepare_our_data_robot_act.py",
+      "original_sha256": "9d1f67c6dd525e1f1baf752147a90d7bb374b02499ab9cd3fbb6b47a1ae42928",
+      "sanitized_sha256": "026ec5de012f4fffd4ac3a434611a6d0bcfa11ed5eb595912db85fb95151cdf4"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/process_grasp_nn_v5.py",
+      "original_sha256": "5d3b2fdd26e45eb9240876e6f3bda27bcac2fd3c057b77770dc4cc37adb50dea",
+      "sanitized_sha256": "6f48db5199bbd2daec41262b7026c3fcdce2b3db1f91a249d138aaa954cbab15"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/repair_grasp_transfer_file.py",
+      "original_sha256": "9219ef442f3020480fad64eb7feea75d00c31ad998fbf3ccafe8544b6e08287a",
+      "sanitized_sha256": "09ada5465ab0733ac57835d740ae5bc75f6b359568569e62598d23e40340ae0b"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/resume_grasp_act_dual.py",
+      "original_sha256": "ef40946c5690bf36b12df5bc4f5766e6fa8e4150a45ae8fb737f96b883c33805",
+      "sanitized_sha256": "976e1512c7077e7302bfca4efaecd2fad4583f8a2e09ea553a8fac0e3e4c21c9"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/run_1110_local_pipeline.py",
+      "original_sha256": "4a6889140419962a058a4baeb519f9bf0fe8a0ef14e012e274b80a46b5b90d78",
+      "sanitized_sha256": "80dc644750b0a3f9fce5f560671461e3af88adad0e41820c14681f7681637cf1"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/run_grasp_act_dual.py",
+      "original_sha256": "c521d31152bbee20540b1652bd66b0085086791544b21933b85f5913ca29e7df",
+      "sanitized_sha256": "5d08440f86dd9ffdd8bba3479cfee6da0fb4dea8a11d08b89cd1439955990dc8"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/run_grasp_act_humanego_rgb.py",
+      "original_sha256": "64d624e7708f48236e337af49cce50eeeeadf0a6b507229cdd6d213d63bf8cbd",
+      "sanitized_sha256": "a6e886c1ea8dc42b86548563961bf62843dd18dd29d8ad79e87ae54e4d782543"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/run_grasp_act_humanego_rgb_absolute.py",
+      "original_sha256": "3912d54a6186c3a8e8caf718a113ce805e3d15ffd11a1c6a69e4bcbb9944870c",
+      "sanitized_sha256": "e8f21ade63c4bfb595b20caf5d8c6600a51b8c26098181d798d92b6a11ea4b80"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/run_grasp_act_rgb_delta.py",
+      "original_sha256": "08d2c71c85bfb81b572f7c405e6f2bf80e3bd6da9cf8b91ea323e8c1fadf0bb4",
+      "sanitized_sha256": "90c3962455a10a4fcbb06e11470a71b4ab344747fd88447aa6b23d5950a01491"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/run_lemon_close090_act_rgbd.py",
+      "original_sha256": "b94e73ade5e9418a3c0dfb7de23418ceeef1b8c2cfd44501a0a1fa02d915415f",
+      "sanitized_sha256": "fda8e455dfd711f63de6d32e26d704111e1a33421d8bf62930db50ac74eefaec"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/run_nn_v5_stereo.py",
+      "original_sha256": "3ee790867f8c871eed72098c0dc4968001b3aa798a7f250a0680dcc5cbcd7958",
+      "sanitized_sha256": "90f341e785d538a3ca91e0b4dda0955ae87990e55127582bdccc4791c71f7e7d"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/run_postprocessed_act_rgbd.py",
+      "original_sha256": "61d8dee34259ddbd53fda737c74adad1d7ae81fd737f93a50515ebc730f076bc",
+      "sanitized_sha256": "2c70fd3445b2a20bd167ca2e3eaab18f5888c3ffd8b008563eca88a91ee48de2"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/supervise_grasp_transfer.py",
+      "original_sha256": "1bf2e963488469d7c8b0a7ef99da90384e6b5691a3ea3de6eb089565aaef0118",
+      "sanitized_sha256": "e406003c5e492bb770646407fb6fe1feb47ae0a95c179db175c95ab8c643e19a"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/sync_1110_head_review.py",
+      "original_sha256": "c7ce6e459fc01071cb7cca1aefd6aea923ef66412d63853d85a65f3ddc4b9f1c",
+      "sanitized_sha256": "344990274a0acc4beb495cf17e30e61a9e2f69dbf5c09d215183799568da7096"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/sync_lemon_multiview_remote.py",
+      "original_sha256": "e0f44834a94e71af6d7789a0d5a2fcee69887ba508b3f7f3c88fe1504be517ec",
+      "sanitized_sha256": "ab5e553508de6fb4d4cb5f90fd28faa917b16a2fd9343384c4cfc746d20e0c70"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/train_our_data_act.md",
+      "original_sha256": "c6e4fe500e9553376a97d7454cdb97120745eb078d0c8da65441ecd798e6f300",
+      "sanitized_sha256": "80797df06215afe5f49ccc09b33b70774ca0736456d11a5f34cb543ad7740b0f"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/transfer_our_data_lossless.py",
+      "original_sha256": "c27e0c4d2dfaa3b7cc65c4a2452de93b936c7ddd4532cf3572614295529991fc",
+      "sanitized_sha256": "1945689e5e19ae741377418c7ffec44960a7bc8b39a49ab27713fd5f6983a7c9"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/upload_grasp_act_humanego_absolute.py",
+      "original_sha256": "322c677c8163c40bccd7a7a19fedc9462eaff94af3349dcbb46876ddd0561ddd",
+      "sanitized_sha256": "179577d6157a2bb8dbefe209bc335765299b6d220191bdc812d81593107b978e"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/upload_grasp_act_humanego_dual_rgbd.py",
+      "original_sha256": "4fcb52697e829c9ceaf25e38e53d785d90240d726736a3081690e6d8e567ab92",
+      "sanitized_sha256": "2802128ca363b38a4ad0895d777ee7ea536a2b9b63bd1e17ba5b3a966115ba30"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/upload_grasp_rgb_delta_policy.py",
+      "original_sha256": "bbb34b26b7d9d2fa76537dd65e8a70f287299a9e066108377516973190a73c87",
+      "sanitized_sha256": "c30f322907f484c6b2816c1d35c17c8bfda8cea98080f5ab699a0c5f9687fda5"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/upload_grasp_rgb_policy.py",
+      "original_sha256": "bd00b266b36e2226f55fa58156665c7dff85e89836ab19454aea5ba2e89a47f7",
+      "sanitized_sha256": "7ff4cc9fdc8ce5fc7cb5fe35ece4e1bc97989d80b44967cd76444d5468dd5f68"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/upload_nn_v1.py",
+      "original_sha256": "5229439dc4b76af10710920a05729a3e1f813ad79bd09c2268c4bccb6da313c4",
+      "sanitized_sha256": "94dbe507c2897c5cf2f8ddd5bdb610f882aa8ec6d19c8c7783e1ff0235d1bd7e"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/upload_oct22_nv34_videos.py",
+      "original_sha256": "4308e795e8334cccd15c1aed40c09e4c47881151cf2d1bbaebdadd0f89d02842",
+      "sanitized_sha256": "8ad2472d322469d951ed1de3b3108769361dfc9ea12be3458d244d1357a8712a"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/upload_verified_hand_release.py",
+      "original_sha256": "e7e5db977577ea454c8d98e210ff079bf4fc89f4a925740d553907c6cd9edba6",
+      "sanitized_sha256": "ff1676952eff19d52028650c3aac91cd402d9f1871831d11d90010f1a83451e3"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/verify_1109_transfer.py",
+      "original_sha256": "bf54a20a7147ed8c74ecb42f56191db2139828598f23b1c2913a9e59d0a96956",
+      "sanitized_sha256": "6cf6a0b6f620f57ec3e7f37f239fd7b63e879463f39cc7f425965b325dcfb3ff"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/visualize_our_data_robot_replay.py",
+      "original_sha256": "8aa540b10d7afe9fcecbf788bc6a40dff9767e716086631c81adf590a1373227",
+      "sanitized_sha256": "72170955d16c835648baf39eca5e9fa81fe895d085e6ec9b854e0d70e4fdac1f"
+    },
+    {
+      "path": "engine/code/HumanEgo/scripts/wilor_v3_orientation_basis.json",
+      "original_sha256": "0659c241e9f69ae47792e007772f8f038363b84e6025b4b5cd5138f5d0b70332",
+      "sanitized_sha256": "2ff7e01fcb54fa96e2ba18199f14668ee9c4ce8490765d3eef3030f77ae8abda"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_blocks_20261201/after_replay.sh",
+      "original_sha256": "e0d19a44969c84e7b0a01eb1cb774cb13a832c5217386e377377ee091376a4ec",
+      "sanitized_sha256": "dfed26b9073749e1a09c4c7f341254bf7b09a982e995541cc55e3f18756d3241"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_blocks_20261201/aloha_left_sr100/run_aloha_left.py",
+      "original_sha256": "575a9e2bfb7a4a78cd2cdcdfa2174e132bfb1c54de560db2a077aaa9631810cc",
+      "sanitized_sha256": "684312992036bdcf42176f7e19efb9fe42f43547e134bd9d2f2049bf666f8a0e"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_blocks_20261201/evaluate_stack_humanego.py",
+      "original_sha256": "1b3cc6ed62ee1630c05b0430fd6f4dd27c1ac83fff01a5ddb7c0b200c6c6f6d4",
+      "sanitized_sha256": "0a2b723bcbeb451e73491b277d9cc5a5806ab845a561d157a799e63f96d8ff98"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_blocks_20261201/native_adaptation/prepare_adapt_humanego.py",
+      "original_sha256": "58aad315021a52bb9c67f89afb414d34b981734629da0c1fe30b139c6376124c",
+      "sanitized_sha256": "023f9e89544ada8631d40cce9f5ef87083f1706fb1092ca9e0ad7954f78ccfb8"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_blocks_20261201/native_adaptation/run_adapt_suite.py",
+      "original_sha256": "48e718bde7d09f80ab93ab7ebda9306c51f91cb42c9113afba7987e1f28390ad",
+      "sanitized_sha256": "60b2452581a764a0eca88b478282ac86ef16dab454f8eb5e4d123fd45991429a"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_blocks_20261201/native_sr100/native_stack.py",
+      "original_sha256": "204512b473a49a4946a47e3e156c90c33f581b92198c7cdf45ce9f8857dff4b2",
+      "sanitized_sha256": "cd28f2e2c29f5913afd1e257c583f913f02b3b9d360fff8c81008b6ac3d062a9"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_blocks_20261201/native_sr100/run_native_suite.py",
+      "original_sha256": "3b4aa6bfb4502b8a993860c9289e9fabf584f2627752fc4aff26234b5f5999aa",
+      "sanitized_sha256": "6586ed82069c6e5816fc88089604e0f5ae1c63d64e97fec06e0aebc0d7312646"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_blocks_20261201/policy_trial/run_stack_policy_trial.sh",
+      "original_sha256": "b3d7daa626fa77f023c936c3a6bcb258d46dccacb5a546db4023eef5026f9cea",
+      "sanitized_sha256": "d2856148dfde499ebb598da0f57c3e251a1e1b2d7b69411bfccc7f73fc908e42"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_blocks_20261201/policy_trial/stack_trial_inputs.py",
+      "original_sha256": "f61cc1893f87503a3a333ff2ddcbe5795e0b8e2c67cc7b391079b5377ffc5888",
+      "sanitized_sha256": "6eabb0c10439ffe8fec3c51cc3eb359710d1b1064779d857f66a8dd5bbfe3aa5"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_blocks_20261201/prepare_stack.py",
+      "original_sha256": "3d296f5ef933770bf022401ede075efc9baf033b59236d40e522c1ef68446c43",
+      "sanitized_sha256": "3a024d273b14a7be0f4f68656e15627c458ac36802754d7b184af159e76e85c2"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/audit_grip_hold.py",
+      "original_sha256": "1ccfcc07ee2d2e7d1c9c5a4f4a52a31d50160f6caf9db9b3564ae13b57b1b94a",
+      "sanitized_sha256": "99ed3a23c5a3a363dc6c7d21a3b777cebc8c510200be01042e1bf5d09dd64cd7"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/audit_stack_bowls_contact_params.py",
+      "original_sha256": "c0b77f0bd7903ae87e20cfde805b1bf4fb30564fc642c5e5ba59f1ecd2c8ba04",
+      "sanitized_sha256": "ae2edcf7898ebec6cfdd2eee4de07b577e31c43a00cee9e429693cbe9aa22b11"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/audit_stack_bowls_grippers.py",
+      "original_sha256": "561cc83f58da2872fda6c56816aea8452913f7a0cf5b8ff8906ab181e392ebc1",
+      "sanitized_sha256": "7666e9a1eeac2f8262f7cfc10c7b8be8681717d918248ce39b2f43e29e5b9c42"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/audit_stack_bowls_inward.py",
+      "original_sha256": "1d56ac3cd05d844930e7bc0d2f7c6a95efa04ba8722f4bd6b4fea95616a8016e",
+      "sanitized_sha256": "7a19cfd7a2dead5924a4e1261d2ebe84eca6b0e1b5f1415e09aa47d74f9d1974"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/audit_stack_bowls_slow_close.py",
+      "original_sha256": "41480a8876a4e6acdd5ae7e5931d8d89753b48070153ab2c4ecb5bad326b611b",
+      "sanitized_sha256": "0eca29e6ceb3b1417693309ee97208a503ea9afcd512cf66ae6e7274bef388ca"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/compare_bowl_wall.py",
+      "original_sha256": "5f989ba61ec3e1ab154057e924016dbabf9f37f7bdfe952f960a4f6643aee141",
+      "sanitized_sha256": "dc74a9b20f2cf71fe960f25be45efcf0685a1f24a5c7fe777518a12048fd9e20"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/compare_hawor_overlap.py",
+      "original_sha256": "19da01c053f33d6518569891fd2ac1a3cb36828c59ab2870d8ecebcf8eabc26b",
+      "sanitized_sha256": "91e7c8e9a654a429453ccbb6413a830086973b463dbf7f41ebda0b3973a76525"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/export_failure_pointcloud.py",
+      "original_sha256": "dcbf287f04b66f55cacdbb0e2969af624fa95e0e9a1d4049b0901f88b71c39db",
+      "sanitized_sha256": "a6d373bbfd8ace3c1173934dbabd6e33dd54ac1faba49af2e85b0da7a6487380"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/export_waypoint_review.py",
+      "original_sha256": "da92445604d4dab6818e5afa3811e6d9b8a996e90d7e57af57d1c35d51961d4e",
+      "sanitized_sha256": "5e5a7075c1b37ca2331bf849ca9365802730a80ba60e1fa8fb16beccdc0b370e"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/head_capture.py",
+      "original_sha256": "f3396151115df4b5df6ec2c604e979aaf3cb4f671921e8db8d6b2c36bd911265",
+      "sanitized_sha256": "e409e42c0f6c9b2215cda58f5bff4e4525896fa82a48bc84ca18003ac97b562e"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/inventory.json",
+      "original_sha256": "ea4a308b2094763c1714e825b6f758607cbdf9bfa5876bce382f871938455cd9",
+      "sanitized_sha256": "ba11417443e06f0dd2127733d96a36fd805bd165bf2c54a1eac3c57f2b083791"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/pad_diagnostics.py",
+      "original_sha256": "b8b392a3c391034d08cfc7f120ba0ba9b80c095265ad5ea31277656169193e49",
+      "sanitized_sha256": "95642c802c8cb5a8031de3663ff6cd3a31bcf57668b1eb7f4c1d76525b512792"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/placement_oracle.py",
+      "original_sha256": "cf0616d95373f5add0092c8e5f15b4e67a2f4857c64ccf2c60106126ef43cdc1",
+      "sanitized_sha256": "0e48544737c98115b5d3c015e86dad1b1b2328897a6be301a9877c2be220710f"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/preours/stack_bowls/distractors.py",
+      "original_sha256": "78c8f78079958f8369eceb5ce5502524896eb2e3cc4d9e4f124880afd94c0cef",
+      "sanitized_sha256": "85142ac05cc7750da08d17208e3f0e0609b14c573510bc624059b26456bf4706"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/preours/stack_bowls/embodied.py",
+      "original_sha256": "443ae7efc1857998c20b51860515edf30e07e71f0d9ea9115109127578e6fd86",
+      "sanitized_sha256": "159476d2e5e805fb650d0b6c93b555415b76cc4c2354bb83c9404da66f46d681"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/preours/stack_bowls/evaluate.py",
+      "original_sha256": "e1c146d3b1c3b854448144b9e067b67f84669ad3b11e8a13ba296566a1a6c061",
+      "sanitized_sha256": "e7da729edbf0cdc3a8660a61a8ecf693ce0532fc38206bfc0335fc34d91da22e"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/preours/stack_bowls/experiment.py",
+      "original_sha256": "62f7ba5da75505743f3436a0fdbf1694faca6ef815d5fba82a73521774d9ea9f",
+      "sanitized_sha256": "e3a64bf9adeb902f31b44c24d711e07d8b8b5165738b4e5e4146a77321b3316f"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/preours/stack_bowls/palm_follow_replay.py",
+      "original_sha256": "dd308652383be93fbbbf01c61347aaea63f9ef4f6d64269e300860b458e29863",
+      "sanitized_sha256": "f94aa7c9f8dcbd917a7d00dbe185f6f0daf6e712fec385dcb4bfbe69be9ad02c"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/preours/two_head_marker_ict/prepare_hybrid.py",
+      "original_sha256": "5a77fec38c379a8e99cdf7b1728939d6dec8f16059f1440e7bf6f2bdb21cc2a8",
+      "sanitized_sha256": "f1f42b7107b790c89561f06e01d98713234e54bd5b23a7cb56be4528c3629a27"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/preours/two_head_marker_ict/replay_dataset.py",
+      "original_sha256": "29c4d2351033241f7d4dca10f2c4d96b7fe45ae15b9a91474636c106794f73c5",
+      "sanitized_sha256": "bcb513d70bf5b48e83179a0b690a60e09a108becf4fb2acc196f7f84d3c525dd"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/preours/two_head_marker_ict/train.py",
+      "original_sha256": "315b64fb2538bf51f81e673e7d975875b17bdd37d98dd75419adbd8094128cd1",
+      "sanitized_sha256": "a0152c91f4d8a63abefc1c5434318104ed0097def76f254277f1d61304240e0d"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/prepare_stack_bowls_replay27.py",
+      "original_sha256": "be91103207fbbe714993bdc01d2f26e5f8f7e867bab4cef893e9a96dfca540db",
+      "sanitized_sha256": "47ac045de64b436c43f1e81be2756b9e07c10232dee59aeab31943132d0c295a"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/render_head_sync_replay.py",
+      "original_sha256": "7fdd77a8a760368872aff3e87803cfb4d46c63756fa27f1655546818a6e56a8a",
+      "sanitized_sha256": "fe044e6238682e4c3ab2027c33e02499e435da74dd360025f7d04b5a8a1cba7f"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/activate_wilor_binary_gripper_remote.py",
+      "original_sha256": "6e5e265b0c4d047ab8ec89862f363b95d20207077b369f6d4ebc2e8b9eb58730",
+      "sanitized_sha256": "5a59169a1bbcdfecda9a73bba12bf6334cb019bb5f56b90061a2f045ce4700ad"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/activate_wilor_v5_remote.py",
+      "original_sha256": "ea7bc6ff0289d08c3c882e1402d3f242b7aa1515860cb0ee1567d95a031fb45b",
+      "sanitized_sha256": "7e40b96fc7f2776faa002f1b7348d8bbc58671d569573f9074a7a1f045770631"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/activate_wilor_v6_remote.py",
+      "original_sha256": "117509dda26c1abcd3904df2823d7cb277003e3514c6f1560839b4373522e19c",
+      "sanitized_sha256": "fb270ec057f7c432ec5e382177f351eaa1a676662cb88db3409685ce363e055c"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/audit_1110_remote.py",
+      "original_sha256": "49dc865189bffaaa28453d6853e802fc8f735c26c7eca126e065c429ffe5c97b",
+      "sanitized_sha256": "f1159b25d2cf0974c804b8e9e6fb478e591e87f26c92f5a2bfcc9102900ea067"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/audit_remote_data_stability.py",
+      "original_sha256": "d1e759a0c05233ebfbdaf9f4e609f84750c24105ac785d4cde03743aa0b0208b",
+      "sanitized_sha256": "4c7c2404981194182288242a30522b5b073b9b0cdfe730a6e6b50632a44a3e09"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/audit_remote_npz_stability.py",
+      "original_sha256": "ceca1649aa54773a618152dc4cc782a8ab24f5c6015f7facd991ae82dc81be0f",
+      "sanitized_sha256": "a29e2e57160f69d2c6ff763171ba48099e756cada83bcbcbc5fcb53370669afb"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/check_our_data_robot_act.py",
+      "original_sha256": "277dc789745bd94c22f044bff838bd99d67ba5d33a1c7aab0f68f86bc6c9d297",
+      "sanitized_sha256": "68cbec699d55ed37be01313a1adc61a677b62cd7b4bcb83e823dae8f7476e8dd"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/export_humanego_head_1118.py",
+      "original_sha256": "baf6a69459115e3c11386189f4f366841223f52836a3f8749f206eb4efeb9177",
+      "sanitized_sha256": "3d9a15288f4c5a5ad27293d59035dac462d24b3983477226a2b02a730904922c"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/grasp_nn_v5_replay_entry.py",
+      "original_sha256": "6304dc8ccab78f1a2e332036ae76cfea0cb276882a897f62ff3950681dd97796",
+      "sanitized_sha256": "a944d1c72925779a5a32ba015d395c941f0d91dcc4262f5efb463bc5bcaf96fb"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/package_grasp_act_humanego_absolute.py",
+      "original_sha256": "ed5286d232b54042d3b2a039f17c8c3bade28bb6e90b00d204c7460de52bae90",
+      "sanitized_sha256": "53c05a8e7c7908fc3689a868410d5ec0e2636e671f4ef0bfbcc5a17a154ecce5"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/package_grasp_act_humanego_dual_rgbd.py",
+      "original_sha256": "6551590351fdb036647d7a10043c555e4f72a686ff4eb74c78d04d7ed45aa942",
+      "sanitized_sha256": "84568cbc14c605fc748f1871d4ad91dc463ea86c3833f0db11cf09273b9da2d0"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/package_grasp_act_rgb.py",
+      "original_sha256": "50a49e9b7b25f88c4a8e499dc6c8b2ce7d116b5ee28906c63232bc279797c0ef",
+      "sanitized_sha256": "dcf8beb39043b3b5159f880c923dfd59c32508540bed55bc2892f0f3f6a24f40"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/package_grasp_act_rgb_delta.py",
+      "original_sha256": "914377cb1306429863a4c02a33c549916c04618209ad3f34d6de152a05f6cdb3",
+      "sanitized_sha256": "b6d1e2b894ac90d22eabe50123bd5246970f3b231fe73b80a410419c6e67eb31"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/package_lemon_stereo_marker.py",
+      "original_sha256": "4b0c5bbf39ca2c291cde34d097ccb5d7e30efb2ba61f422578bb2a1d4da6ec47",
+      "sanitized_sha256": "8d7d5f5fd18fcb7acd44d34e316c5218e25c1f93d889c96acad3befe50763629"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/package_oct19_n_v2.py",
+      "original_sha256": "07f0b9001768fdb389a44aadaa6743dad624ec6715e7b7b9499ae716ba73339e",
+      "sanitized_sha256": "4d6c6c77d2b8abe380084223738d03c5ed297a4e118e49d449bb235aaa651d7e"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/package_oct19_replay_3.py",
+      "original_sha256": "44064f7dbc2e5a1d69fa3d80f9a5fde3b6a9c26384e80956a98cc56fc629a2d6",
+      "sanitized_sha256": "6515a5d7f10a21966a891d9fc8a8dead833e62ed02f2a7fd526a74bc65ed3127"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/package_oct22_replay_2.py",
+      "original_sha256": "d54513f526fd84bd3a3f5565e501716f7a8f69d65eb998c75662972d94346608",
+      "sanitized_sha256": "99263200f350baeedf43b474e8d025156297c36c2d1dcc904523fd078b142375"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/prepare_lemon_close090_act_rgbd.py",
+      "original_sha256": "ca60dd7d314d1dad2395f3034ff1bbbee96e60cd5579f7777702bf671d1ef5be",
+      "sanitized_sha256": "2c41e327424356f027a29bf4731cdac49c0f0aaa0c3b07ad48e9bb2595498b92"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/prepare_our_data_robot_act.py",
+      "original_sha256": "9d1f67c6dd525e1f1baf752147a90d7bb374b02499ab9cd3fbb6b47a1ae42928",
+      "sanitized_sha256": "026ec5de012f4fffd4ac3a434611a6d0bcfa11ed5eb595912db85fb95151cdf4"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/process_grasp_nn_v5.py",
+      "original_sha256": "5d3b2fdd26e45eb9240876e6f3bda27bcac2fd3c057b77770dc4cc37adb50dea",
+      "sanitized_sha256": "6f48db5199bbd2daec41262b7026c3fcdce2b3db1f91a249d138aaa954cbab15"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/repair_grasp_transfer_file.py",
+      "original_sha256": "9219ef442f3020480fad64eb7feea75d00c31ad998fbf3ccafe8544b6e08287a",
+      "sanitized_sha256": "09ada5465ab0733ac57835d740ae5bc75f6b359568569e62598d23e40340ae0b"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/resume_grasp_act_dual.py",
+      "original_sha256": "ef40946c5690bf36b12df5bc4f5766e6fa8e4150a45ae8fb737f96b883c33805",
+      "sanitized_sha256": "976e1512c7077e7302bfca4efaecd2fad4583f8a2e09ea553a8fac0e3e4c21c9"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/run_1110_local_pipeline.py",
+      "original_sha256": "4a6889140419962a058a4baeb519f9bf0fe8a0ef14e012e274b80a46b5b90d78",
+      "sanitized_sha256": "80dc644750b0a3f9fce5f560671461e3af88adad0e41820c14681f7681637cf1"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/run_grasp_act_dual.py",
+      "original_sha256": "c521d31152bbee20540b1652bd66b0085086791544b21933b85f5913ca29e7df",
+      "sanitized_sha256": "5d08440f86dd9ffdd8bba3479cfee6da0fb4dea8a11d08b89cd1439955990dc8"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/run_grasp_act_humanego_rgb.py",
+      "original_sha256": "64d624e7708f48236e337af49cce50eeeeadf0a6b507229cdd6d213d63bf8cbd",
+      "sanitized_sha256": "a6e886c1ea8dc42b86548563961bf62843dd18dd29d8ad79e87ae54e4d782543"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/run_grasp_act_humanego_rgb_absolute.py",
+      "original_sha256": "3912d54a6186c3a8e8caf718a113ce805e3d15ffd11a1c6a69e4bcbb9944870c",
+      "sanitized_sha256": "e8f21ade63c4bfb595b20caf5d8c6600a51b8c26098181d798d92b6a11ea4b80"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/run_grasp_act_rgb_delta.py",
+      "original_sha256": "08d2c71c85bfb81b572f7c405e6f2bf80e3bd6da9cf8b91ea323e8c1fadf0bb4",
+      "sanitized_sha256": "90c3962455a10a4fcbb06e11470a71b4ab344747fd88447aa6b23d5950a01491"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/run_humanego_head_1118_experiments.py",
+      "original_sha256": "290c099b5d45e22a2e47113f6678b575b699108ffdc7b1bf0e5d97ad829cbed6",
+      "sanitized_sha256": "73b916059656bebef6b38f6f65530e7d925603a78fafdd6cb095abed1275c917"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/run_lemon_close090_act_rgbd.py",
+      "original_sha256": "b94e73ade5e9418a3c0dfb7de23418ceeef1b8c2cfd44501a0a1fa02d915415f",
+      "sanitized_sha256": "fda8e455dfd711f63de6d32e26d704111e1a33421d8bf62930db50ac74eefaec"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/run_new_skill_1118_remote.py",
+      "original_sha256": "6a3023f8abcdfe980e30422151866c2f8d4032e6e11acd8a63ee2bbf04d9723c",
+      "sanitized_sha256": "2b1015b611bcf2c75572130922d660700ea8de1358a9d59632203f76f4d5a9a2"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/run_nn_v5_stereo.py",
+      "original_sha256": "3ee790867f8c871eed72098c0dc4968001b3aa798a7f250a0680dcc5cbcd7958",
+      "sanitized_sha256": "90f341e785d538a3ca91e0b4dda0955ae87990e55127582bdccc4791c71f7e7d"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/run_postprocessed_act_rgbd.py",
+      "original_sha256": "61d8dee34259ddbd53fda737c74adad1d7ae81fd737f93a50515ebc730f076bc",
+      "sanitized_sha256": "2c70fd3445b2a20bd167ca2e3eaab18f5888c3ffd8b008563eca88a91ee48de2"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/supervise_grasp_transfer.py",
+      "original_sha256": "1bf2e963488469d7c8b0a7ef99da90384e6b5691a3ea3de6eb089565aaef0118",
+      "sanitized_sha256": "e406003c5e492bb770646407fb6fe1feb47ae0a95c179db175c95ab8c643e19a"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/sync_1110_head_review.py",
+      "original_sha256": "c7ce6e459fc01071cb7cca1aefd6aea923ef66412d63853d85a65f3ddc4b9f1c",
+      "sanitized_sha256": "344990274a0acc4beb495cf17e30e61a9e2f69dbf5c09d215183799568da7096"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/sync_lemon_multiview_remote.py",
+      "original_sha256": "e0f44834a94e71af6d7789a0d5a2fcee69887ba508b3f7f3c88fe1504be517ec",
+      "sanitized_sha256": "ab5e553508de6fb4d4cb5f90fd28faa917b16a2fd9343384c4cfc746d20e0c70"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/train_humanego_head_1118.py",
+      "original_sha256": "a7e27db75f7ae3a6de06e1167b00017a405723c6730f9c900917bbc0fd68beff",
+      "sanitized_sha256": "beadc0523412f9402e36d3b4fe31226bfd7b37299b10ca383af3f21a8077acf1"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/transfer_our_data_lossless.py",
+      "original_sha256": "c27e0c4d2dfaa3b7cc65c4a2452de93b936c7ddd4532cf3572614295529991fc",
+      "sanitized_sha256": "1945689e5e19ae741377418c7ffec44960a7bc8b39a49ab27713fd5f6983a7c9"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/upload_grasp_act_humanego_absolute.py",
+      "original_sha256": "322c677c8163c40bccd7a7a19fedc9462eaff94af3349dcbb46876ddd0561ddd",
+      "sanitized_sha256": "179577d6157a2bb8dbefe209bc335765299b6d220191bdc812d81593107b978e"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/upload_grasp_act_humanego_dual_rgbd.py",
+      "original_sha256": "4fcb52697e829c9ceaf25e38e53d785d90240d726736a3081690e6d8e567ab92",
+      "sanitized_sha256": "2802128ca363b38a4ad0895d777ee7ea536a2b9b63bd1e17ba5b3a966115ba30"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/upload_grasp_rgb_delta_policy.py",
+      "original_sha256": "bbb34b26b7d9d2fa76537dd65e8a70f287299a9e066108377516973190a73c87",
+      "sanitized_sha256": "c30f322907f484c6b2816c1d35c17c8bfda8cea98080f5ab699a0c5f9687fda5"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/upload_grasp_rgb_policy.py",
+      "original_sha256": "bd00b266b36e2226f55fa58156665c7dff85e89836ab19454aea5ba2e89a47f7",
+      "sanitized_sha256": "7ff4cc9fdc8ce5fc7cb5fe35ece4e1bc97989d80b44967cd76444d5468dd5f68"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/upload_nn_v1.py",
+      "original_sha256": "5229439dc4b76af10710920a05729a3e1f813ad79bd09c2268c4bccb6da313c4",
+      "sanitized_sha256": "94dbe507c2897c5cf2f8ddd5bdb610f882aa8ec6d19c8c7783e1ff0235d1bd7e"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/upload_oct22_nv34_videos.py",
+      "original_sha256": "4308e795e8334cccd15c1aed40c09e4c47881151cf2d1bbaebdadd0f89d02842",
+      "sanitized_sha256": "8ad2472d322469d951ed1de3b3108769361dfc9ea12be3458d244d1357a8712a"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/upload_verified_hand_release.py",
+      "original_sha256": "e7e5db977577ea454c8d98e210ff079bf4fc89f4a925740d553907c6cd9edba6",
+      "sanitized_sha256": "ff1676952eff19d52028650c3aac91cd402d9f1871831d11d90010f1a83451e3"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/verify_1109_transfer.py",
+      "original_sha256": "bf54a20a7147ed8c74ecb42f56191db2139828598f23b1c2913a9e59d0a96956",
+      "sanitized_sha256": "6cf6a0b6f620f57ec3e7f37f239fd7b63e879463f39cc7f425965b325dcfb3ff"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/visualize_our_data_robot_replay.py",
+      "original_sha256": "8aa540b10d7afe9fcecbf788bc6a40dff9767e716086631c81adf590a1373227",
+      "sanitized_sha256": "72170955d16c835648baf39eca5e9fa81fe895d085e6ec9b854e0d70e4fdac1f"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/scripts/wilor_v3_orientation_basis.json",
+      "original_sha256": "0659c241e9f69ae47792e007772f8f038363b84e6025b4b5cd5138f5d0b70332",
+      "sanitized_sha256": "2ff7e01fcb54fa96e2ba18199f14668ee9c4ce8490765d3eef3030f77ae8abda"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_bowls_20261130/transfer.py",
+      "original_sha256": "cd282059f0dd1740698e8a73509c7ca7205d1f1c416131c068838c28b34414af",
+      "sanitized_sha256": "7ed6b1741622e270ea2a9809c125e926685df2cf915feff046d0672f47d5d0ab"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_drawer_new_demos_20261202/dual_rgbd_conditions/stack_blocks/native/native_stack.py",
+      "original_sha256": "204512b473a49a4946a47e3e156c90c33f581b92198c7cdf45ce9f8857dff4b2",
+      "sanitized_sha256": "cd28f2e2c29f5913afd1e257c583f913f02b3b9d360fff8c81008b6ac3d062a9"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_drawer_new_demos_20261202/dual_rgbd_conditions/stack_blocks/native/run_native_suite.py",
+      "original_sha256": "a8ba2a06019918255dbd08ce28882bdd878fe157e418b5eae1dda763ff7b99d2",
+      "sanitized_sha256": "ff80e868e1a590dce3a1d23d06e3df4813704e1c12eb92ed74f8198444ef994b"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/native/native_stack.py",
+      "original_sha256": "204512b473a49a4946a47e3e156c90c33f581b92198c7cdf45ce9f8857dff4b2",
+      "sanitized_sha256": "cd28f2e2c29f5913afd1e257c583f913f02b3b9d360fff8c81008b6ac3d062a9"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/native/run_native_suite.py",
+      "original_sha256": "a8ba2a06019918255dbd08ce28882bdd878fe157e418b5eae1dda763ff7b99d2",
+      "sanitized_sha256": "ff80e868e1a590dce3a1d23d06e3df4813704e1c12eb92ed74f8198444ef994b"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_drawer_new_demos_20261202/native_stack/native_stack.py",
+      "original_sha256": "204512b473a49a4946a47e3e156c90c33f581b92198c7cdf45ce9f8857dff4b2",
+      "sanitized_sha256": "cd28f2e2c29f5913afd1e257c583f913f02b3b9d360fff8c81008b6ac3d062a9"
+    },
+    {
+      "path": "engine/code/HumanEgo/stack_drawer_new_demos_20261202/native_stack/run_native_suite.py",
+      "original_sha256": "a8ba2a06019918255dbd08ce28882bdd878fe157e418b5eae1dda763ff7b99d2",
+      "sanitized_sha256": "ff80e868e1a590dce3a1d23d06e3df4813704e1c12eb92ed74f8198444ef994b"
+    },
+    {
+      "path": "engine/data/humanego/paired_settings_20261202/lemon/four/paper_recipe.json",
+      "original_sha256": "d82ce79ca6db367cfb342cf34064fc0f9f5175f1c136e9fec0850e5c282cba8d",
+      "sanitized_sha256": "26d754786408e88199ba40737b0f0d44823bde5aa8f6c439622028b3d44e1505"
+    },
+    {
+      "path": "engine/data/humanego/paired_settings_20261202/lemon/free/paper_recipe.json",
+      "original_sha256": "49dc9235e3538b67508d9e1a6abd71134e16fb63cf5db1a71a4111bc9ceb5dd7",
+      "sanitized_sha256": "968bec629858c41d42e86de8bdcb5776eecbb302da479b48905eddb5f48ad92e"
+    },
+    {
+      "path": "engine/data/humanego/paired_settings_20261202/red/four/marker/manifest.json",
+      "original_sha256": "8e58bf575020b5c00cc0185ff4bf94186441276d35007d5315cae7ac97473914",
+      "sanitized_sha256": "0303b2c8479fed701dd1c8d27961e67820cc7ca18c3bb72e398f9865c4dffeee"
+    },
+    {
+      "path": "engine/data/humanego/paired_settings_20261202/red/four/paper_recipe.json",
+      "original_sha256": "b35738c6b689b020eb583cde6fc7cdc6584bacadefc3b54d64bf16463449b6d6",
+      "sanitized_sha256": "c15ce4b5db8c8d12fb47c3501b546faf75ad54a58ef88734f567366dceef8355"
+    },
+    {
+      "path": "engine/data/humanego/paired_settings_20261202/red/free/paper_recipe.json",
+      "original_sha256": "59381107674acd2de357b453ce88bf88d476176fd707e5eceac4865febd9fe9f",
+      "sanitized_sha256": "88fc6f27caaec9c05db9d4a93fac50c769172730c9fa291b2d1c2be9935488af"
+    },
+    {
+      "path": "engine/data/humanego/paired_settings_20261202/stack/four/paper_recipe.json",
+      "original_sha256": "df4408ff9adb7ed334184ae6d354bcdfc8c711dc8f1e4a4d0cb34dc817646c9c",
+      "sanitized_sha256": "ad203c7420a346e0192e5a28c56b2222785e25a535f07a4d0d05d3c025bf572e"
+    },
+    {
+      "path": "engine/data/humanego/setting2_arx_20261203/lemon/four_arx_r5/paper_recipe.json",
+      "original_sha256": "e7ffd0823c169e0eb4bff3dc6a1981ce9d40cc76dc00c58f14b4a36b5165241d",
+      "sanitized_sha256": "c9673377efc422255a64e7a1e9c9376b39ed33f89c7cf5f20cda5c17cbe8faae"
+    },
+    {
+      "path": "engine/data/humanego/setting2_arx_20261203/red/four_arx_r5/marker/manifest.json",
+      "original_sha256": "5467b1fea3e7f109c4b783e8dc14de0dbdc1730b4bd7c1b5a4f9f37fed41d30d",
+      "sanitized_sha256": "818b915c27e71304ef0d2f9b050495280d0aadf628de85ca5fcb991be12812f0"
+    },
+    {
+      "path": "engine/data/humanego/setting2_arx_20261203/red/four_arx_r5/paper_recipe.json",
+      "original_sha256": "0b84d8f5e35b2a2f11da7b19cdfd3a3567ca914571caef338016b099596546e4",
+      "sanitized_sha256": "8f349caf2ba121294b3ff18dc920c6db71e4a916bc7f54a020295bdbb6156c4d"
+    },
+    {
+      "path": "engine/data/humanego/setting2_arx_20261203/stack/four_arx_r5/arx_models.json",
+      "original_sha256": "a615ac9335d91fa8f1c7c09612d54b4b2a2495c207ca01cb6797bb1cbb63e56f",
+      "sanitized_sha256": "e53af700a4af4a66ec35dbbeac8ed72d5b2f5c39c2289c288934939407c3f8c1"
+    },
+    {
+      "path": "engine/data/humanego/setting2_arx_20261203/stack/four_arx_r5/paper_recipe.json",
+      "original_sha256": "a2c59222335cbd119b9f38c2755bb39002c7733c96f26662ab53a0ca5f08b85a",
+      "sanitized_sha256": "4974cfbbcd215d04dd9ccb4b49a0a261ff2cb3814fcc0f1c0a3df28902ef304f"
+    },
+    {
+      "path": "engine/data/humanego/setting2_arx_20261203/stack/four_arx_r5/replacement_proof.json",
+      "original_sha256": "e233f0b203d67b3dc8153f63264036149d08cd96f05b83d5fab36bb323a88e55",
+      "sanitized_sha256": "3bce7091e007b58559c2e36c9083447413d06a513db3bcc07808830a4e5dee91"
+    },
+    {
+      "path": "engine/others/humanego/camera_marker_rgb_20261126/realsense_1057/scene/reconstruction.json",
+      "original_sha256": "70c2e3b902c476738b87750a4b95e7ef0834b543c6da79bbc9b4e11e982ef72b",
+      "sanitized_sha256": "91ada0dfbd3f1ef92910739a5d2712c3ec68820d8e7052224a8b4fd11dd6a5a3"
+    },
+    {
+      "path": "engine/others/humanego/free_setting1_red_stack_retest_20261203/lemon/scripts/eval_lemon_arx_reference_v2.py",
+      "original_sha256": "124b22290094a28e94e755d1fe1b6b226b8728532e234d034085426fb1cbf869",
+      "sanitized_sha256": "8bf34021ab9bde0930f7e1755019df2d7ade7ba17ffb8a7a5e2f80ecd86b393a"
+    },
+    {
+      "path": "engine/others/humanego/free_setting1_red_stack_retest_20261203/lemon/scripts/eval_lemon_arx_setting1.py",
+      "original_sha256": "09a5a4054954f1a66074e6d63d9b1cb529c2a7adec2e01d72b52b775f5dce6e6",
+      "sanitized_sha256": "910dee026f4939575bdc84a15097fc184f9a0df88b8e884cf0d6036cca0d442c"
+    },
+    {
+      "path": "engine/others/humanego/free_setting1_red_stack_retest_20261203/lemon/scripts/eval_lemon_transfer_h20.py",
+      "original_sha256": "f40ab2ebfc2e2054ff52ac81a73a4960f133f55593de685ad9f04236154c47c1",
+      "sanitized_sha256": "8783c4969b3e9e1bb78131fa6cc007407c825f3d66c83df12d6964de17697f1a"
+    },
+    {
+      "path": "engine/others/humanego/free_setting1_red_stack_retest_20261203/lemon/scripts/eval_lemon_xarm_grasp_adapter.py",
+      "original_sha256": "ee37f57a89c41b0a33d06caad7f760273a37d7e6c4d74ecb1ec7abb4588882d4",
+      "sanitized_sha256": "3a66285c5885842b8f8ae35a2636858f4e9db3dbc7e78e6e4f093ce732cab197"
+    },
+    {
+      "path": "engine/others/humanego/free_setting1_red_stack_retest_20261203/lemon/scripts/run_lemon_arx_remaining_h20.sh",
+      "original_sha256": "221099415b1714b180325a6412fc835caee2e965fecb6b9de1c80c102a26e162",
+      "sanitized_sha256": "18dc010c2f492c13b6bba89dfcbb4d4b7dc250fbf947571437fce46a544ec241"
+    },
+    {
+      "path": "engine/others/humanego/free_setting1_red_stack_retest_20261203/red/arx_reset_v1/resets.json",
+      "original_sha256": "3d4caf2eec363f99891e38d7046bd30dae2420ce2d80e185d5573dff6188fad7",
+      "sanitized_sha256": "5e0fd4225e3fab39ac1ff94745bb879c4d2a495bee96d9e5a3732b4a9532c0ec"
+    },
+    {
+      "path": "engine/others/humanego/free_setting1_red_stack_retest_20261203/stack/arx_region_bank/placements.json",
+      "original_sha256": "0c2d4533e2e30b5eaf2d7651c45614dff3645f151855310f38dec94693008566",
+      "sanitized_sha256": "3e82f1e5bad1aaed3ae3db0699a651d8981bab4c39b96e7d3f49da283621bb20"
+    },
+    {
+      "path": "engine/others/humanego/lemon_arx_r5_20261201/config.json",
+      "original_sha256": "aa431fb416a5fc24fd5fa3319f7a043e176dbcbbcbc05e178db95452a55d010a",
+      "sanitized_sha256": "9bc7966008d4d4ec133ace0bc458f71c943e97f301b5c1e9ddcdd5bc07f9775a"
+    },
+    {
+      "path": "engine/others/humanego/lemon_occlusion_optimized_20261203/pilot_v2_code/eval_lemon_occlusion_optimized.py",
+      "original_sha256": "3c65d4437acd8beb8ee1c2b552d511d15d1fc2e369cf9b121b95097928e8cfa5",
+      "sanitized_sha256": "35f208fa2304f65e0960a87f5071e3f2e4d442f7e69d9c59a2e1fe49b4081421"
+    },
+    {
+      "path": "engine/others/humanego/lemon_occlusion_optimized_20261203/scripts/audit_lemon_occlusion_optimized.py",
+      "original_sha256": "a30f23aec76fd8e3753e1e7932426dcfed5b542bc1e2dfea49f5b98d10de3936",
+      "sanitized_sha256": "c91d5c96e9c88c80abd710289d7f600a71c94e2429823b43673b8f5cd44dee4e"
+    },
+    {
+      "path": "engine/others/humanego/lemon_occlusion_optimized_20261203/scripts/eval_lemon_occlusion_optimized.py",
+      "original_sha256": "3c65d4437acd8beb8ee1c2b552d511d15d1fc2e369cf9b121b95097928e8cfa5",
+      "sanitized_sha256": "35f208fa2304f65e0960a87f5071e3f2e4d442f7e69d9c59a2e1fe49b4081421"
+    },
+    {
+      "path": "engine/others/humanego/lemon_occlusion_optimized_20261203/scripts/run_lemon_optimized_campaign.py",
+      "original_sha256": "2eaf5171b5761a7b58f3ded92e54864ec8b30c7b752c6949cddfee3eb7bd343b",
+      "sanitized_sha256": "bb8a290264f1019c920b30224be9aeb2f615ccb3fdeee4ff603f5b65adb02141"
+    },
+    {
+      "path": "engine/others/humanego/lemon_setting1_pinch_20261203/scripts/eval_lemon_transfer_h20.py",
+      "original_sha256": "f40ab2ebfc2e2054ff52ac81a73a4960f133f55593de685ad9f04236154c47c1",
+      "sanitized_sha256": "8783c4969b3e9e1bb78131fa6cc007407c825f3d66c83df12d6964de17697f1a"
+    },
+    {
+      "path": "engine/others/humanego/lemon_setting1_pinch_20261203/scripts/eval_lemon_xarm_grasp_adapter.py",
+      "original_sha256": "ee37f57a89c41b0a33d06caad7f760273a37d7e6c4d74ecb1ec7abb4588882d4",
+      "sanitized_sha256": "3a66285c5885842b8f8ae35a2636858f4e9db3dbc7e78e6e4f093ce732cab197"
+    },
+    {
+      "path": "engine/others/humanego/lemon_setting1_pinch_20261203/scripts/lemon_train_canonical_pinch.py",
+      "original_sha256": "aa217cb0d9a15cfa1f4e4619d73fb4895e99f175f57e1e17eb360d1e3387c637",
+      "sanitized_sha256": "5241b4d66d4af7b8ec7ba3c27c909324ff337c21cf092000dfb007ae27c22591"
+    },
+    {
+      "path": "engine/others/humanego/lemon_setting1_pinch_20261203/scripts/reuse_lemon_setting1_tcp_control.py",
+      "original_sha256": "8e6b8255bf3427f9f6d729ae215930a2bee52cff5a9a71bcc5134420d4b3ca08",
+      "sanitized_sha256": "4fee3c8d3f1393ed1b857ed54847f74af39b8b69e3e74255019dd5191a273f79"
+    },
+    {
+      "path": "engine/others/humanego/lemon_setting1_pinch_20261203/scripts/run_lemon_setting1_pinch.sh",
+      "original_sha256": "564a0cdecb21388e93d02ed8474484e9c3acb953616f780577ce1d2276628e55",
+      "sanitized_sha256": "e0d2b558202ed551bf23cb805491e0a41744d308b8ed8d9d0bb9c73dbf68cb0d"
+    },
+    {
+      "path": "engine/others/humanego/lemon_setting1_pinch_20261203/scripts/summarize_lemon_all_body_bakeoff.py",
+      "original_sha256": "dffd88be03e46c9b3be01c0e2a77a0005cc2d57db47356c6d95c1cb3dc0dfebf",
+      "sanitized_sha256": "7bb63fcc493bbc1f567a7c2dbc3260ad3f99c4bdb930e13f2f4b99c146510cf7"
+    },
+    {
+      "path": "engine/others/humanego/lemon_setting1_target_smooth_20261203/lemon_setting1_smooth_bank.py",
+      "original_sha256": "f01629503fd61d2723c15fc8307d59f672afd0dc02a1c1ed7d239f19cedec652",
+      "sanitized_sha256": "2f6c2230ca89ca18b6d7e1a7e67e7407aff707f75899487d92d9f048e73d93eb"
+    },
+    {
+      "path": "engine/others/humanego/lemon_setting1_target_smooth_20261203/scripts/eval_lemon_transfer_compare.py",
+      "original_sha256": "f40ab2ebfc2e2054ff52ac81a73a4960f133f55593de685ad9f04236154c47c1",
+      "sanitized_sha256": "8783c4969b3e9e1bb78131fa6cc007407c825f3d66c83df12d6964de17697f1a"
+    },
+    {
+      "path": "engine/others/humanego/lemon_setting1_target_smooth_20261203/scripts/eval_lemon_transfer_h20.py",
+      "original_sha256": "0e3b6748afe1fd3431b8cf4b33fc4559e4f693cb27385dcabfae5fb51b8318a5",
+      "sanitized_sha256": "a9cd6934154db0c5a4653fecf2b1cc51d093bbe6de2574fbb8c205db4f54548d"
+    },
+    {
+      "path": "engine/others/humanego/lemon_setting1_target_smooth_20261203/scripts/lemon_near_target_train.py",
+      "original_sha256": "fa9dc564c429c74d9d66a5b1100450707118a3ec4255aafe7292f3ac0e9bd25d",
+      "sanitized_sha256": "ddd2f6817666d572c81eb94fc78514db63614b4af4eb9c9682b1df2a786a2e17"
+    },
+    {
+      "path": "engine/others/humanego/paired_settings_20261202/lemon_stack_diagnosis_20261203/training_region/lemon/scene/reconstruction.json",
+      "original_sha256": "d81c0596fc647e1c000cef49908bbf40e42f2e0286b58eab36132991d7af32cc",
+      "sanitized_sha256": "b732c6b5d45e0c1326dd1f2d253cd84aa06f4571d378d18482578bf50a338483"
+    },
+    {
+      "path": "engine/others/humanego/paired_settings_20261202/lemon_stack_diagnosis_20261203/training_region/red/models/resets.json",
+      "original_sha256": "c6591852c53acfb1bc3447a2077589a0ebd8dc9c5794e2d8895b18796e40a97b",
+      "sanitized_sha256": "45b1cc4b7aa792bce26da93294836d89f4328aecbaf70cce5050accde6c7308e"
+    },
+    {
+      "path": "engine/others/humanego/paired_settings_20261202/lemon_stack_diagnosis_20261203/training_region/stack100.json",
+      "original_sha256": "f4de4eba29c8130fbb04505cf24b3b87ce8d3f7750e4b1dd5ab69fb2eb03d192",
+      "sanitized_sha256": "fe46c9fdc4c9d808295095d396caf229b02dc97272e7598c70111d05d47eeac7"
+    },
+    {
+      "path": "engine/others/humanego/red_arx_calibration_20261203/learned/code/v2_frozen/eval_lemon_transfer_h20.py",
+      "original_sha256": "f40ab2ebfc2e2054ff52ac81a73a4960f133f55593de685ad9f04236154c47c1",
+      "sanitized_sha256": "8783c4969b3e9e1bb78131fa6cc007407c825f3d66c83df12d6964de17697f1a"
+    },
+    {
+      "path": "engine/others/humanego/red_arx_calibration_20261203/reference/code/v1_frozen/eval_red_arx_calibrated_reference.py",
+      "original_sha256": "d3f548c8c4c1e71e0652cc729878be6bb4a6f2a7fe8bc70edaeee69b07bb0d56",
+      "sanitized_sha256": "8f4e17d2fdecc81d20474b7152e45f3e344150763ae4d9f9bf999565bf603d57"
+    },
+    {
+      "path": "engine/others/humanego/red_arx_calibration_20261203/scripts/eval_lemon_transfer_h20.py",
+      "original_sha256": "f40ab2ebfc2e2054ff52ac81a73a4960f133f55593de685ad9f04236154c47c1",
+      "sanitized_sha256": "8783c4969b3e9e1bb78131fa6cc007407c825f3d66c83df12d6964de17697f1a"
+    },
+    {
+      "path": "engine/others/humanego/red_arx_calibration_20261203/scripts/eval_red_arx_calibrated_reference.py",
+      "original_sha256": "d3f548c8c4c1e71e0652cc729878be6bb4a6f2a7fe8bc70edaeee69b07bb0d56",
+      "sanitized_sha256": "8f4e17d2fdecc81d20474b7152e45f3e344150763ae4d9f9bf999565bf603d57"
+    },
+    {
+      "path": "engine/others/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/control/mount_controls.json",
+      "original_sha256": "28eceb7289c3c4f0645dcccccf294e2dd9fd47fb64ee1c3addd46ccb1830183b",
+      "sanitized_sha256": "ad67a419184fe4fc91568e4e69c6581569e48cfae0549e69c64edfe41e60be03"
+    },
+    {
+      "path": "engine/others/humanego/setting1_aligned_20261203/lemon/scripts/eval_lemon_setting1_aligned.py",
+      "original_sha256": "152808bf59f0e216915ad819a19c83eb25f3cf316c25508e3bcef786c21d65fb",
+      "sanitized_sha256": "592b4d87feca91b9841347bb277a10d2aa316f873c7988c97d98cc58913e7944"
+    },
+    {
+      "path": "engine/others/humanego/setting1_aligned_20261203/lemon/scripts/run_lemon_aligned_campaign.py",
+      "original_sha256": "8cd78d11dd0e703695c22adf512e2c8848fdef41852bfc150d6e2f6a02ae09fb",
+      "sanitized_sha256": "8bc9a370cbd99e0e0b4cb93fe9bdf269929fa62cc2b717731452dba94d5b5c88"
+    },
+    {
+      "path": "engine/others/humanego/setting1_aligned_20261203/red/scripts/audit_red_setting1_aligned.py",
+      "original_sha256": "341af98f9249a07a87a3d3ae1ab3079dae06eb91eabee7b2256efabd40e6ad41",
+      "sanitized_sha256": "30ea1a8dfefdf0570fc783e23d88db6c8db2043eacc350d2c1b24ba0dab95834"
+    },
+    {
+      "path": "engine/others/humanego/setting1_aligned_20261203/red/scripts/eval_lemon_transfer_h20.py",
+      "original_sha256": "f40ab2ebfc2e2054ff52ac81a73a4960f133f55593de685ad9f04236154c47c1",
+      "sanitized_sha256": "8783c4969b3e9e1bb78131fa6cc007407c825f3d66c83df12d6964de17697f1a"
+    },
+    {
+      "path": "engine/others/humanego/setting1_aligned_20261203/red/scripts/eval_red_setting1_aligned.py",
+      "original_sha256": "e385c3400d92af4b80d282525a1db1243642bfd9b2623b4586ec11ecba270c28",
+      "sanitized_sha256": "6d99e2920c7f96180035665e66b0f03ddbaf6fa4cc372440d35b0c5730d1efb3"
+    },
+    {
+      "path": "engine/others/humanego/setting1_aligned_20261203/red/scripts/run_red_setting1_aligned.sh",
+      "original_sha256": "0204dfc008eb6b4278c10cd87c53a3543ad6b634c107ec501370a51757237255",
+      "sanitized_sha256": "d76d4c010e1d3aa0d32e67e2d0abdc8a3c8d925f8c552ca1e6e5ea31fd21caaa"
+    },
+    {
+      "path": "engine/others/humanego/setting1_aligned_20261203/stack/scripts-v1/eval_stack_aligned_setting1.py",
+      "original_sha256": "8d22e9f8b60f72b9d3f997ce4f5e7b54ec0c7723f843c3a321a0f5a9ddfac8e0",
+      "sanitized_sha256": "31e620df2a4ae9d793beb00594440a0c88b74dd407493666416d72bb999e179c"
+    },
+    {
+      "path": "engine/others/humanego/setting1_aligned_20261203/stack/scripts-v1/run_stack_aligned_setting1.py",
+      "original_sha256": "ce1e38310cfa7352aff92fa00d558a19501ce706654a87a1aa4ad5729d1d11a0",
+      "sanitized_sha256": "ba8a04628e94eb10b95150727b6283f1321ecda2a356748796435b08af849906"
+    },
+    {
+      "path": "engine/others/humanego/setting1_aligned_20261203/stack/scripts-v1/verify_stack_aligned_setting1.py",
+      "original_sha256": "f533683e3459656b689e96ed0d0309be6d6bd6b3deeab324621746ace4125b85",
+      "sanitized_sha256": "39dbd96e880c304c2fd33a3fd9ddb3fcbf6ad0a7af152d5d815c704566a93948"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/lemon/marker_ready.json",
+      "original_sha256": "583de62195fd31808938cf064a0f3285cde958016d242eb67e98f1f8c4f5c954",
+      "sanitized_sha256": "c5433c29e5a4b1ad41884a3101aa3ea3d654bafa54152d6950649d97b76b695b"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/lemon/paper/config.json",
+      "original_sha256": "0a745664a54de9063ba0cdc07d9708fd6ef64325f5034cdf4ce2ce694914bfbe",
+      "sanitized_sha256": "405f00b31c35081581f057f5f3cf076652cc43f960043cd8d5f4b42c5b757544"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/lemon/paper_ready.json",
+      "original_sha256": "1fd0280e4ab095be30728b4f004f3ebc22e1a0f53a80158878a59ccbf4a0355d",
+      "sanitized_sha256": "668334b201282c5db907a610b5c1139e01c7a07119faeb88ec90e9308ab3cdb8"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/lemon/scripts/eval_setting2_lemon.py",
+      "original_sha256": "a71270c835f4cf5b2c7df5c2121194298f1629ba39efc4970181d9ee47b7caa0",
+      "sanitized_sha256": "a37f78e387bf56cd41823ca95b2f1dae23df71a2eeaa2d6b157ab755a599d2f1"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/lemon/scripts/prepare_lemon_setting2_arx.py",
+      "original_sha256": "8b22d62fb370ca4fba191b79c14ed20d4d64560f4656cec53900a1597e14cab0",
+      "sanitized_sha256": "b30503f74bb29255e145e370c2f4c9a38d8cb12a71945f45c71217411db866c7"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/lemon/scripts/setting2_lemon_aligned.py",
+      "original_sha256": "3ef635df9a4bc0b60389b2b4919d6cfc68af6d7093583ab659e2258d768ed9c0",
+      "sanitized_sha256": "96f6189d87a923a14bb0b0588c5bd5d5a760d77259da7e0018fe1f4eab1b2daa"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/lemon/scripts/setting2_lemon_optimized.py",
+      "original_sha256": "60463adb8cbfc0239c9b25b8273cc2bc2b13e3d551fc6e00d42c4dcc5b72874a",
+      "sanitized_sha256": "1f8eb1a0b97d12b3ec2694754c3408c0571c2070b3f106d9ffcaea25a39f3022"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/lemon/scripts/setting2_lemon_rollout.py",
+      "original_sha256": "0dddf6d97754b411dd46bcd4d05c6265c357db50f68076afc173612caf34734c",
+      "sanitized_sha256": "2a516ac9dcca522a8d52e7fa2793aee524b639ec1ef5cd689e2f2411fd5dca1f"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/red/marker_ready.json",
+      "original_sha256": "a88c212ff0b0a202c93f4e2609ada1d80ec2ec5f3cdf16c7813fe829a244fda8",
+      "sanitized_sha256": "53eadfedea11d35a822ee916e3a5e9b86cf52fe3e7035baa63f62bc477470a77"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/red/paper/config.json",
+      "original_sha256": "6358967988be18a1459d0c4dc820055a6275cee8433df9dcdcbd8a8ec1f8be8a",
+      "sanitized_sha256": "4e516767fc44a580fbb948e8087e1f7d744f15a834475bed14d2e3ace05ed84d"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/red/paper_ready.json",
+      "original_sha256": "aec09874d320848ee8aed074ec7aab4a09883e83a200da5106f318234a52cc33",
+      "sanitized_sha256": "076b6cdc640edb73ee59c5b09149bc49c309d65c488bbe89a329a98d311ace39"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/red/scripts/eval_lemon_transfer_h20.py",
+      "original_sha256": "f40ab2ebfc2e2054ff52ac81a73a4960f133f55593de685ad9f04236154c47c1",
+      "sanitized_sha256": "8783c4969b3e9e1bb78131fa6cc007407c825f3d66c83df12d6964de17697f1a"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/red/scripts/eval_red_setting1_aligned.py",
+      "original_sha256": "e385c3400d92af4b80d282525a1db1243642bfd9b2623b4586ec11ecba270c28",
+      "sanitized_sha256": "6d99e2920c7f96180035665e66b0f03ddbaf6fa4cc372440d35b0c5730d1efb3"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/red/scripts/eval_setting2_red.py",
+      "original_sha256": "eb72a1e0119fd220f5dc540f4df8d4c8ad7c9b33f77e3f90b5a6baac56d2504e",
+      "sanitized_sha256": "3a38a1a03b8f329ddb9b5a4c98e0d95d524e20c755533df6dd6b69abf8b9505e"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/red/scripts/prepare_red_arx_setting2.py",
+      "original_sha256": "c43d0c7831d12761144fc2b36f89a1cfb16c48a548b57a65b5d86f0d9a7425b9",
+      "sanitized_sha256": "c88ead9b430665a88f3c6dfaddff0d04e7692fe6f8c47f54971a13c710bfa6e5"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/red/scripts/run_red_arx_setting2_data.sh",
+      "original_sha256": "fe0508cd95e4685eb9a930bff1dafbe42979f1eaa6b11b36f1901102142f7258",
+      "sanitized_sha256": "2efe04e495efb463728c26d4f3e19848d165ac24c3b1b61c4b3190b70d80c1c4"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/scripts/pack_setting2_arx.py",
+      "original_sha256": "810818ccc5567c9acd9d040818b1e5b8f2c5e2ef8219dcbcef5d4c396096c372",
+      "sanitized_sha256": "4c60055b3c4b63cf92bf5ad406e83c32198fff3baaa49fa6781aff11355a8331"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/scripts/paired_cameras.py",
+      "original_sha256": "9145022892a5e484678808efb61a918e59e1c87907fbb5a8dda7529f7fbcb5bf",
+      "sanitized_sha256": "f78a69535b99304259f51db6def1924654930a2667f6d3f3afa42a75451cb908"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/scripts/train_setting2_arx.py",
+      "original_sha256": "433c1bfca641c49f87c219fe576b7c4bb8dddb828629dfa79423b7c4b99a54c3",
+      "sanitized_sha256": "1c42e9287e60c71adc630453d13a36b881139a79d0f40791538520f5747af0ac"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/stack/marker_ready.json",
+      "original_sha256": "08b4aa6b9eb035249b466c6970d166b127db12608c6cd3339e23d44c4355a055",
+      "sanitized_sha256": "7b95e499cca494dadd116d8c8a11fd9e4000586b31396fb821753f209aa08e0f"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/stack/paper/config.json",
+      "original_sha256": "166f49c7a74b42ae5a880e4053514f29f6005068ec19c2b5bbb6f9b2f296444f",
+      "sanitized_sha256": "5357015663caa572dad8230471a404eb198128bdcdb7db252a7a10b75e1868e5"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/stack/paper_ready.json",
+      "original_sha256": "102bd5521737df8a4dade992da79a5973216f6ad0bf51b74fc5f8946a0089e03",
+      "sanitized_sha256": "98691034e7ff89ec51e253bd51adbd7cd4e413a720964514f46fbf511634b17c"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/stack/scripts-v1/eval_setting2_stack.py",
+      "original_sha256": "316eaa9514714bb8c2673fc8e5a884652eec61587de43f702c7f273419ca990c",
+      "sanitized_sha256": "517d982c3d8f261f89bac377051fb09738a5cd8daddd63107a250b47d6f23e01"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/stack/scripts-v1/eval_stack_aligned_setting1.py",
+      "original_sha256": "8d22e9f8b60f72b9d3f997ce4f5e7b54ec0c7723f843c3a321a0f5a9ddfac8e0",
+      "sanitized_sha256": "31e620df2a4ae9d793beb00594440a0c88b74dd407493666416d72bb999e179c"
+    },
+    {
+      "path": "engine/others/humanego/setting2_arx_20261203/stack/scripts-v1/prepare_stack_setting2_arx.py",
+      "original_sha256": "926d92fc857b3c34f12140ae1105cba081921b2fc9e64f8e50b75c00ae4098bc",
+      "sanitized_sha256": "29412829ad501132f0b015d47b4379a4bc5980543cb1de16e25ca007c1f3caf5"
+    },
+    {
+      "path": "engine/others/humanego/stack_blocks_20261201/policy_trial_20261201/humanego_training/config.json",
+      "original_sha256": "3f49b7afe9a2dce9a619080082ab23020241bfba4ca794c3d430b55419d07f1d",
+      "sanitized_sha256": "845395b6ac83df8d1af958c2c73b6e6782b79dd76d00a9455db8c92a9316a726"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171340_259504_76cf3e/reconstruction.json",
+      "original_sha256": "3a8b3512238957ded2cf90a8debdddd706e120ffbaa764ef24957c8a3c22bf67",
+      "sanitized_sha256": "7d0bfd1d843ba8db3d87e759ebbb6cf19d688cbf12d0658bf84d149b4bd1bddc"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171400_162997_d19a8f/reconstruction.json",
+      "original_sha256": "b22e8097b6ce2026600d3b0416152c3428b906fe739ef5c668676e9e998edb99",
+      "sanitized_sha256": "248fb8de2f628d3cf1acb86715d0c04585f973c9c6b43ae95f9176d09afc6066"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171425_843001_3e0c51/reconstruction.json",
+      "original_sha256": "3c4d6ab3ef6f969732613d4bd90c36bf25ed3a5806df97d3b70a70b94fe80092",
+      "sanitized_sha256": "3f6a988089de41b051ca12981280a2038e1b414bbe07b5f7fb62103b6808cb80"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171446_986363_6b082c/reconstruction.json",
+      "original_sha256": "9813b4622562f86ae2af4ee0374fed6f5addbd89fbf31a859050d447c3c3ea0c",
+      "sanitized_sha256": "64e7a881a0393d6016dec10c78dbc2f00cd3c3a31e461219403d12d7ebcee625"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171502_530338_6b9614/reconstruction.json",
+      "original_sha256": "fbc0e15a211df86905f6aa06386a34dc998e32994691d98b414636bd875c9fb1",
+      "sanitized_sha256": "2a8bb529c82ac4cb12bc386473cfe83ae851d42eb45ebd891a15ccdd5c4a0cbd"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171519_202562_cc2999/reconstruction.json",
+      "original_sha256": "882489304e818e155e716ffb2bfaae7c7913c99f2c5f10936a4a2113a166a67c",
+      "sanitized_sha256": "6c74a059eeda9f9483b426cd25b938d85126df13f02d5fa6770b67fca2ac385c"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171537_746325_0b2094/reconstruction.json",
+      "original_sha256": "f258ebd3b25427abff7efddc51ee5dfb82a6832e6f346742290d796d6663ec3b",
+      "sanitized_sha256": "b3f7f49b2307ef88dfb93fbfbe237d6418479089c04a26b309f25074207bb0dc"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171557_249983_aeb1f6/reconstruction.json",
+      "original_sha256": "1e270010357cebe4ac0a51880a25ef9e68425d0f36b78a199c6fdd4f51a7689e",
+      "sanitized_sha256": "d5e14a5483bf34da981668ce4c4df59885a9ffceedcf808695905ca790c6d52c"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171616_322283_7f238e/reconstruction.json",
+      "original_sha256": "06c8bb6e4240d9f2eb5ef9215c48846e14795a1000ee69cbe053486955748f45",
+      "sanitized_sha256": "8b563fba502876de0db590fa92e4a7a236990d0ad1947e44fe118e229ba3265d"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171633_730036_45bfbb/reconstruction.json",
+      "original_sha256": "c5b3dfc580f3fa04ff2e3cc4b0ec4febaa338b73ed47eaba435f1c57bdbb9410",
+      "sanitized_sha256": "d1f4dd008e5b31465693fa3985af8c82f880e03bbb0b359c7bb02d578a63d3c3"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171652_875395_492dcf/reconstruction.json",
+      "original_sha256": "98d7f7c20ef11d44c7baebaea4355d65396a7ee44dc5a69e1a69ac376575f6f9",
+      "sanitized_sha256": "cd3ea41ccda37879555e92d14781c20590115203452467a2af3023444a1975f8"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171709_658407_7da408/reconstruction.json",
+      "original_sha256": "b205f926691c06dcad83a0d458f72cc7503a50cf62c432dfaad9d7d045be576f",
+      "sanitized_sha256": "2ea955531b5709119e4705284c4f86baac9eac4dc9f9936182afd0c7f0f51356"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171729_139872_b5dd6e/reconstruction.json",
+      "original_sha256": "c01f29696504010c874783d7fee37b705c92e8c43a4ed72f4dfbd1228ed0899b",
+      "sanitized_sha256": "5f22cd5b9e7b2a06d62915b93b1f46d01571e9e2263a00a2beeb77118ae67753"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171750_674320_b739de/reconstruction.json",
+      "original_sha256": "2541debd3dea38ac5b78c9539aaa6f46ff60fb1c4e1469a971ad2cb8f5955007",
+      "sanitized_sha256": "cd8531baee6e3fee3a5eb69c937c7571e9c200ab335ca9a766481c492af306ef"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171808_330218_eb75ca/reconstruction.json",
+      "original_sha256": "f6284c79510f18276e50648dab9dd96bb3725c3a040f8280385d1b4aeb44e5d2",
+      "sanitized_sha256": "b1f2fdc25398a3f916ba3f8b45f85686bef5ad7b505d228036d001d27ace8a23"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171839_466361_330992/reconstruction.json",
+      "original_sha256": "8068e4774a8d50fe7d619a2405c154830b901ea550c4d6a6f3479ef31238d0e6",
+      "sanitized_sha256": "94d701b997decd407b01a89f6b7a34169ea88841fe24dd8b500d8373d2c79feb"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171859_537987_963bd4/reconstruction.json",
+      "original_sha256": "7988d326c55b0cfd86a54480902f8bc9e579442be097cffbc46061205f4c6b40",
+      "sanitized_sha256": "a9c7221df0009cb4c18dcb2c4c5f166afd46532f90ddc85a4476d403e2c63ac3"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171918_410717_946243/reconstruction.json",
+      "original_sha256": "44ae8ae84cc4c1e042be73772ef995019652666007995da6132a81822c5c5cad",
+      "sanitized_sha256": "b9b7aba76cec5cf65ed45d4b100108e43bfb24e480c4e072a6a10cde6ad25192"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_171941_082910_6e2e23/reconstruction.json",
+      "original_sha256": "af0409fcf9b40c53a094b62dabd72fa697adf8911859eeb9f6db69b034bb6db7",
+      "sanitized_sha256": "098c311e6b124fe89446a681e683032fe8d14f62c458c64af192c23904e180b6"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_172010_891158_073a67/reconstruction.json",
+      "original_sha256": "6c943c5d8bfbd0dd683a7f7a57b94bf46e037c829c8806d7b2c7edaa17d6a03c",
+      "sanitized_sha256": "41a92875555d6fa537d8616e9eb93484becd1b1752981ee90b6585553224b5c1"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_172031_682906_d32321/reconstruction.json",
+      "original_sha256": "b64877b9cd7c93f7bb3c9fc10ed2b4ab19df7e3397d1677739ff521810d59586",
+      "sanitized_sha256": "b71cf3675e3a436890428e46010e4decb792e2a25a5e2287ec04400eff9829ad"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_172050_659341_38df56/reconstruction.json",
+      "original_sha256": "b055fdd9b2855f47676532357d8e3b27a74a7400c2be9db5b48d6b7bb20c923a",
+      "sanitized_sha256": "c0e8a409dfa884b2c9a9cf1481c89ae1e5f8e857f1a6e36cf219beefbfbc2bbd"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_172122_075364_0087af/reconstruction.json",
+      "original_sha256": "0f4a4e2039419682170f75e349bab05dc5efbb766353a838c0afda35cf7dafdb",
+      "sanitized_sha256": "ec7daf87598c2e7dac1933348817c294618f101e89d1ce7f7cdadff32cb408d2"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_172147_068545_22a848/reconstruction.json",
+      "original_sha256": "e14c962464671c95fc1c8f229b178eb317ea2bfa41f40c736fd834ba5db1905f",
+      "sanitized_sha256": "0dc91a8ffcf046ac8674cbf52391a083ef1cf17128d7952c3ddabc3a12b53e33"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_172206_756119_be7ad8/reconstruction.json",
+      "original_sha256": "3d0ba050e5b9e2475501d9f2ba093b24ee8ab6e2bc5c5d518549bcb8da831ceb",
+      "sanitized_sha256": "594fc9b36a24367fd45998936d49c4a43f91d2fdc7913998a07da7d5c9a27f0e"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_172246_251993_553e99/reconstruction.json",
+      "original_sha256": "5af62ceadfbc164d2efbf9f985d4d361458e614bde4ad78bb2eba1ff27dc1a67",
+      "sanitized_sha256": "efa5bdcacddc877bacb615cd967bf45edbc8a484c9cf9cdd00cbfdab507d07c1"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_172308_588360_790ea0/reconstruction.json",
+      "original_sha256": "4c1708b858da8881bf9a391f1547d51073a73f4a62950166398bf096b2a78992",
+      "sanitized_sha256": "2415ac17481f039164934cde313fc6211b2415231bf1480d8dcc07f23ff3f5ac"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_172341_948487_1641f2/reconstruction.json",
+      "original_sha256": "72b504a57962e40272173fb89ff897e136fbf084eebf665a72a01e88e93c4bbc",
+      "sanitized_sha256": "1c18022d4208143b5c3b7572cc29d7f4eaee58aa7f9476d57904452f9e35c7a2"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/front_priority_conditions/stack_blocks/run/replay/episode_20261202_172401_668579_17359d/reconstruction.json",
+      "original_sha256": "db3ff2edb90a13727d67a9fcbe72df8b795722b3283cdca20ee58caac42b91d3",
+      "sanitized_sha256": "85c5da4caaabe24c851ed7f920341ef0ec8e8f88006e7d470a57fbb486bbc70e"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/stack_blocks/experiment.json",
+      "original_sha256": "b24571297b4e9b0bdbcf51aa435dd4185cb09bdf0d5e2fa9f6cef6900f9cac65",
+      "sanitized_sha256": "cfc37bf0b58f236d1335ecc5143e1a0a2d74a9f9e7760aedaf81c74ea615e6d9"
+    },
+    {
+      "path": "engine/others/humanego/stack_drawer_new_demos_20261202/stack_blocks/humanego_recipe.json",
+      "original_sha256": "b276e082b751f635abb883e228ca25a8d5028e17191b493d25c6b9093fdf5bb1",
+      "sanitized_sha256": "212116c64b7ccfeb614cc2b11386be9f9136d1f0183d82913e7724101b660afe"
+    },
+    {
+      "path": "engine/others/humanego/two_head_marker_ICT_20261125/eval_fix_calibration_20261125.json",
+      "original_sha256": "76b2ae5891655ecfc5a9ff445988142371471ae063a7bf53f833fdc645eb09dd",
+      "sanitized_sha256": "8290ed58cd35339cee80fd693ddbb9eb175cbe217d2cf2b481f7f910e58b25f2"
+    },
+    {
+      "path": "environment/README.md",
+      "original_sha256": "ffccc24143d7683aae04db446b9ccc45b77c6f357885f674133825975b96e68b",
+      "sanitized_sha256": "ee40e600b3ed1a181ee239dce4421abd7b182769f411642c8e5e2c9d357f14d7"
+    }
+  ]
+}

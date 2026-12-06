@@ -1,0 +1,418 @@
+{
+  "profile": {
+    "tilt_deg": 40
+  },
+  "mount_xyz": [
+    -0.52,
+    0.49,
+    0.0
+  ],
+  "mount_yaw_deg": 55.0,
+  "reverse_jaws": true,
+  "successes": 0,
+  "table_contacts": 0,
+  "trials": [
+    {
+      "trial": 0,
+      "initial_xy_m": [
+        -0.3667,
+        0.1944
+      ],
+      "settled_xyz_m": [
+        -0.36670671838538926,
+        0.1943955218853098,
+        0.020510321304097967
+      ],
+      "success": false,
+      "lifted": false,
+      "two_finger_contact": true,
+      "placed_stable": false,
+      "max_lift_mm": 0.09999353338717085,
+      "lift_with_two_fingers_s": 0.0,
+      "stable_release_s": 0.0,
+      "longest_bilateral_s": 0.8770000000000007,
+      "airborne_bilateral_s": 0.0,
+      "table_contact_s": 0.0,
+      "final_center_distance_mm": 152.80389713972133,
+      "final_inner_clearance_mm": -84.1161309768467,
+      "gripper_table_contact": false,
+      "dropped_off_table": false,
+      "closed_at_least_once": true,
+      "closest_preclose_xy_mm": 5.921888509870569,
+      "tcp_minus_lemon_at_first_close_mm": [
+        2.3988632328228454,
+        -10.352547501109088,
+        10.370508970697614
+      ],
+      "max_gripper_tracking_error_mm": 8.785337319578403,
+      "rate_limited_frames": 0,
+      "frames": 104,
+      "replans": 0,
+      "pad_tcp_floors_m": [
+        0.02466058847923113,
+        0.02466058602246528
+      ],
+      "pickup_tcp_z_m": 0.029491313567080877,
+      "transfer_tcp_z_m": 0.115,
+      "released_tcp_z_m": 0.029491313567080877,
+      "reference_ik_misses": 0,
+      "initial_arm_joints": [
+        -0.4065794812307595,
+        1.6711222239090437,
+        0.5057293858296339,
+        -0.238062461209538,
+        1.4227850130236366,
+        1.4926373523142893
+      ],
+      "first_bilateral_force_s": 0.018999999999997907,
+      "verified_pinch_s": null,
+      "commanded_lift_after_close_s": null,
+      "peak_weaker_pinch_force_n": 44.74735691146101,
+      "lift_allowed": false,
+      "numerical_warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trial": 1,
+      "initial_xy_m": [
+        -0.3667,
+        0.3456
+      ],
+      "settled_xyz_m": [
+        -0.36670671838538926,
+        0.3455955218853095,
+        0.020510321304097967
+      ],
+      "success": false,
+      "lifted": false,
+      "two_finger_contact": true,
+      "placed_stable": false,
+      "max_lift_mm": 0.06550781297190097,
+      "lift_with_two_fingers_s": 0.0,
+      "stable_release_s": 0.0,
+      "longest_bilateral_s": 0.19300000000000014,
+      "airborne_bilateral_s": 0.0,
+      "table_contact_s": 0.0,
+      "final_center_distance_mm": 302.0459854009357,
+      "final_inner_clearance_mm": -233.58896444725107,
+      "gripper_table_contact": false,
+      "dropped_off_table": false,
+      "closed_at_least_once": true,
+      "closest_preclose_xy_mm": 8.701497262157186,
+      "tcp_minus_lemon_at_first_close_mm": [
+        3.2563712820547486,
+        -9.97388366673696,
+        10.323393148022667
+      ],
+      "max_gripper_tracking_error_mm": 13.579425583378411,
+      "rate_limited_frames": 0,
+      "frames": 132,
+      "replans": 0,
+      "pad_tcp_floors_m": [
+        0.02466058847923113,
+        0.02466058602246528
+      ],
+      "pickup_tcp_z_m": 0.029491313567080877,
+      "transfer_tcp_z_m": 0.115,
+      "released_tcp_z_m": 0.039491313567080875,
+      "reference_ik_misses": 0,
+      "initial_arm_joints": [
+        -0.4065794812307595,
+        1.6711222239090437,
+        0.5057293858296339,
+        -0.238062461209538,
+        1.4227850130236366,
+        1.4926373523142893
+      ],
+      "first_bilateral_force_s": 0.018999999999997907,
+      "verified_pinch_s": 0.1379999999999848,
+      "commanded_lift_after_close_s": 0.19999999999997797,
+      "peak_weaker_pinch_force_n": 27.24484377693373,
+      "lift_allowed": true,
+      "numerical_warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trial": 2,
+      "initial_xy_m": [
+        -0.2052,
+        0.1944
+      ],
+      "settled_xyz_m": [
+        -0.2052067183853891,
+        0.1943955218853098,
+        0.020510321304097964
+      ],
+      "success": false,
+      "lifted": false,
+      "two_finger_contact": true,
+      "placed_stable": false,
+      "max_lift_mm": 0.23039088089827145,
+      "lift_with_two_fingers_s": 0.0,
+      "stable_release_s": 0.0,
+      "longest_bilateral_s": 0.7050000000000005,
+      "airborne_bilateral_s": 0.0,
+      "table_contact_s": 0.0,
+      "final_center_distance_mm": 191.82943293239254,
+      "final_inner_clearance_mm": -120.97580939350267,
+      "gripper_table_contact": false,
+      "dropped_off_table": false,
+      "closed_at_least_once": true,
+      "closest_preclose_xy_mm": 2.446222102705596,
+      "tcp_minus_lemon_at_first_close_mm": [
+        1.625878496884503,
+        -9.556184863962175,
+        8.511918979288554
+      ],
+      "max_gripper_tracking_error_mm": 11.103389996268733,
+      "rate_limited_frames": 0,
+      "frames": 102,
+      "replans": 0,
+      "pad_tcp_floors_m": [
+        0.02466058847923113,
+        0.02466058602246528
+      ],
+      "pickup_tcp_z_m": 0.029491313567080877,
+      "transfer_tcp_z_m": 0.115,
+      "released_tcp_z_m": 0.029491313567080877,
+      "reference_ik_misses": 0,
+      "initial_arm_joints": [
+        -0.4065794812307595,
+        1.6711222239090437,
+        0.5057293858296339,
+        -0.238062461209538,
+        1.4227850130236366,
+        1.4926373523142893
+      ],
+      "first_bilateral_force_s": 0.018999999999997907,
+      "verified_pinch_s": null,
+      "commanded_lift_after_close_s": null,
+      "peak_weaker_pinch_force_n": 7.210335082504335,
+      "lift_allowed": false,
+      "numerical_warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trial": 3,
+      "initial_xy_m": [
+        -0.2052,
+        0.3456
+      ],
+      "settled_xyz_m": [
+        -0.20520671838538912,
+        0.3455955218853095,
+        0.020510321304097964
+      ],
+      "success": false,
+      "lifted": false,
+      "two_finger_contact": true,
+      "placed_stable": false,
+      "max_lift_mm": 0.27825952454924374,
+      "lift_with_two_fingers_s": 0.0,
+      "stable_release_s": 0.0,
+      "longest_bilateral_s": 0.8580000000000007,
+      "airborne_bilateral_s": 0.0,
+      "table_contact_s": 0.0,
+      "final_center_distance_mm": 323.20178524540665,
+      "final_inner_clearance_mm": -254.08208970023873,
+      "gripper_table_contact": false,
+      "dropped_off_table": false,
+      "closed_at_least_once": true,
+      "closest_preclose_xy_mm": 3.1710221848311195,
+      "tcp_minus_lemon_at_first_close_mm": [
+        2.187883773762056,
+        -9.553797672917309,
+        9.591970548107076
+      ],
+      "max_gripper_tracking_error_mm": 10.41622249948357,
+      "rate_limited_frames": 0,
+      "frames": 89,
+      "replans": 0,
+      "pad_tcp_floors_m": [
+        0.02466058847923113,
+        0.02466058602246528
+      ],
+      "pickup_tcp_z_m": 0.029491313567080877,
+      "transfer_tcp_z_m": 0.115,
+      "released_tcp_z_m": 0.029491313567080877,
+      "reference_ik_misses": 0,
+      "initial_arm_joints": [
+        -0.4065794812307595,
+        1.6711222239090437,
+        0.5057293858296339,
+        -0.238062461209538,
+        1.4227850130236366,
+        1.4926373523142893
+      ],
+      "first_bilateral_force_s": 0.018999999999997907,
+      "verified_pinch_s": null,
+      "commanded_lift_after_close_s": null,
+      "peak_weaker_pinch_force_n": 31.067844150243875,
+      "lift_allowed": false,
+      "numerical_warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trial": 4,
+      "initial_xy_m": [
+        -0.2945,
+        0.2646
+      ],
+      "settled_xyz_m": [
+        -0.2945067183853892,
+        0.2645955218853095,
+        0.020510321304097967
+      ],
+      "success": false,
+      "lifted": false,
+      "two_finger_contact": true,
+      "placed_stable": false,
+      "max_lift_mm": 0.050785438214833584,
+      "lift_with_two_fingers_s": 0.0,
+      "stable_release_s": 0.0,
+      "longest_bilateral_s": 0.32100000000000023,
+      "airborne_bilateral_s": 0.0,
+      "table_contact_s": 0.0,
+      "final_center_distance_mm": 220.74387743104944,
+      "final_inner_clearance_mm": -152.22685975918048,
+      "gripper_table_contact": false,
+      "dropped_off_table": false,
+      "closed_at_least_once": true,
+      "closest_preclose_xy_mm": 4.58512530211217,
+      "tcp_minus_lemon_at_first_close_mm": [
+        2.680201118568981,
+        -10.182893047347651,
+        10.407957205885138
+      ],
+      "max_gripper_tracking_error_mm": 13.58413420529705,
+      "rate_limited_frames": 0,
+      "frames": 132,
+      "replans": 0,
+      "pad_tcp_floors_m": [
+        0.02466058847923113,
+        0.02466058602246528
+      ],
+      "pickup_tcp_z_m": 0.029491313567080877,
+      "transfer_tcp_z_m": 0.115,
+      "released_tcp_z_m": 0.039491313567080875,
+      "reference_ik_misses": 0,
+      "initial_arm_joints": [
+        -0.4065794812307595,
+        1.6711222239090437,
+        0.5057293858296339,
+        -0.238062461209538,
+        1.4227850130236366,
+        1.4926373523142893
+      ],
+      "first_bilateral_force_s": 0.018999999999997907,
+      "verified_pinch_s": 0.3369999999999629,
+      "commanded_lift_after_close_s": 0.39999999999995595,
+      "peak_weaker_pinch_force_n": 57.3268516303277,
+      "lift_allowed": true,
+      "numerical_warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "trial": 5,
+      "initial_xy_m": [
+        -0.2774,
+        0.32939999999999997
+      ],
+      "settled_xyz_m": [
+        -0.2774067183853892,
+        0.32939552188530946,
+        0.020510321304097967
+      ],
+      "success": false,
+      "lifted": false,
+      "two_finger_contact": true,
+      "placed_stable": false,
+      "max_lift_mm": 0.0535314124505068,
+      "lift_with_two_fingers_s": 0.0,
+      "stable_release_s": 0.0,
+      "longest_bilateral_s": 0.18200000000000013,
+      "airborne_bilateral_s": 0.0,
+      "table_contact_s": 0.0,
+      "final_center_distance_mm": 287.52185825214116,
+      "final_inner_clearance_mm": -218.99523938049697,
+      "gripper_table_contact": false,
+      "dropped_off_table": false,
+      "closed_at_least_once": true,
+      "closest_preclose_xy_mm": 4.283827889235221,
+      "tcp_minus_lemon_at_first_close_mm": [
+        2.8657790893947266,
+        -9.974853861843712,
+        10.332571077687446
+      ],
+      "max_gripper_tracking_error_mm": 13.60036503482954,
+      "rate_limited_frames": 0,
+      "frames": 129,
+      "replans": 0,
+      "pad_tcp_floors_m": [
+        0.02466058847923113,
+        0.02466058602246528
+      ],
+      "pickup_tcp_z_m": 0.029491313567080877,
+      "transfer_tcp_z_m": 0.115,
+      "released_tcp_z_m": 0.039491313567080875,
+      "reference_ik_misses": 0,
+      "initial_arm_joints": [
+        -0.4065794812307595,
+        1.6711222239090437,
+        0.5057293858296339,
+        -0.238062461209538,
+        1.4227850130236366,
+        1.4926373523142893
+      ],
+      "first_bilateral_force_s": 0.018999999999997907,
+      "verified_pinch_s": 0.24999999999997247,
+      "commanded_lift_after_close_s": 0.2659999999999707,
+      "peak_weaker_pinch_force_n": 49.9811509001986,
+      "lift_allowed": true,
+      "numerical_warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

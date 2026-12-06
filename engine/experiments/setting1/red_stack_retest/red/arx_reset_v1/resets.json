@@ -1,0 +1,1518 @@
+{
+  "robots": {
+    "arx_r5": {
+      "red_000": {
+        "red": [
+          -0.3865482842504905,
+          0.3480783475727552,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.40648815077363637,
+          0.0896366903561714,
+          0.04990688950081368
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_001": {
+        "red": [
+          -0.35756674404483085,
+          0.34434501200910667,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.41000394469998874,
+          0.06458234354700063,
+          0.04990688949987366
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_002": {
+        "red": [
+          -0.36915497511437767,
+          0.34994083725993996,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39890153326430866,
+          0.06933452798272428,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_003": {
+        "red": [
+          -0.3542205444136837,
+          0.32934888690897973,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.37813764818113466,
+          0.0889956065705576,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_004": {
+        "red": [
+          -0.3547354963384928,
+          0.3516813484454378,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3973621383005583,
+          0.07775391068893477,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_005": {
+        "red": [
+          -0.3594585888838248,
+          0.309619188926356,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3917052904241813,
+          0.0940355159007298,
+          0.049906889499519026
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_006": {
+        "red": [
+          -0.3448169964836267,
+          0.3111673445081599,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39171296705614905,
+          0.09190888906534676,
+          0.04990688949855034
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_007": {
+        "red": [
+          -0.3696874544085324,
+          0.34568230878324124,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.40625614341095834,
+          0.08468148862697185,
+          0.0499068894995467
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_008": {
+        "red": [
+          -0.3497599044358149,
+          0.32865539115920533,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.408217235323074,
+          0.07774927878748417,
+          0.0499068895001938
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_009": {
+        "red": [
+          -0.39303094979149145,
+          0.3491145278317263,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3854155305240587,
+          0.09437163211827147,
+          0.04990688950068174
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_010": {
+        "red": [
+          -0.383640725472328,
+          0.3391854595086222,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39556374470874084,
+          0.08504344381479294,
+          0.04990688949930378
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_011": {
+        "red": [
+          -0.37803366862856014,
+          0.3626355856894737,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3973592872377318,
+          0.09457827211391973,
+          0.04990688949981413
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_012": {
+        "red": [
+          -0.3481606503715883,
+          0.3178846498597519,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3787379690253034,
+          0.06384012162945345,
+          0.04990688949936895
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_013": {
+        "red": [
+          -0.3636665325882375,
+          0.35034036145243597,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39977611426451204,
+          0.09358327835615712,
+          0.04990688950030306
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_014": {
+        "red": [
+          -0.39007321704708,
+          0.32316689732977444,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4025854191627815,
+          0.07409872251948375,
+          0.049906889498271635
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_015": {
+        "red": [
+          -0.34283632408167547,
+          0.352279815669235,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.37766261181445887,
+          0.09545070531832206,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_016": {
+        "red": [
+          -0.34437094854597444,
+          0.35690058980104483,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39371256666833243,
+          0.09577315698218905,
+          0.049906889498966225
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_017": {
+        "red": [
+          -0.39238269660005787,
+          0.33290771590730495,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4092457262720035,
+          0.0657424068007188,
+          0.049906889499595555
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_018": {
+        "red": [
+          -0.3845794343535384,
+          0.35272321819915137,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39033021190332234,
+          0.08563748969130036,
+          0.049906889498531185
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "red_019": {
+        "red": [
+          -0.3564805105468248,
+          0.3144555850804643,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3948147400256332,
+          0.07935918196458566,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_145006_884677_6cc542",
+        "scene_sha256": "15feec5738187f0fbfc1e68b8ac0415046ba4e8acea93c5fa60cd610693bd6ed",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb"
+      },
+      "redbox_020": {
+        "red": [
+          -0.31645080813362697,
+          0.2414361082470312,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.40848350471071715,
+          0.11178580854319065,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_021": {
+        "red": [
+          -0.28002523199922696,
+          0.2141944856637956,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3946384741306277,
+          0.1263410387266043,
+          0.049906889499341744
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "redbox_022": {
+        "red": [
+          -0.2971397411038471,
+          0.2643762459315037,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3839920573695008,
+          0.11692212195010736,
+          0.049906889500038826
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_023": {
+        "red": [
+          -0.31327966453706946,
+          0.2678132237859872,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.38603129730660934,
+          0.11163019382506784,
+          0.04990688950066668
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_024": {
+        "red": [
+          -0.2984758579595177,
+          0.2467660561423675,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.41184683991379134,
+          0.11437112754339983,
+          0.04990688950071671
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_025": {
+        "red": [
+          -0.313783369251073,
+          0.2599903236437147,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.37956172715264513,
+          0.1271723553111711,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_026": {
+        "red": [
+          -0.2954182248107912,
+          0.23178149931498424,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4083983352335921,
+          0.10679758942476943,
+          0.049906889498915995
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "redbox_027": {
+        "red": [
+          -0.32559447653822254,
+          0.24156574677187762,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.38558759316789665,
+          0.11987941349076661,
+          0.04990688949986749
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "redbox_028": {
+        "red": [
+          -0.2840481752897492,
+          0.2157717735109155,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4011665841075043,
+          0.10858134562660453,
+          0.04990688949909714
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "redbox_029": {
+        "red": [
+          -0.2824592325296691,
+          0.24031703962962636,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.37791341032462145,
+          0.11981624536905967,
+          0.04990688950027141
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_030": {
+        "red": [
+          -0.30543965548486257,
+          0.2231834564134427,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39184673691038385,
+          0.11841573765857662,
+          0.04990688949929219
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_031": {
+        "red": [
+          -0.2771138810335899,
+          0.24600688206561336,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3987602600969791,
+          0.11775099212352849,
+          0.04990688950090736
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_032": {
+        "red": [
+          -0.31843805454764984,
+          0.2603723666031564,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.376487596088547,
+          0.12059392237655232,
+          0.049906889499507154
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_033": {
+        "red": [
+          -0.3136576945485481,
+          0.25349318859290576,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.37713521208873363,
+          0.11508441461085434,
+          0.04990688949932709
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_034": {
+        "red": [
+          -0.2808868833925256,
+          0.26627789627953036,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4103417371165747,
+          0.1259404214351679,
+          0.049906889498311326
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "redbox_035": {
+        "red": [
+          -0.32869350785784146,
+          0.23742700499853236,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39655974475275074,
+          0.11868549214046334,
+          0.049906889500887286
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_036": {
+        "red": [
+          -0.27976031538294227,
+          0.25990081335921583,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.40476933974313783,
+          0.11608058946772869,
+          0.049906889500342194
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "redbox_037": {
+        "red": [
+          -0.3179036107593399,
+          0.2173338675853885,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.40731688921759446,
+          0.12492969968124182,
+          0.04990688949878033
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_038": {
+        "red": [
+          -0.32126767219318736,
+          0.23188189038512824,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3901234110957904,
+          0.1119445843483177,
+          0.04990688949880458
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "redbox_039": {
+        "red": [
+          -0.3215711860797922,
+          0.21933794437495258,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3815288049955862,
+          0.11122929788605875,
+          0.04990688949735124
+        ],
+        "source_episode": "episode_20261130_145250_087907_da79fb",
+        "scene_sha256": "44e9772fccce2834a2c78f09002c7aed668cc1a583e867d7af3a934fc10e9c04",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb"
+      },
+      "red_040": {
+        "red": [
+          -0.2850116145298943,
+          0.23460259963866772,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.40211621619720794,
+          0.08873769209124627,
+          0.049906889497984344
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_041": {
+        "red": [
+          -0.263024791931981,
+          0.22603139710752956,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3917076242754612,
+          0.1212558542691778,
+          0.04990688949774545
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_042": {
+        "red": [
+          -0.2636651845257352,
+          0.24209594097355822,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39852308435707495,
+          0.11774147594214618,
+          0.04990688949965506
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_043": {
+        "red": [
+          -0.30063252404765256,
+          0.2572663520360072,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3989287319432002,
+          0.12115584685200119,
+          0.04990688949988308
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_044": {
+        "red": [
+          -0.30236736920070445,
+          0.27036532225532384,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39996855778141693,
+          0.08813696122101078,
+          0.049906889499375
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_045": {
+        "red": [
+          -0.29489799012470547,
+          0.2707457491921771,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3989482513498507,
+          0.08680628171827962,
+          0.04990688949998985
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_046": {
+        "red": [
+          -0.30626236563731224,
+          0.23209866257496908,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3797650196727075,
+          0.10043190750237825,
+          0.04990688950049707
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_047": {
+        "red": [
+          -0.29002442238874887,
+          0.22530607683762593,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3918954038209185,
+          0.11380724488301985,
+          0.049906889498779174
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_048": {
+        "red": [
+          -0.310678610222325,
+          0.2252515177656141,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.38012684662170476,
+          0.10251097660660237,
+          0.04990688949998853
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_049": {
+        "red": [
+          -0.27500212599573765,
+          0.2732951669138587,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.37267715846765825,
+          0.10467504968474915,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_050": {
+        "red": [
+          -0.31492959066927195,
+          0.2718023613566449,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3795757894013898,
+          0.12174006880000061,
+          0.04990688949927499
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_051": {
+        "red": [
+          -0.29774088194295256,
+          0.2509342744161939,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3752835635939258,
+          0.09054701565478014,
+          0.049906889499662245
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_052": {
+        "red": [
+          -0.2652844028909796,
+          0.25775702832030783,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.39285668518297195,
+          0.12120811124242102,
+          0.04990688949891266
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_053": {
+        "red": [
+          -0.3018497666696716,
+          0.2533990515629007,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3794278452496126,
+          0.09161995237662886,
+          0.04990688950018269
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_054": {
+        "red": [
+          -0.28408374787231655,
+          0.22079035628916027,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3995504930986272,
+          0.08978110221865446,
+          0.04990688949890408
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_055": {
+        "red": [
+          -0.2669453075128889,
+          0.26226002152637345,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3972371505293995,
+          0.08930464862415476,
+          0.04990688949971588
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_056": {
+        "red": [
+          -0.2793406371088611,
+          0.218610405606511,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3896443858194843,
+          0.1161802680159388,
+          0.049906889498770465
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_057": {
+        "red": [
+          -0.2731777844201352,
+          0.23732464098387526,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3791849568250575,
+          0.11861719776616284,
+          0.04990688949891726
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_058": {
+        "red": [
+          -0.26722132630578643,
+          0.22946096061225085,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3983097158320922,
+          0.11134789323172867,
+          0.049906889500186305
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_059": {
+        "red": [
+          -0.3082666880376041,
+          0.2510204714039589,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.3957295474054274,
+          0.11455767309791086,
+          0.049906889498216214
+        ],
+        "source_episode": "episode_20261130_175255_508459_bbfa08",
+        "scene_sha256": "26838d8a42639fa0fc653aca8f8efbfd1a14a64b3dd82c4890cb334f64525227",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb"
+      },
+      "red_060": {
+        "red": [
+          -0.3408169860875276,
+          0.31176077063281854,
+          0.02326004951474579
+        ],
+        "bowl": [
+          -0.3383798778840201,
+          0.10951065658961753,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_061": {
+        "red": [
+          -0.36521310798822887,
+          0.29747363824040834,
+          0.023260049514746025
+        ],
+        "bowl": [
+          -0.36121437921353977,
+          0.12152468289986582,
+          0.04990688950004297
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_062": {
+        "red": [
+          -0.37649035900751715,
+          0.3115846253979881,
+          0.023260049514746015
+        ],
+        "bowl": [
+          -0.3380316942267758,
+          0.11379408514458615,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_063": {
+        "red": [
+          -0.3387824553532935,
+          0.30027658349018976,
+          0.023260049514745473
+        ],
+        "bowl": [
+          -0.3678186860132095,
+          0.11346808800208576,
+          0.04990688949879856
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_064": {
+        "red": [
+          -0.331262441724022,
+          0.3008671756747838,
+          0.023260049514745477
+        ],
+        "bowl": [
+          -0.3411312063907309,
+          0.12485965973889798,
+          0.04990688949903028
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "redbox_065": {
+        "red": [
+          -0.32491236381954125,
+          0.3233829765703177,
+          0.023260049514744956
+        ],
+        "bowl": [
+          -0.34402404140671966,
+          0.12251241655574867,
+          0.04990688949824407
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_066": {
+        "red": [
+          -0.3593265310229158,
+          0.29503546500231836,
+          0.02326004951474654
+        ],
+        "bowl": [
+          -0.36313529148598983,
+          0.12659622590635863,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "redbox_067": {
+        "red": [
+          -0.32899067834297196,
+          0.3182084154031656,
+          0.023260049514745473
+        ],
+        "bowl": [
+          -0.362567432792689,
+          0.10908750658032494,
+          0.049906889499659685
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_068": {
+        "red": [
+          -0.3285097562564598,
+          0.33327388416694465,
+          0.023260049514745668
+        ],
+        "bowl": [
+          -0.3725756046470641,
+          0.11224629172951321,
+          0.04990688949977582
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "redbox_069": {
+        "red": [
+          -0.3345520275381843,
+          0.322654196993066,
+          0.023260049514744946
+        ],
+        "bowl": [
+          -0.34870163788034875,
+          0.12198051821437529,
+          0.049906889500270446
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_070": {
+        "red": [
+          -0.34677189048313456,
+          0.30222922494842575,
+          0.023260049514745473
+        ],
+        "bowl": [
+          -0.3690440813031315,
+          0.10968748608150578,
+          0.04990688950009039
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_071": {
+        "red": [
+          -0.3337809406278218,
+          0.3115377904864465,
+          0.023260049514746015
+        ],
+        "bowl": [
+          -0.37190710403111377,
+          0.1218139198264644,
+          0.049906889499976355
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_072": {
+        "red": [
+          -0.34781608913848494,
+          0.29833514160898983,
+          0.023260049514745675
+        ],
+        "bowl": [
+          -0.33793664436289106,
+          0.11233798255909194,
+          0.04990688949770156
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_073": {
+        "red": [
+          -0.3615224604202412,
+          0.32179654579027933,
+          0.02326004951474487
+        ],
+        "bowl": [
+          -0.3542913782296227,
+          0.12376926715754041,
+          0.04990688949887073
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_074": {
+        "red": [
+          -0.3701302849729619,
+          0.3062418098806304,
+          0.023260049514745473
+        ],
+        "bowl": [
+          -0.3611046967277945,
+          0.12748134363564226,
+          0.049906889498639605
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_075": {
+        "red": [
+          -0.3412788832463939,
+          0.3067919052801702,
+          0.023260049514745473
+        ],
+        "bowl": [
+          -0.34615035896436974,
+          0.1143838982690166,
+          0.04990688949940089
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "redbox_076": {
+        "red": [
+          -0.370745874412979,
+          0.286943742788649,
+          0.023260049514745473
+        ],
+        "bowl": [
+          -0.35803565717598196,
+          0.109128236961427,
+          0.049906889499993605
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "redbox_077": {
+        "red": [
+          -0.3643272494716897,
+          0.31868036429952,
+          0.02326004951474602
+        ],
+        "bowl": [
+          -0.36134051298020964,
+          0.12497968008155201,
+          0.0499068894992739
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "redbox_078": {
+        "red": [
+          -0.3488998754869867,
+          0.3389106780069793,
+          0.023260049514745362
+        ],
+        "bowl": [
+          -0.33773593468457935,
+          0.11246734091441467,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "red_079": {
+        "red": [
+          -0.37093852750186596,
+          0.29238634256111273,
+          0.023260049514745477
+        ],
+        "bowl": [
+          -0.36479164192311153,
+          0.11843178701307937,
+          0.049906889499972386
+        ],
+        "source_episode": "episode_20261130_175318_172148_0d5539",
+        "scene_sha256": "b2bf1b1e4a8aa44b9d51134bf443d28e77281eeb291194550bfe0605d2b749fa",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb"
+      },
+      "redbox_080": {
+        "red": [
+          -0.37639491989170404,
+          0.3495583714672159,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4123285819830919,
+          0.07334072746180746,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_081": {
+        "red": [
+          -0.33244831793775925,
+          0.3506557107971238,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.40710565625089523,
+          0.0654539858701821,
+          0.049906889499027086
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_082": {
+        "red": [
+          -0.3280986517146786,
+          0.35382493129617987,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.40903105453457866,
+          0.06531115634731055,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "red_083": {
+        "red": [
+          -0.3363945543693087,
+          0.3568092254543035,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4087143567313725,
+          0.08956490857658617,
+          0.04990688949989556
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_084": {
+        "red": [
+          -0.34734651982655884,
+          0.34261518065621827,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4128756565635774,
+          0.08192790314245799,
+          0.04990688949973873
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "red_085": {
+        "red": [
+          -0.3832335971905696,
+          0.32258356460638943,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4095660407029963,
+          0.07890500762284497,
+          0.04990688949854445
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_086": {
+        "red": [
+          -0.36608938069735486,
+          0.3121072809924557,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4085151241499862,
+          0.0680930263473452,
+          0.04990688949961179
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "red_087": {
+        "red": [
+          -0.36348805129685324,
+          0.356788147838614,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.41022929417866,
+          0.08531403617281087,
+          0.04990688950109361
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_088": {
+        "red": [
+          -0.38243462487897445,
+          0.3323826948900239,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4067866800685489,
+          0.06117299564529037,
+          0.049906889500589524
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_089": {
+        "red": [
+          -0.3607242435691238,
+          0.3468220735253255,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.41101834528769754,
+          0.05926229057631111,
+          0.04990688949940163
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_090": {
+        "red": [
+          -0.38079391075501806,
+          0.3435433199434366,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.41021643276970593,
+          0.06796005009670657,
+          0.04990688949980785
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_091": {
+        "red": [
+          -0.36162513542483105,
+          0.3406265743316032,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4079431862288422,
+          0.0628615509873878,
+          0.04990688949988736
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_092": {
+        "red": [
+          -0.360026027986482,
+          0.362873475465025,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4052763532574952,
+          0.06728938847781632,
+          0.04990688949848521
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_093": {
+        "red": [
+          -0.3386410179638177,
+          0.33311901749218364,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4074726575827546,
+          0.08211286275979465,
+          0.04990688949857295
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_094": {
+        "red": [
+          -0.3427662274255391,
+          0.34333177731330805,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4040962589518081,
+          0.08340915006006572,
+          0.04990688949915013
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_095": {
+        "red": [
+          -0.3393561236078375,
+          0.3258312987290954,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.40684405967392157,
+          0.08382064159232469,
+          0.04990688949982261
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "red_096": {
+        "red": [
+          -0.3786190829233958,
+          0.32850827157751816,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4096896324583892,
+          0.06790249865955307,
+          0.049906889498255606
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "red_097": {
+        "red": [
+          -0.377200072210316,
+          0.3386744668694853,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4085883129819254,
+          0.07128763406977302,
+          0.049906889499809405
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_098": {
+        "red": [
+          -0.3733775167148186,
+          0.3554190115704561,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.4106761127964473,
+          0.07283321282824246,
+          0.04990688949856449
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      },
+      "redbox_099": {
+        "red": [
+          -0.3836931431149151,
+          0.3594940778031668,
+          0.023260049514745366
+        ],
+        "bowl": [
+          -0.40688957522042485,
+          0.06661041604084053,
+          0.049906889499892096
+        ],
+        "source_episode": "episode_20261130_175502_678529_735660",
+        "scene_sha256": "44d25c977e97131b9d03e343567637e646df6ce972b9c4be6d7e999d7c8d447d",
+        "model": "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb"
+      }
+    }
+  },
+  "placements_sha256": "81a7893aa01bc807af5fcc0d21c93e323fd0608dbb328d47ced90151c6d3e73a",
+  "geometry_sha256": "da7ec15f020fb6fb9c013321a04abee571ecff568570b909cfeaa30763348f1c",
+  "mujoco": "3.17.0",
+  "original_model_index_sha256": "566a5402f4309fe50b09ceb4b358a2578fdeb19d37c65c4bd2d7e8873d5b8f92",
+  "reset_joints_sha256": "5a4c21bec879ec77e1a2ba2ac279d8b6ec46dca54f16b4c42325b4d8185d6c8a",
+  "model_sha256": {
+    "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145006_884677_6cc542.mjb": "8e9f840675209d07e3bad5acb701d26620c1667fb0e795fc4cb602e70b5074a1",
+    "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_145250_087907_da79fb.mjb": "d1eef9f57461cb8f110f7e468772c3d6506b74d98608ac9ac2189bd275def6b8",
+    "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175255_508459_bbfa08.mjb": "381243af003f97bb42cc08f52f3aa96a4ef16ced72f74de551651d225946934b",
+    "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175318_172148_0d5539.mjb": "438e89e1dbe02ce0bc76b107e22dfecc7f5fed1622de19b91917993976ed0580",
+    "/opt/ego2multi/workspace/data/humanego/red_block_bowl_flowmatching_20261130/arx_r5_20261201/models/arx_r5/episode_20261130_175502_678529_735660.mjb": "ebae8abf25b214975cae400dafa642589a4a29444994acf4fec33d665e9f2bd9"
+  }
+}

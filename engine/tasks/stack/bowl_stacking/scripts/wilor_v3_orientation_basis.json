@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "kind": "Fixed zero-beta neutral MANO right-hand basis for HumanEgo virtual gripper",
+  "source_mano_file": "preours/hand_benchmark/models/WiLoR-mini/pretrained_models/MANO_RIGHT.pkl",
+  "source_mano_sha256": "45d60aa3b27ef9107a7afd4e00808f307fd91111e1cfa35afd5c4a62de264767",
+  "rest_joint_derivation": "MANO_RIGHT J_regressor @ v_template, betas=0; equals pickle J exactly; no hand mean or anatomical rest rotations applied",
+  "rest_joints_mano_m": [
+    [
+      0.09566993092407175,
+      0.006383428857461437,
+      0.006186305280135195
+    ],
+    [
+      0.00757268428387689,
+      0.0011830717890578815,
+      0.026872294317232485
+    ],
+    [
+      -0.025106219230007738,
+      0.0051924271984427825,
+      0.029089362428270104
+    ],
+    [
+      -0.04726213151699109,
+      0.003894004625270893,
+      0.02897524566904067
+    ],
+    [
+      0.001009489532234267,
+      0.004904465506518264,
+      0.0028287644658181745
+    ],
+    [
+      -0.030173182852403054,
+      0.006765794024899132,
+      -0.0027657440521595285
+    ],
+    [
+      -0.053077823086293004,
+      0.005513689792181308,
+      -0.006710258054895483
+    ],
+    [
+      0.026882958864187647,
+      -0.0035568999629871727,
+      -0.037023036723149765
+    ],
+    [
+      0.009868550726482565,
+      -0.0034950752461879167,
+      -0.04952181169031151
+    ],
+    [
+      -0.0059983504802553515,
+      -0.004186231140635536,
+      -0.05985371909262173
+    ],
+    [
+      0.01393437649526151,
+      0.0024260077045961943,
+      -0.020486887752953
+    ],
+    [
+      -0.014379898506751225,
+      0.004493014962915457,
+      -0.02558542625500547
+    ],
+    [
+      -0.03790041138358197,
+      0.0028049031381001325,
+      -0.03321924042737473
+    ],
+    [
+      0.07158022412142973,
+      -0.009138905684414266,
+      0.031999152568217934
+    ],
+    [
+      0.05194698358015232,
+      -0.008247619132871259,
+      0.05569870581415222
+    ],
+    [
+      0.029729244228165818,
+      -0.013680590294328674,
+      0.07022282411348789
+    ]
+  ],
+  "parents": [
+    -1,
+    0,
+    1,
+    2,
+    0,
+    4,
+    5,
+    0,
+    7,
+    8,
+    0,
+    10,
+    11,
+    0,
+    13,
+    14
+  ],
+  "basis_joint_ids": {
+    "wrist": 0,
+    "thumb_MCP": 14,
+    "index_MCP": 1
+  },
+  "midpoint_joint_ids": {
+    "thumb_IP": 15,
+    "index_DIP": 3
+  },
+  "mano_hand_pose_zero_based_chains": {
+    "thumb_IP": [
+      12,
+      13,
+      14
+    ],
+    "index_DIP": [
+      0,
+      1,
+      2
+    ]
+  },
+  "C_mano_to_gripper": [
+    [
+      -0.8255803797397574,
+      -0.56414629790115,
+      0.012489641835731535
+    ],
+    [
+      0.17545726954584373,
+      -0.23560464701410713,
+      0.9558792794432125
+    ],
+    [
+      -0.536313139082267,
+      0.791346576962196,
+      0.29349414300449
+    ]
+  ],
+  "basis_derivation": "x=normalize(J[1]-J[14]); y=normalize(((J[14]+J[1])/2-J[0])-x*dot(x,((J[14]+J[1])/2-J[0]))); z=normalize(cross(x,y)); y=cross(z,x); C=column_stack(x,y,z)",
+  "orientation_derivation": "Q_thumb=G@H[12]@H[13]@H[14]; Q_index=G@H[0]@H[1]@H[2]; geodesic SO(3) midpoint Q_mid; R_camera_gripper=Q_mid@C_mano_to_gripper",
+  "rationale": "All MANO skinning joint rest rotations are identity in common canonical coordinate axes. Right-multiplying constant C aligns both to the same HumanEgo gripper axis convention before or after midpoint. Identity local joints and arbitrary root must reproduce neutral MCP-based gripper frame.",
+  "handedness": "Only right-hand index1 is exported; official saved left points are reflected and cannot reuse these rotations without explicit reflection conjugation.",
+  "matrix_convention": "Column vectors; active rotation local-to-camera; parent multiplication on left; XYZ ZED optical right/down/forward; no extra camera-axis rotation.",
+  "source_evidence": [
+    {
+      "path": "preours/vendor/WiLoR/wilor/models/mano_wrapper.py",
+      "line": 20,
+      "note": "MANO joint to standard21 mapping; thumb IP15 and index DIP3"
+    },
+    {
+      "path": "scripts/estimate_hand_pose_wilor_official.py",
+      "line": 240,
+      "note": "Right points added camera translation; canonical MANO params saved, left points x-mirrored"
+    },
+    {
+      "path": "/home/operator/anaconda3/envs/humanego/lib/python3.11/site-packages/smplx/body_models.py",
+      "line": 1740,
+      "note": "MANOLayer matrix full_pose, no mean addition, pose2rot=False"
+    },
+    {
+      "path": "/home/operator/anaconda3/envs/humanego/lib/python3.11/site-packages/smplx/lbs.py",
+      "line": 384,
+      "note": "FK transform parent @ local"
+    }
+  ]
+}

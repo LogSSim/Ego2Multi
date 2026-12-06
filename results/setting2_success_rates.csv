@@ -1,0 +1,37 @@
+﻿任务,本体,策略,固定 marker，无遮挡（%）,重摆 marker，无遮挡（%）,前视小灰块（%）,前视大黑块（%）
+刚体柠檬入圈,xArm7,HumanEgo,0.00,0.00,0.00,0.00
+刚体柠檬入圈,xArm7,单前视 Marker-ICT,100.00,100.00,63.00,0.00
+刚体柠檬入圈,xArm7,双视角 Marker-ICT,100.00,100.00,99.00,99.00
+刚体柠檬入圈,ARX R5,HumanEgo,0.00,0.00,0.00,0.00
+刚体柠檬入圈,ARX R5,单前视 Marker-ICT,100.00,100.00,68.00,2.00
+刚体柠檬入圈,ARX R5,双视角 Marker-ICT,100.00,100.00,100.00,100.00
+刚体柠檬入圈,Franka Panda,HumanEgo,0.00,0.00,0.00,0.00
+刚体柠檬入圈,Franka Panda,单前视 Marker-ICT,99.00,98.00,64.00,3.00
+刚体柠檬入圈,Franka Panda,双视角 Marker-ICT,98.00,99.00,100.00,100.00
+刚体柠檬入圈,UR5e,HumanEgo,0.00,0.00,0.00,0.00
+刚体柠檬入圈,UR5e,单前视 Marker-ICT,78.00,78.00,39.00,1.00
+刚体柠檬入圈,UR5e,双视角 Marker-ICT,80.00,79.00,82.00,85.00
+红块入碗,xArm7,HumanEgo,0.00,0.00,0.00,0.00
+红块入碗,xArm7,单前视 Marker-ICT,100.00,99.00,82.00,46.00
+红块入碗,xArm7,双视角 Marker-ICT,100.00,99.00,100.00,100.00
+红块入碗,ARX R5,HumanEgo,0.00,0.00,0.00,0.00
+红块入碗,ARX R5,单前视 Marker-ICT,100.00,99.00,77.00,39.00
+红块入碗,ARX R5,双视角 Marker-ICT,100.00,99.00,98.00,95.00
+红块入碗,Franka Panda,HumanEgo,0.00,0.00,0.00,0.00
+红块入碗,Franka Panda,单前视 Marker-ICT,100.00,98.00,82.00,43.00
+红块入碗,Franka Panda,双视角 Marker-ICT,99.00,98.00,100.00,100.00
+红块入碗,UR5e,HumanEgo,0.00,0.00,0.00,0.00
+红块入碗,UR5e,单前视 Marker-ICT,100.00,99.00,47.00,17.00
+红块入碗,UR5e,双视角 Marker-ICT,100.00,99.00,92.00,73.00
+Stack Blocks,xArm7,HumanEgo,0.00,0.00,0.00,0.00
+Stack Blocks,xArm7,单前视 Marker-ICT,57.00,55.00,53.00,3.00
+Stack Blocks,xArm7,双视角 Marker-ICT,63.00,59.00,55.00,59.00
+Stack Blocks,ARX R5,HumanEgo,0.00,0.00,0.00,0.00
+Stack Blocks,ARX R5,单前视 Marker-ICT,80.00,82.00,73.00,3.00
+Stack Blocks,ARX R5,双视角 Marker-ICT,80.00,82.00,74.00,70.00
+Stack Blocks,Franka Panda,HumanEgo,0.00,0.00,0.00,0.00
+Stack Blocks,Franka Panda,单前视 Marker-ICT,83.00,83.00,75.00,5.00
+Stack Blocks,Franka Panda,双视角 Marker-ICT,80.00,78.00,75.00,73.00
+Stack Blocks,UR5e,HumanEgo,0.00,0.00,0.00,0.00
+Stack Blocks,UR5e,单前视 Marker-ICT,77.00,76.00,75.00,3.00
+Stack Blocks,UR5e,双视角 Marker-ICT,68.00,72.00,65.00,56.00

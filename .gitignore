@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+.DS_Store
+
+# Local experiment workspace and outputs
+/workspace/
+/runs/
+/outputs/
+
+# Optional, generated camera-mount artifacts
+/hardware/**/*.stl
+/hardware/**/*.zip

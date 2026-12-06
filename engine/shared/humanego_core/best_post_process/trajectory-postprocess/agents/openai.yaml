@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task Trajectory Smoothing"
+  short_description: "Phase-aware trajectory repair with object-position evidence"
+  default_prompt: "Use $trajectory-postprocess to inspect my recorded task phases, repair short outliers, and smooth selected trajectories while preserving the remaining motion."

@@ -1,0 +1,93 @@
+diff --git a/detr/models/backbone.py b/detr/models/backbone.py
+index f28637e..ecf6107 100644
+--- a/detr/models/backbone.py
++++ b/detr/models/backbone.py
+@@ -88,10 +88,11 @@ class Backbone(BackboneBase):
+     def __init__(self, name: str,
+                  train_backbone: bool,
+                  return_interm_layers: bool,
+-                 dilation: bool):
++                 dilation: bool,
++                 pretrained: bool = True):
+         backbone = getattr(torchvision.models, name)(
+             replace_stride_with_dilation=[False, False, dilation],
+-            pretrained=is_main_process(), norm_layer=FrozenBatchNorm2d) # pretrained # TODO do we want frozen batch_norm??
++            pretrained=pretrained and is_main_process(), norm_layer=FrozenBatchNorm2d) # pretrained # TODO do we want frozen batch_norm??
+         num_channels = 512 if name in ('resnet18', 'resnet34') else 2048
+         super().__init__(backbone, train_backbone, num_channels, return_interm_layers)
+ 
+@@ -116,7 +117,8 @@ def build_backbone(args):
+     position_embedding = build_position_encoding(args)
+     train_backbone = args.lr_backbone > 0
+     return_interm_layers = args.masks
+-    backbone = Backbone(args.backbone, train_backbone, return_interm_layers, args.dilation)
++    backbone = Backbone(args.backbone, train_backbone, return_interm_layers, args.dilation,
++                        pretrained=getattr(args, 'pretrained_backbone', True))
+     model = Joiner(backbone, position_embedding)
+     model.num_channels = backbone.num_channels
+     return model
+diff --git a/detr/models/detr_vae.py b/detr/models/detr_vae.py
+index bccfca7..5444381 100644
+--- a/detr/models/detr_vae.py
++++ b/detr/models/detr_vae.py
+@@ -33,7 +33,7 @@ def get_sinusoid_encoding_table(n_position, d_hid):
+ 
+ class DETRVAE(nn.Module):
+     """ This is the DETR module that performs object detection """
+-    def __init__(self, backbones, transformer, encoder, state_dim, num_queries, camera_names):
++    def __init__(self, backbones, transformer, encoder, state_dim, num_queries, camera_names, action_dim=None):
+         """ Initializes the model.
+         Parameters:
+             backbones: torch module of the backbone to be used. See backbone.py
+@@ -48,17 +48,19 @@ class DETRVAE(nn.Module):
+         self.camera_names = camera_names
+         self.transformer = transformer
+         self.encoder = encoder
++        self.state_dim = state_dim
++        self.action_dim = state_dim if action_dim is None else action_dim
+         hidden_dim = transformer.d_model
+-        self.action_head = nn.Linear(hidden_dim, state_dim)
++        self.action_head = nn.Linear(hidden_dim, self.action_dim)
+         self.is_pad_head = nn.Linear(hidden_dim, 1)
+         self.query_embed = nn.Embedding(num_queries, hidden_dim)
+         if backbones is not None:
+             self.input_proj = nn.Conv2d(backbones[0].num_channels, hidden_dim, kernel_size=1)
+             self.backbones = nn.ModuleList(backbones)
+-            self.input_proj_robot_state = nn.Linear(14, hidden_dim)
++            self.input_proj_robot_state = nn.Linear(state_dim, hidden_dim)
+         else:
+             # input_dim = 14 + 7 # robot_state + env_state
+-            self.input_proj_robot_state = nn.Linear(14, hidden_dim)
++            self.input_proj_robot_state = nn.Linear(state_dim, hidden_dim)
+             self.input_proj_env_state = nn.Linear(7, hidden_dim)
+             self.pos = torch.nn.Embedding(2, hidden_dim)
+             self.backbones = None
+@@ -66,8 +68,8 @@ class DETRVAE(nn.Module):
+         # encoder extra parameters
+         self.latent_dim = 32 # final size of latent z # TODO tune
+         self.cls_embed = nn.Embedding(1, hidden_dim) # extra cls token embedding
+-        self.encoder_action_proj = nn.Linear(14, hidden_dim) # project action to embedding
+-        self.encoder_joint_proj = nn.Linear(14, hidden_dim)  # project qpos to embedding
++        self.encoder_action_proj = nn.Linear(self.action_dim, hidden_dim) # project action to embedding
++        self.encoder_joint_proj = nn.Linear(state_dim, hidden_dim)  # project qpos to embedding
+         self.latent_proj = nn.Linear(hidden_dim, self.latent_dim*2) # project hidden state to latent std, var
+         self.register_buffer('pos_table', get_sinusoid_encoding_table(1+1+num_queries, hidden_dim)) # [CLS], qpos, a_seq
+ 
+@@ -227,7 +229,8 @@ def build_encoder(args):
+ 
+ 
+ def build(args):
+-    state_dim = 14 # TODO hardcode
++    state_dim = getattr(args, 'state_dim', 14)
++    action_dim = getattr(args, 'action_dim', state_dim)
+ 
+     # From state
+     # backbone = None # from state for now, no need for conv nets
+@@ -247,6 +250,7 @@ def build(args):
+         state_dim=state_dim,
+         num_queries=args.num_queries,
+         camera_names=args.camera_names,
++        action_dim=action_dim,
+     )
+ 
+     n_parameters = sum(p.numel() for p in model.parameters() if p.requires_grad)

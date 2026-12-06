@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marker 数据 · 点云与动作</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1320;color:#edf4fd;font:14px/1.5 system-ui}header{padding:10px 18px;background:#18263b;display:flex;gap:12px;align-items:center;justify-content:space-between}h1{font-size:20px;margin:0}a{color:#91ddff}nav{padding:10px 18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}nav label{display:flex;gap:6px;align-items:center}button,select{padding:6px 9px;background:#233851;border:1px solid #52718e;color:#fff;border-radius:5px;font:inherit}button:disabled{opacity:.4}#episode{max-width:min(470px,80vw)}#selectionStatus,#selectionError{padding:0 18px 8px;color:#c3d6e9}#selectionError{color:#ffb7a8}#selectionError:empty{display:none}iframe{width:100%;height:calc(100dvh - 152px);min-height:650px;border:0;display:block;background:#09111c}iframe[hidden]{display:none}details{margin:16px 18px}summary{cursor:pointer}progress{width:100%;height:12px}table{border-collapse:collapse;width:100%;font-size:13px}td,th{text-align:left;border-bottom:1px solid #34404e;padding:10px}.muted{color:#a4b1c0}#error{color:#ffd18e}@media(max-width:700px){header{align-items:flex-start;flex-direction:column;gap:2px}#count{font-size:12px}iframe{height:85vh}td:first-child{overflow-wrap:anywhere}}
+</style>
+<header><h1>Marker 数据 · 点云与动作</h1><span id="count" role="status">正在读取数据…</span></header>
+<nav aria-label="可视化选择">
+ <button id="episodePrevious" disabled>上一条</button><button id="episodeNext" disabled>下一条</button>
+ <label>采集 <select id="episode" aria-label="采集条目" disabled></select></label>
+ <label>相机 <select id="camera" aria-label="相机"><option value="fix">fix 固定相机</option><option value="head">head 头戴相机</option></select></label>
+ <label>可视化 <select id="view" aria-label="可视化类型"><option value="pointcloud">点云 / 骨架 / 夹爪</option><option value="video">双目视频 / 距离曲线</option></select></label>
+ <a id="standalone" target="_blank" rel="noopener" hidden>单独打开</a>
+</nav>
+<div id="selectionStatus" role="status"></div><div id="selectionError" role="alert"></div>
+<iframe id="viewer" title="所选相机的点云与动作" allow="fullscreen" hidden></iframe>
+<details><summary>处理进度与全部记录</summary><p id="phase" class="muted"></p><progress id="progress" max="100" value="0"></progress><p id="error"></p><table><thead><tr><th>采集</th><th>相机</th><th>状态</th><th>可视化</th></tr></thead><tbody id="rows"></tbody></table></details>
+<script>
+(()=>{'use strict';
+const element=id=>document.getElementById(id),labels={complete:'完成',needs_review:'待复核',failed:'失败',processing:'处理中',pending:'等待'};
+const query=new URLSearchParams(location.search);
+let status=null,clouds={tasks:{}},episodes=[],episodeSignature='',activeViewer='';
+let requestedEpisode=query.get('episode')||'0';
+let camera=query.get('camera')||query.get('role')||'fix',view=query.get('view')||'pointcloud';
+if(!['fix','head'].includes(camera))camera='fix';if(!['pointcloud','video'].includes(view))view='pointcloud';
+element('camera').value=camera;element('view').value=view;
+function show(){
+ if(!episodes.length)return;
+ let row=episodes.indexOf(requestedEpisode);if(row<0)row=Math.max(0,Math.min(episodes.length-1,Number(requestedEpisode)||0));
+ requestedEpisode=episodes[row];element('episode').value=requestedEpisode;element('episode').disabled=false;
+ element('episodePrevious').disabled=row===0;element('episodeNext').disabled=row===episodes.length-1;
+ const key=requestedEpisode+'_'+camera,task=status.tasks?.[key],cloud=clouds.tasks?.[key];
+ const selected=view==='pointcloud'?cloud:task,url=selected?.viewer||'';
+ element('selectionStatus').textContent=`${row+1} / ${episodes.length} · ${requestedEpisode} · ${camera.toUpperCase()}${cloud?.frames?' · '+cloud.frames+' 帧':''} · ${labels[task?.status]||task?.status||'等待处理'}${task?.status==='needs_review'?'（ours 含待复核帧）':''}`;
+ element('selectionError').textContent=url?'':selected?.error||'这组可视化尚未生成，完成后自动显示。';
+ element('viewer').hidden=!url;element('standalone').hidden=!url;
+ if(url){element('standalone').href=url;element('viewer').title=`${camera.toUpperCase()} · ${requestedEpisode} · ${view==='pointcloud'?'点云与动作':'双目视频与距离曲线'}`}
+ if(url!==activeViewer){activeViewer=url;if(url)element('viewer').src=url;else element('viewer').removeAttribute('src')}
+ const address=new URL(location.href);address.searchParams.set('episode',row);address.searchParams.set('camera',camera);address.searchParams.set('view',view);history.replaceState(null,'',address);
+}
+function selectEpisode(offset){const row=episodes.indexOf(requestedEpisode);requestedEpisode=episodes[Math.max(0,Math.min(episodes.length-1,row+offset))];show()}
+element('episodePrevious').onclick=()=>selectEpisode(-1);element('episodeNext').onclick=()=>selectEpisode(1);
+element('episode').onchange=event=>{requestedEpisode=event.target.value;show()};
+element('camera').onchange=event=>{camera=event.target.value;show()};element('view').onchange=event=>{view=event.target.value;show()};
+function link(cell,url,label,episode,role,kind){
+ const anchor=document.createElement('a');anchor.href=url;anchor.textContent=label;
+ anchor.onclick=event=>{if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();requestedEpisode=episode;camera=role;view=kind;element('camera').value=camera;element('view').value=view;show();window.scrollTo({top:0,behavior:'smooth'})};cell.append(anchor);
+}
+async function refresh(){try{
+ const response=await fetch('status.json',{cache:'no-store'});if(!response.ok)throw Error('处理状态尚未生成');status=await response.json();
+ try{const cloudResponse=await fetch('pointcloud_status.json',{cache:'no-store'});if(cloudResponse.ok)clouds=await cloudResponse.json()}catch(error){}
+ episodes=[...new Set(Object.values(status.tasks||{}).map(task=>task.episode))].sort();
+ if(JSON.stringify(episodes)!==episodeSignature){episodeSignature=JSON.stringify(episodes);element('episode').replaceChildren(...episodes.map((episode,index)=>{const option=document.createElement('option');option.value=episode;option.textContent=`${index+1}. ${episode}`;return option}))}
+ element('count').textContent=`${episodes.length} 条采集 · 处理 ${status.completed_camera_episodes}/${status.expected_camera_episodes} · 点云 ${clouds.completed_camera_episodes||0}/${clouds.expected_camera_episodes||status.expected_camera_episodes}`;
+ const phase={waiting_for_all_50_verified_transfers:'等待整批传输与校验完成',estimating_new_operator_hand_calibration:'估计本批固定骨长',processing:'处理中',complete:'处理完成',complete_with_review_or_failures:'批处理结束，部分记录需复核',failed:'流程失败，请查看日志'}[status.phase]||status.phase;
+ element('phase').textContent=phase+' · '+new Date(status.updated_utc).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+(status.transfer?' · 原件 '+(status.transfer.copied_bytes/1e9).toFixed(1)+'/'+(status.transfer.total_bytes/1e9).toFixed(1)+' GB；已核验 '+status.transfer.verified_episodes+'/'+(status.expected_episodes||episodes.length)+' 条':'');
+ element('progress').value=status.completed_camera_episodes;element('progress').max=status.expected_camera_episodes;
+ const body=element('rows');body.replaceChildren();
+ for(const [key,task] of Object.entries(status.tasks||{})){
+  const row=document.createElement('tr');for(const value of [task.episode,task.role,labels[task.status]||task.status]){const cell=document.createElement('td');cell.textContent=value;row.append(cell)}
+  const cell=document.createElement('td');if(task.viewer)link(cell,task.viewer,'双目视频 / 轨迹',task.episode,task.role,'video');else cell.textContent=task.error||'处理中';
+  const cloud=clouds.tasks?.[key];cell.append(document.createTextNode(' · '));
+  if(cloud?.viewer)link(cell,cloud.viewer,'旋转点云 / 骨架 / 夹爪',task.episode,task.role,'pointcloud');else cell.append(document.createTextNode(cloud?.status==='failed'?'点云失败：'+cloud.error:'点云待完成'));
+  row.append(cell);body.append(row);
+ }
+ const review=Object.values(status.tasks||{}).filter(task=>task.status==='needs_review').length;
+ element('error').textContent=[status.failed_camera_episodes?'有 '+status.failed_camera_episodes+' 组处理失败':'',review?review+' 组含待复核帧，可进入可视化检查':'',clouds.failed_camera_episodes?'有 '+clouds.failed_camera_episodes+' 组点云导出失败':''].filter(Boolean).join('；');
+ show();
+}catch(error){element('selectionError').textContent='读取失败：'+error.message+'；稍后自动重试。'}}
+refresh();setInterval(refresh,10000);
+})();
+</script></html>

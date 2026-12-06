@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="HumanEgo put red block in bowl">
+  <compiler angle="radian" meshdir="assets" texturedir="assets" />
+  <option timestep=".002" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" />
+  <statistic center="-.22 .20 .06" extent="1.30" />
+  <visual>
+    <global offwidth="1280" offheight="720" azimuth="155" elevation="-38" />
+    <quality shadowsize="1536" offsamples="2" />
+    <map znear=".008" zfar="8" />
+    <headlight active="1" ambient=".36 .36 .36" diffuse=".14 .14 .14" specular=".01 .01 .01" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".73 .76 .79" rgb2=".57 .60 .64" width="128" height="768" />
+    <texture type="2d" name="observed_table" file="desk.png" />
+    <material name="table_surface" texture="observed_table" texuniform="false" specular="0" shininess="0" />
+    <material name="matte" specular=".035" shininess=".12" />
+    <mesh name="desk" file="desk.obj" />
+    <mesh name="bowl_visual" file="bowl_visual.obj" />
+    <mesh name="bowl_wall_0_0" file="bowl_wall_0_0.obj" />
+    <mesh name="bowl_wall_0_1" file="bowl_wall_0_1.obj" />
+    <mesh name="bowl_wall_0_2" file="bowl_wall_0_2.obj" />
+    <mesh name="bowl_wall_0_3" file="bowl_wall_0_3.obj" />
+    <mesh name="bowl_wall_0_4" file="bowl_wall_0_4.obj" />
+    <mesh name="bowl_wall_0_5" file="bowl_wall_0_5.obj" />
+    <mesh name="bowl_wall_0_6" file="bowl_wall_0_6.obj" />
+    <mesh name="bowl_wall_0_7" file="bowl_wall_0_7.obj" />
+    <mesh name="bowl_wall_0_8" file="bowl_wall_0_8.obj" />
+    <mesh name="bowl_wall_0_9" file="bowl_wall_0_9.obj" />
+    <mesh name="bowl_wall_0_10" file="bowl_wall_0_10.obj" />
+    <mesh name="bowl_wall_0_11" file="bowl_wall_0_11.obj" />
+    <mesh name="bowl_wall_0_12" file="bowl_wall_0_12.obj" />
+    <mesh name="bowl_wall_0_13" file="bowl_wall_0_13.obj" />
+    <mesh name="bowl_wall_0_14" file="bowl_wall_0_14.obj" />
+    <mesh name="bowl_wall_0_15" file="bowl_wall_0_15.obj" />
+    <mesh name="bowl_wall_0_16" file="bowl_wall_0_16.obj" />
+    <mesh name="bowl_wall_0_17" file="bowl_wall_0_17.obj" />
+    <mesh name="bowl_wall_0_18" file="bowl_wall_0_18.obj" />
+    <mesh name="bowl_wall_0_19" file="bowl_wall_0_19.obj" />
+    <mesh name="bowl_wall_1_0" file="bowl_wall_1_0.obj" />
+    <mesh name="bowl_wall_1_1" file="bowl_wall_1_1.obj" />
+    <mesh name="bowl_wall_1_2" file="bowl_wall_1_2.obj" />
+    <mesh name="bowl_wall_1_3" file="bowl_wall_1_3.obj" />
+    <mesh name="bowl_wall_1_4" file="bowl_wall_1_4.obj" />
+    <mesh name="bowl_wall_1_5" file="bowl_wall_1_5.obj" />
+    <mesh name="bowl_wall_1_6" file="bowl_wall_1_6.obj" />
+    <mesh name="bowl_wall_1_7" file="bowl_wall_1_7.obj" />
+    <mesh name="bowl_wall_1_8" file="bowl_wall_1_8.obj" />
+    <mesh name="bowl_wall_1_9" file="bowl_wall_1_9.obj" />
+    <mesh name="bowl_wall_1_10" file="bowl_wall_1_10.obj" />
+    <mesh name="bowl_wall_1_11" file="bowl_wall_1_11.obj" />
+    <mesh name="bowl_wall_1_12" file="bowl_wall_1_12.obj" />
+    <mesh name="bowl_wall_1_13" file="bowl_wall_1_13.obj" />
+    <mesh name="bowl_wall_1_14" file="bowl_wall_1_14.obj" />
+    <mesh name="bowl_wall_1_15" file="bowl_wall_1_15.obj" />
+    <mesh name="bowl_wall_1_16" file="bowl_wall_1_16.obj" />
+    <mesh name="bowl_wall_1_17" file="bowl_wall_1_17.obj" />
+    <mesh name="bowl_wall_1_18" file="bowl_wall_1_18.obj" />
+    <mesh name="bowl_wall_1_19" file="bowl_wall_1_19.obj" />
+    <mesh name="bowl_wall_2_0" file="bowl_wall_2_0.obj" />
+    <mesh name="bowl_wall_2_1" file="bowl_wall_2_1.obj" />
+    <mesh name="bowl_wall_2_2" file="bowl_wall_2_2.obj" />
+    <mesh name="bowl_wall_2_3" file="bowl_wall_2_3.obj" />
+    <mesh name="bowl_wall_2_4" file="bowl_wall_2_4.obj" />
+    <mesh name="bowl_wall_2_5" file="bowl_wall_2_5.obj" />
+    <mesh name="bowl_wall_2_6" file="bowl_wall_2_6.obj" />
+    <mesh name="bowl_wall_2_7" file="bowl_wall_2_7.obj" />
+    <mesh name="bowl_wall_2_8" file="bowl_wall_2_8.obj" />
+    <mesh name="bowl_wall_2_9" file="bowl_wall_2_9.obj" />
+    <mesh name="bowl_wall_2_10" file="bowl_wall_2_10.obj" />
+    <mesh name="bowl_wall_2_11" file="bowl_wall_2_11.obj" />
+    <mesh name="bowl_wall_2_12" file="bowl_wall_2_12.obj" />
+    <mesh name="bowl_wall_2_13" file="bowl_wall_2_13.obj" />
+    <mesh name="bowl_wall_2_14" file="bowl_wall_2_14.obj" />
+    <mesh name="bowl_wall_2_15" file="bowl_wall_2_15.obj" />
+    <mesh name="bowl_wall_2_16" file="bowl_wall_2_16.obj" />
+    <mesh name="bowl_wall_2_17" file="bowl_wall_2_17.obj" />
+    <mesh name="bowl_wall_2_18" file="bowl_wall_2_18.obj" />
+    <mesh name="bowl_wall_2_19" file="bowl_wall_2_19.obj" />
+    <mesh name="bowl_wall_3_0" file="bowl_wall_3_0.obj" />
+    <mesh name="bowl_wall_3_1" file="bowl_wall_3_1.obj" />
+    <mesh name="bowl_wall_3_2" file="bowl_wall_3_2.obj" />
+    <mesh name="bowl_wall_3_3" file="bowl_wall_3_3.obj" />
+    <mesh name="bowl_wall_3_4" file="bowl_wall_3_4.obj" />
+    <mesh name="bowl_wall_3_5" file="bowl_wall_3_5.obj" />
+    <mesh name="bowl_wall_3_6" file="bowl_wall_3_6.obj" />
+    <mesh name="bowl_wall_3_7" file="bowl_wall_3_7.obj" />
+    <mesh name="bowl_wall_3_8" file="bowl_wall_3_8.obj" />
+    <mesh name="bowl_wall_3_9" file="bowl_wall_3_9.obj" />
+    <mesh name="bowl_wall_3_10" file="bowl_wall_3_10.obj" />
+    <mesh name="bowl_wall_3_11" file="bowl_wall_3_11.obj" />
+    <mesh name="bowl_wall_3_12" file="bowl_wall_3_12.obj" />
+    <mesh name="bowl_wall_3_13" file="bowl_wall_3_13.obj" />
+    <mesh name="bowl_wall_3_14" file="bowl_wall_3_14.obj" />
+    <mesh name="bowl_wall_3_15" file="bowl_wall_3_15.obj" />
+    <mesh name="bowl_wall_3_16" file="bowl_wall_3_16.obj" />
+    <mesh name="bowl_wall_3_17" file="bowl_wall_3_17.obj" />
+    <mesh name="bowl_wall_3_18" file="bowl_wall_3_18.obj" />
+    <mesh name="bowl_wall_3_19" file="bowl_wall_3_19.obj" />
+  </asset>
+  <worldbody>
+    <light name="softbox" pos="-.45 -.2 1.9" dir=".18 .13 -1" directional="true" diffuse=".43 .43 .43" ambient=".02 .02 .02" specular=".04 .04 .04" castshadow="true" />
+    <light name="fill" pos="0 .8 1.2" dir="0 -.35 -1" directional="true" diffuse=".16 .16 .16" ambient=".04 .04 .04" specular="0 0 0" castshadow="false" />
+    <geom name="background_floor" type="plane" pos="0 0 -.74" size="0 0 .1" rgba=".55 .56 .58 1" contype="0" conaffinity="0" />
+    <geom name="support" type="box" pos="-0.2332722155 0.2534740785 -0.016" size="0.4378967252 0.5290462498 0.016" friction=".72 .008 .0002" rgba=".40 .41 .42 1" solref=".004 1" solimp=".96 .99 .001 .5 2" priority="1" />
+    <geom name="desk_color" type="mesh" mesh="desk" material="table_surface" pos="0 0 .00015" contype="0" conaffinity="0" />
+    <camera name="wrist_cam" pos="-0.4862645863 -0.3266825758 0.435" quat="0.8810890083 0.4319791446 -0.08476455666 -0.1728905668" resolution="1280 720" sensorsize="1.28 0.72" focalpixel="725.6970215 725.6970215" principalpixel="-15.82800293 2.299835205" />
+    <body name="gripper_target" mocap="true" pos="0 0 1.6" />
+    <body name="gripper" pos="0 0 1.6">
+      <freejoint name="gripper_free" />
+      <geom name="palm" type="box" pos="0 -.071 0" size="0.054 0.014 0.017" rgba=".21 .24 .27 1" />
+      <geom name="wrist" type="box" pos="0 -.101 0" size=".023 .018 .022" rgba=".67 .69 .71 1" />
+      <body name="left_jaw" pos="-0.047 0 0">
+        <joint name="left_slide" type="slide" axis="-1 0 0" range="-0.04 0" damping="2" solreflimit=".004 1" solimplimit=".96 .99 .001 .5 2" />
+        <geom name="left_finger" type="box" pos="0 -0.018 0.018" size="0.0045 0.046 0.016" mass=".035" friction="0.95 0.008 0.0002" condim="4" rgba=".26 .30 .32 1" solref=".004 1" solimp=".96 .99 .001 .5 2" priority="1" />
+      </body>
+      <body name="right_jaw" pos="0.047 0 0">
+        <joint name="right_slide" type="slide" axis="1 0 0" range="-0.04 0" damping="2" solreflimit=".004 1" solimplimit=".96 .99 .001 .5 2" />
+        <geom name="right_finger" type="box" pos="0 -0.018 0.018" size="0.0045 0.046 0.016" mass=".035" friction="0.95 0.008 0.0002" condim="4" rgba=".26 .30 .32 1" solref=".004 1" solimp=".96 .99 .001 .5 2" priority="1" />
+      </body>
+    </body>
+    <camera name="side" pos="-0.0123047579 -0.5263457008 0.5418625434" quat="0.8146220939 0.5773728449 -0.02006581771 0.05127187399" resolution="640 480" sensorsize="0.64 0.48" focalpixel="392.9666748 392.3973999" principalpixel="-0.3361206055 11.56558228" />
+    <camera name="head" pos="-0.5171371766 0.2939735987 0.745198087" quat="0.6924216085 0.1253785254 -0.1698998328 -0.6899033181" resolution="1280 720" sensorsize="1.28 0.72" focalpixel="725.6578979 725.6578979" principalpixel="-15.83410645 2.286010742" />
+    <body name="red_body" pos="-0.3028272542 0.2413517662 0.02526171874" quat="0.9999964829 0 0 -0.002652203941">
+      <freejoint name="red_free" />
+      <geom name="red_cube" type="box" size="0.02326171874 0.02326171874 0.02326171874" mass="0.045" rgba="0.8 0.08 0.05 1" condim="6" friction="0.8 0.007 0.0012" material="matte" solref=".004 1" solimp=".96 .99 .001 .5 2" priority="1" />
+    </body>
+    <body name="green_body" pos="-0.1130095767 0.414484293 0.02426171874" quat="0.9502350617 0 0 -0.3115338304">
+      <freejoint name="green_free" />
+      <geom name="green_cube" type="box" size="0.02326171874 0.02326171874 0.02326171874" mass="0.045" rgba="0.12 0.76 0.1 1" condim="6" friction="0.8 0.007 0.0012" material="matte" solref=".004 1" solimp=".96 .99 .001 .5 2" priority="1" />
+    </body>
+    <body name="bowl_body" pos="-0.3943139254 0.1240532664 0.05090696798">
+      <freejoint name="bowl_free" />
+      <geom name="bowl_visual" type="mesh" mesh="bowl_visual" rgba="0.34 0.65 0.62 1" contype="0" conaffinity="0" mass="0" />
+      <geom name="bowl_bottom" type="cylinder" pos="0 0 -0.04490696798" size="0.03098440184 0.005" mass="0.043" rgba="0 0 0 0" friction="0.8 0.007 0.0012" condim="6" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_0" type="mesh" mesh="bowl_wall_0_0" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_1" type="mesh" mesh="bowl_wall_0_1" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_2" type="mesh" mesh="bowl_wall_0_2" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_3" type="mesh" mesh="bowl_wall_0_3" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_4" type="mesh" mesh="bowl_wall_0_4" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_5" type="mesh" mesh="bowl_wall_0_5" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_6" type="mesh" mesh="bowl_wall_0_6" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_7" type="mesh" mesh="bowl_wall_0_7" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_8" type="mesh" mesh="bowl_wall_0_8" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_9" type="mesh" mesh="bowl_wall_0_9" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_10" type="mesh" mesh="bowl_wall_0_10" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_11" type="mesh" mesh="bowl_wall_0_11" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_12" type="mesh" mesh="bowl_wall_0_12" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_13" type="mesh" mesh="bowl_wall_0_13" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_14" type="mesh" mesh="bowl_wall_0_14" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_15" type="mesh" mesh="bowl_wall_0_15" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_16" type="mesh" mesh="bowl_wall_0_16" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_17" type="mesh" mesh="bowl_wall_0_17" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_18" type="mesh" mesh="bowl_wall_0_18" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_0_19" type="mesh" mesh="bowl_wall_0_19" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_0" type="mesh" mesh="bowl_wall_1_0" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_1" type="mesh" mesh="bowl_wall_1_1" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_2" type="mesh" mesh="bowl_wall_1_2" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_3" type="mesh" mesh="bowl_wall_1_3" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_4" type="mesh" mesh="bowl_wall_1_4" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_5" type="mesh" mesh="bowl_wall_1_5" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_6" type="mesh" mesh="bowl_wall_1_6" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_7" type="mesh" mesh="bowl_wall_1_7" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_8" type="mesh" mesh="bowl_wall_1_8" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_9" type="mesh" mesh="bowl_wall_1_9" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_10" type="mesh" mesh="bowl_wall_1_10" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_11" type="mesh" mesh="bowl_wall_1_11" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_12" type="mesh" mesh="bowl_wall_1_12" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_13" type="mesh" mesh="bowl_wall_1_13" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_14" type="mesh" mesh="bowl_wall_1_14" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_15" type="mesh" mesh="bowl_wall_1_15" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_16" type="mesh" mesh="bowl_wall_1_16" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_17" type="mesh" mesh="bowl_wall_1_17" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_18" type="mesh" mesh="bowl_wall_1_18" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_1_19" type="mesh" mesh="bowl_wall_1_19" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_0" type="mesh" mesh="bowl_wall_2_0" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_1" type="mesh" mesh="bowl_wall_2_1" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_2" type="mesh" mesh="bowl_wall_2_2" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_3" type="mesh" mesh="bowl_wall_2_3" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_4" type="mesh" mesh="bowl_wall_2_4" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_5" type="mesh" mesh="bowl_wall_2_5" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_6" type="mesh" mesh="bowl_wall_2_6" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_7" type="mesh" mesh="bowl_wall_2_7" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_8" type="mesh" mesh="bowl_wall_2_8" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_9" type="mesh" mesh="bowl_wall_2_9" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_10" type="mesh" mesh="bowl_wall_2_10" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_11" type="mesh" mesh="bowl_wall_2_11" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_12" type="mesh" mesh="bowl_wall_2_12" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_13" type="mesh" mesh="bowl_wall_2_13" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_14" type="mesh" mesh="bowl_wall_2_14" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_15" type="mesh" mesh="bowl_wall_2_15" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_16" type="mesh" mesh="bowl_wall_2_16" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_17" type="mesh" mesh="bowl_wall_2_17" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_18" type="mesh" mesh="bowl_wall_2_18" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_2_19" type="mesh" mesh="bowl_wall_2_19" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_0" type="mesh" mesh="bowl_wall_3_0" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_1" type="mesh" mesh="bowl_wall_3_1" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_2" type="mesh" mesh="bowl_wall_3_2" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_3" type="mesh" mesh="bowl_wall_3_3" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_4" type="mesh" mesh="bowl_wall_3_4" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_5" type="mesh" mesh="bowl_wall_3_5" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_6" type="mesh" mesh="bowl_wall_3_6" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_7" type="mesh" mesh="bowl_wall_3_7" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_8" type="mesh" mesh="bowl_wall_3_8" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_9" type="mesh" mesh="bowl_wall_3_9" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_10" type="mesh" mesh="bowl_wall_3_10" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_11" type="mesh" mesh="bowl_wall_3_11" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_12" type="mesh" mesh="bowl_wall_3_12" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_13" type="mesh" mesh="bowl_wall_3_13" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_14" type="mesh" mesh="bowl_wall_3_14" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_15" type="mesh" mesh="bowl_wall_3_15" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_16" type="mesh" mesh="bowl_wall_3_16" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_17" type="mesh" mesh="bowl_wall_3_17" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_18" type="mesh" mesh="bowl_wall_3_18" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+      <geom name="bowl_wall_3_19" type="mesh" mesh="bowl_wall_3_19" mass="0.0010875" rgba="0 0 0 0" condim="6" friction="0.8 0.007 0.0012" group="3" solref=".008 1" />
+    </body>
+    <body name="lemon_distractor" pos="-0.2172011909 0.4693766459 0.021" quat="0.2795992343 0 0 0.9601167992">
+      <geom name="lemon" type="ellipsoid" size="0.03623108967 0.0304832597 0.021" rgba="0.88 0.76 0.1 1" condim="4" friction="0.72 0.008 0.0002" />
+    </body>
+    <body name="grapes_distractor" pos="-0.1262571774 0.1761016321 0.035" quat="-0.06548513144 0 0 0.9978535451">
+      <geom name="grape_0_0" type="sphere" size="0.018" pos="-0.0692453698 -0.01967766471 -0.007" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_0_1" type="sphere" size="0.018" pos="-0.0692453698 0 0.001" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_0_2" type="sphere" size="0.018" pos="-0.0692453698 0.01967766471 -0.007" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_1_0" type="sphere" size="0.01663746551" pos="-0.0346226849 -0.01751312159 -0.008362534487" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_1_1" type="sphere" size="0.01663746551" pos="-0.0346226849 0 -0.0003625344866" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_1_2" type="sphere" size="0.01663746551" pos="-0.0346226849 0.01751312159 -0.008362534487" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_2_0" type="sphere" size="0.01458114955" pos="0 -0.01534857847 -0.01041885045" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_2_1" type="sphere" size="0.01458114955" pos="0 0 -0.002418850449" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_2_2" type="sphere" size="0.01458114955" pos="0 0.01534857847 -0.01041885045" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_3_0" type="sphere" size="0.01252483359" pos="0.0346226849 -0.01318403536 -0.01247516641" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_3_1" type="sphere" size="0.01252483359" pos="0.0346226849 0 -0.004475166411" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_3_2" type="sphere" size="0.01252483359" pos="0.0346226849 0.01318403536 -0.01247516641" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_4_0" type="sphere" size="0.01046851763" pos="0.0692453698 -0.01101949224 -0.01453148237" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_4_1" type="sphere" size="0.01046851763" pos="0.0692453698 0 -0.006531482374" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+      <geom name="grape_4_2" type="sphere" size="0.01046851763" pos="0.0692453698 0.01101949224 -0.01453148237" rgba="0.21 0.079 0.13 1" condim="4" friction="0.72 0.008 0.0002" />
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="gripper" body2="left_jaw" />
+    <exclude body1="gripper" body2="right_jaw" />
+  </contact>
+  <equality>
+    <weld body1="gripper_target" body2="gripper" solref="0.008 1" />
+  </equality>
+  <actuator>
+    <position name="left_drive" joint="left_slide" kp="550" ctrlrange="-.030 0" forcerange="-22 22" />
+    <position name="right_drive" joint="right_slide" kp="550" ctrlrange="-.030 0" forcerange="-22 22" />
+  </actuator>
+</mujoco>

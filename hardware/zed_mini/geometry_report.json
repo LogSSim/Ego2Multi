@@ -1,0 +1,624 @@
+{
+  "revision": "V7-original-open-ring-M6-indexed-pitch",
+  "units": "mm",
+  "formal_printed_part_count": 2,
+  "inner_diameters_mm": [
+    143.06428669451063,
+    174.46864231037884
+  ],
+  "diameter_increase_mm": 0.0,
+  "reference_complete_ellipse_perimeter_mm": 499.99999999999994,
+  "physical_fit_test": false,
+  "physical_load_test": false,
+  "comfort_verified": false,
+  "parts": {
+    "head_base": {
+      "watertight": true,
+      "connected_components": 1,
+      "triangles": 1805476,
+      "assembly_bounds_mm": [
+        [
+          -75.03214263916016,
+          -175.80145263671875,
+          -20.0
+        ],
+        [
+          75.03213500976562,
+          42.999961853027344,
+          19.999998092651367
+        ]
+      ],
+      "print_bounds_mm": [
+        [
+          -75.03213882446289,
+          -109.40070724487305,
+          0.0
+        ],
+        [
+          75.03213882446289,
+          109.40070724487305,
+          39.99999809265137
+        ]
+      ],
+      "volume_mm3": 75549.17011414573
+    },
+    "camera_tilt_cradle": {
+      "watertight": true,
+      "connected_components": 1,
+      "triangles": 241988,
+      "assembly_bounds_mm": [
+        [
+          -38.0,
+          13.000039100646973,
+          -19.99995994567871
+        ],
+        [
+          38.0,
+          43.0,
+          18.600000381469727
+        ]
+      ],
+      "print_bounds_mm": [
+        [
+          -19.29998016357422,
+          -14.999980449676514,
+          0.0
+        ],
+        [
+          19.29998016357422,
+          14.999980449676514,
+          76.0
+        ]
+      ],
+      "volume_mm3": 11870.615482208683
+    },
+    "head_fit_ring": {
+      "watertight": true,
+      "connected_components": 1,
+      "triangles": 422956,
+      "assembly_bounds_mm": [
+        [
+          -75.03214263916016,
+          -175.80145263671875,
+          -4.0
+        ],
+        [
+          75.03213500976562,
+          3.499976396560669,
+          4.000000476837158
+        ]
+      ],
+      "print_bounds_mm": [
+        [
+          -75.03213882446289,
+          -89.65071451663971,
+          0.0
+        ],
+        [
+          75.03213882446289,
+          89.65071451663971,
+          8.000000476837158
+        ]
+      ],
+      "volume_mm3": 12460.852859488941
+    },
+    "hinge_fixed_coupon": {
+      "watertight": true,
+      "connected_components": 1,
+      "triangles": 97712,
+      "assembly_bounds_mm": [
+        [
+          -7.999999523162842,
+          13.000039100646973,
+          -19.99995994567871
+        ],
+        [
+          1.2000000476837158,
+          42.999961853027344,
+          9.999959945678711
+        ]
+      ],
+      "print_bounds_mm": [
+        [
+          -14.999959945678711,
+          -14.999961376190186,
+          0.0
+        ],
+        [
+          14.999959945678711,
+          14.999961376190186,
+          9.19999957084656
+        ]
+      ],
+      "volume_mm3": 5655.493679567243
+    },
+    "hinge_moving_coupon": {
+      "watertight": true,
+      "connected_components": 1,
+      "triangles": 98184,
+      "assembly_bounds_mm": [
+        [
+          2.0980834847250662e-08,
+          13.000039100646973,
+          -19.99995994567871
+        ],
+        [
+          8.0,
+          42.999961853027344,
+          9.999959945678711
+        ]
+      ],
+      "print_bounds_mm": [
+        [
+          -14.999959945678711,
+          -14.999961376190186,
+          0.0
+        ],
+        [
+          14.999959945678711,
+          14.999961376190186,
+          7.999999979019168
+        ]
+      ],
+      "volume_mm3": 5018.368643357527
+    }
+  },
+  "locked_angle_checks": [
+    {
+      "pitch_degrees": 0,
+      "part_clearance_mm": -0.010535303008030905,
+      "camera_to_base_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 15,
+      "part_clearance_mm": -0.010535303008028768,
+      "camera_to_base_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 30,
+      "part_clearance_mm": -0.010535303008028768,
+      "camera_to_base_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 45,
+      "part_clearance_mm": -0.010535303008028768,
+      "camera_to_base_clearance_mm": 5.600091057140986
+    }
+  ],
+  "unlocked_sweep_checks": [
+    {
+      "pitch_degrees": 0,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.9894646969919692,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 1,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.9293280346612884,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 2,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.7657499790191657,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 3,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.586828159130475,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 4,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.4090410160770146,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 5,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.2406228886271682,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 6,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.0575431233303707,
+      "camera_clearance_mm": 5.600091057140979
+    },
+    {
+      "pitch_degrees": 7,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 0.8799902233411994,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 8,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 0.8799942231636164,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 9,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.057542415574608,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 10,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.2406222126832471,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 11,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.4202239240836299,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 12,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.5868249066558775,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 13,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.7657499790191657,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 14,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.9285265390534279,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 15,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.9894646969919711,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 16,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.9293280346612933,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 17,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.7657499790191657,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 18,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.5868281591304778,
+      "camera_clearance_mm": 5.600091057140979
+    },
+    {
+      "pitch_degrees": 19,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.4090410160770184,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 20,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.2406228886271728,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 21,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.0575431233303707,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 22,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 0.8799902233412042,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 23,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 0.8799942231636164,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 24,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.0575424155746076,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 25,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.2406222126832473,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 26,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.4202239240836372,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 27,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.5868249066558824,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 28,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.7657499790191657,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 29,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.9285265390534352,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 30,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.9894646969919711,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 31,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.9293280346612933,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 32,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.7657499790191657,
+      "camera_clearance_mm": 5.600091057140979
+    },
+    {
+      "pitch_degrees": 33,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.5868281591304754,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 34,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.4090410160770164,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 35,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.2406228886271715,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 36,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.0575431233303687,
+      "camera_clearance_mm": 5.600091057140979
+    },
+    {
+      "pitch_degrees": 37,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 0.8799902233411994,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 38,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 0.8799942231636164,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 39,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.0575424155746036,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 40,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.2406222126832467,
+      "camera_clearance_mm": 5.600091057140979
+    },
+    {
+      "pitch_degrees": 41,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.420223924083636,
+      "camera_clearance_mm": 5.6000910571409825
+    },
+    {
+      "pitch_degrees": 42,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.5868249066558788,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 43,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.7657499790191657,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 44,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.9285265390534267,
+      "camera_clearance_mm": 5.600091057140986
+    },
+    {
+      "pitch_degrees": 45,
+      "axial_separation_mm": 2.0,
+      "part_clearance_mm": 1.9894646969919711,
+      "camera_clearance_mm": 5.600091057140986
+    }
+  ],
+  "camera_cradle_clearance_mm": -0.022834777832032138,
+  "head_opening_clearance_mm": -0.00012528600255635466,
+  "rear_gap_mm": 30.0,
+  "camera_hardware_access": [
+    {
+      "pitch_degrees": 0,
+      "screw_x_mm": -28,
+      "hardware_sweep_clearance_mm": 5.551115123125783e-16,
+      "tool_clearance_mm": 2.400000000000001
+    },
+    {
+      "pitch_degrees": 0,
+      "screw_x_mm": 28,
+      "hardware_sweep_clearance_mm": 5.551115123125783e-16,
+      "tool_clearance_mm": 2.400000000000001
+    },
+    {
+      "pitch_degrees": 15,
+      "screw_x_mm": -28,
+      "hardware_sweep_clearance_mm": -2.9976021664879227e-15,
+      "tool_clearance_mm": 2.399999999999999
+    },
+    {
+      "pitch_degrees": 15,
+      "screw_x_mm": 28,
+      "hardware_sweep_clearance_mm": -2.9976021664879227e-15,
+      "tool_clearance_mm": 2.399999999999999
+    },
+    {
+      "pitch_degrees": 30,
+      "screw_x_mm": -28,
+      "hardware_sweep_clearance_mm": -2.9976021664879227e-15,
+      "tool_clearance_mm": 2.3999999999999972
+    },
+    {
+      "pitch_degrees": 30,
+      "screw_x_mm": 28,
+      "hardware_sweep_clearance_mm": -2.9976021664879227e-15,
+      "tool_clearance_mm": 2.3999999999999972
+    },
+    {
+      "pitch_degrees": 45,
+      "screw_x_mm": -28,
+      "hardware_sweep_clearance_mm": -2.9976021664879227e-15,
+      "tool_clearance_mm": 2.3999999999999955
+    },
+    {
+      "pitch_degrees": 45,
+      "screw_x_mm": 28,
+      "hardware_sweep_clearance_mm": -2.9976021664879227e-15,
+      "tool_clearance_mm": 2.3999999999999955
+    }
+  ],
+  "pivot_hardware_access": {
+    "assumptions": "M6 socket head OD10 height6; washers OD12 ID6.4 thickness1.6; nut AF10 height5; hex driver OD5 with OD16 handle, 10mm nut socket assumed OD16",
+    "cases": [
+      {
+        "pitch_degrees": 0,
+        "hardware_clearance_mm": 0.0,
+        "tool_clearance_mm": 1.5999999999999996,
+        "camera_clearance_mm": 12.599999999999998
+      },
+      {
+        "pitch_degrees": 15,
+        "hardware_clearance_mm": 0.0,
+        "tool_clearance_mm": 1.5999999999999996,
+        "camera_clearance_mm": 12.599999999999998
+      },
+      {
+        "pitch_degrees": 30,
+        "hardware_clearance_mm": 0.0,
+        "tool_clearance_mm": 1.5999999999999996,
+        "camera_clearance_mm": 12.599999999999998
+      },
+      {
+        "pitch_degrees": 45,
+        "hardware_clearance_mm": 0.0,
+        "tool_clearance_mm": 1.5999999999999996,
+        "camera_clearance_mm": 12.599999999999998
+      }
+    ]
+  },
+  "m6_stack": {
+    "disc_outer_span_mm": 16.0,
+    "washers_total_mm": 3.2,
+    "hex_nut_thickness_mm": 5.0,
+    "bolt_length_mm": 30.0,
+    "nominal_thread_projection_mm": 5.800000000000001,
+    "projection_after_release_mm": 3.8000000000000007,
+    "release_distance_mm": 2.0,
+    "hole_diameter_mm": 6.6,
+    "nut": "external ordinary M6 hex nut, nominal AF10, no captive pocket"
+  },
+  "limitations": [
+    "No physical load, retention, slip torque, fatigue or comfort tests.",
+    "15 degree detents only; release the faces by 2 mm before rotating; no mechanical range stops.",
+    "Serrations are implicit sampled geometry with nominal 1.2 mm tooth height and flank clearance.",
+    "Camera M2 engagement must be measured and kept at or below 2.3 mm.",
+    "Original 500 mm reference ellipse restored; actual head grip requires a fit and stability check.",
+    "Geometry checks do not cover fingers, actual tools, cable routing or optical field of view."
+  ],
+  "print_export_checks": {
+    "head_base": {
+      "watertight": true,
+      "connected_components": 1,
+      "triangles": 1805476,
+      "print_dimensions_mm": [
+        150.06427001953125,
+        218.80142211914062,
+        40.0
+      ],
+      "minimum_z_mm": 0.0
+    },
+    "camera_tilt_cradle": {
+      "watertight": true,
+      "connected_components": 1,
+      "triangles": 241988,
+      "print_dimensions_mm": [
+        38.59996032714844,
+        29.999961853027344,
+        76.0
+      ],
+      "minimum_z_mm": 0.0
+    },
+    "head_fit_ring": {
+      "watertight": true,
+      "connected_components": 1,
+      "triangles": 422956,
+      "print_dimensions_mm": [
+        150.06427001953125,
+        179.3014373779297,
+        8.0
+      ],
+      "minimum_z_mm": 0.0
+    },
+    "hinge_fixed_coupon": {
+      "watertight": true,
+      "connected_components": 1,
+      "triangles": 97712,
+      "print_dimensions_mm": [
+        29.999919891357422,
+        29.999919891357422,
+        9.199999809265137
+      ],
+      "minimum_z_mm": 0.0
+    },
+    "hinge_moving_coupon": {
+      "watertight": true,
+      "connected_components": 1,
+      "triangles": 98184,
+      "print_dimensions_mm": [
+        29.999919891357422,
+        29.999919891357422,
+        8.0
+      ],
+      "minimum_z_mm": 0.0
+    }
+  }
+}

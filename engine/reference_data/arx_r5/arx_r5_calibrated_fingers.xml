@@ -1,0 +1,117 @@
+<mujoco model="ARX R5">
+  <compiler angle="radian" meshdir="meshes" autolimits="true" fusestatic="false" />
+  <option timestep=".001" />
+  <asset>
+    <mesh name="base_link_visual_0" file="base_link_visual_0.obj" />
+    <mesh name="link1_visual_0" file="link1_visual_0.obj" />
+    <mesh name="link1_collision_0" file="link1_collision_0.stl" />
+    <mesh name="link2_visual_0" file="link2_visual_0.obj" />
+    <mesh name="link2_visual_1" file="link2_visual_1.obj" />
+    <mesh name="link3_visual_0" file="link3_visual_0.obj" />
+    <mesh name="link3_visual_1" file="link3_visual_1.obj" />
+    <mesh name="link3_visual_2" file="link3_visual_2.obj" />
+    <mesh name="link4_visual_0" file="link4_visual_0.obj" />
+    <mesh name="link4_visual_1" file="link4_visual_1.obj" />
+    <mesh name="link5_visual_0" file="link5_visual_0.obj" />
+    <mesh name="link6_visual_0" file="link6_visual_0.obj" />
+    <mesh name="link6_visual_1" file="link6_visual_1.obj" />
+    <mesh name="link7_visual_0" file="link7_visual_0.obj" />
+    <mesh name="link8_visual_0" file="link8_visual_0.obj" />
+    <mesh name="link7_collider_0" file="link7_collider_0.obj" />
+    <mesh name="link7_collider_1" file="link7_collider_1.obj" />
+    <mesh name="link7_collider_2" file="link7_collider_2.obj" />
+    <mesh name="link8_collider_0" file="link8_collider_0.obj" />
+    <mesh name="link8_collider_1" file="link8_collider_1.obj" />
+    <mesh name="link8_collider_2" file="link8_collider_2.obj" />
+  </asset>
+  <worldbody>
+    <body name="base_link">
+      <inertial pos="-0.00013359 6.672e-05 0.031672" mass="0.42272" fullinertia="0.00019 0.00019 0.0002 0 0 0" />
+      <geom type="mesh" mesh="base_link_visual_0" rgba="0.1943531616 0.1943531616 0.1943531616 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_collider_0" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0 0 0.0312" quat="1 0 0 0" type="cylinder" size="0.0305 0.03125" />
+      <body name="link1" pos="0 0 0.0565" quat="1 0 0 0">
+        <joint name="joint1" type="hinge" axis="0 0 1" range="-2.618 2.168" limited="true" damping="1" />
+        <inertial pos="0.0050395 -0.0077407 0.020897" mass="0.096804" fullinertia="0.00011 5e-05 0.0001 -1e-05 1e-05 -1e-05" />
+        <geom type="mesh" mesh="link1_visual_0" rgba="0.3524737281 0.3524737281 0.3524737281 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="link1_collider_0" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="link1_collision_0" />
+        <body name="link2" pos="0.02 0 0.047" quat="1 0 0 0">
+          <joint name="joint2" type="hinge" axis="0 1 0" range="0 3.66" limited="true" damping="1" />
+          <inertial pos="-0.12992 -0.0011822 -2.6366e-05" mass="1.1988" fullinertia="0.00065 0.01647 0.01646 8e-05 0 0" />
+          <geom type="mesh" mesh="link2_visual_0" rgba="0.1943531616 0.1943531616 0.1943531616 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+          <geom type="mesh" mesh="link2_visual_1" rgba="0.9063317533 0.9063317533 0.9063317533 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="link2_collider_0" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0 0.003 0" quat="0.7071067812 0.7071067812 0 0" type="cylinder" size="0.03 0.03325" />
+          <geom name="link2_collider_1" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="-0.264 0.003 0" quat="0.7071067812 0.7071067812 0 0" type="cylinder" size="0.03 0.03325" />
+          <geom name="link2_collider_2" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="-0.132 0.001 0" quat="0.7071067812 0.7071067812 0 0" type="box" size="0.132 0.0255 0.025" />
+          <body name="link3" pos="-0.264 0 0" quat="3.673205103e-06 1 0 0">
+            <joint name="joint3" type="hinge" axis="0 1 0" range="0 3.14" limited="true" damping="1" />
+            <inertial pos="0.16181 0.0011723 -0.05455" mass="0.84082" fullinertia="0.00082 0.00849 0.00834 8e-05 -0.00074 1e-05" />
+            <geom type="mesh" mesh="link3_visual_0" rgba="0.1943531616 0.1943531616 0.1943531616 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+            <geom type="mesh" mesh="link3_visual_1" rgba="1 0 0 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+            <geom type="mesh" mesh="link3_visual_2" rgba="0.3524737281 0.3524737281 0.3524737281 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="link3_collider_0" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0.242 0 -0.0603" quat="0.7071067812 0.7071067812 0 0" type="cylinder" size="0.032 0.027" />
+            <geom name="link3_collider_1" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0.13 -0.001 -0.0603" quat="0.7071067812 0.7071067812 0 0" type="box" size="0.125 0.024 0.025" />
+            <body name="link4" pos="0.245 -5e-05 -0.06" quat="1 0 0 0">
+              <joint name="joint4" type="hinge" axis="0 1 0" range="-1.57 1.57" limited="true" damping="1" />
+              <inertial pos="0.041751 0.0054236 -0.03337" mass="0.12432" fullinertia="0.00022 0.00025 0.00017 -2e-05 -9e-05 2e-05" />
+              <geom type="mesh" mesh="link4_visual_0" rgba="0.1943531616 0.1943531616 0.1943531616 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+              <geom type="mesh" mesh="link4_visual_1" rgba="0.3524737281 0.3524737281 0.3524737281 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+              <geom name="link4_collider_0" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0.07 0.0001 -0.065" quat="1 0 0 0" type="cylinder" size="0.0315 0.02" />
+              <body name="link5" pos="0.0702 5e-05 -0.083391" quat="1 0 0 0">
+                <joint name="joint5" type="hinge" axis="0 0 1" range="-1.57 1.57" limited="true" damping="1" />
+                <inertial pos="-8.3435e-05 -1.5428e-05 0.052216" mass="0.63601" fullinertia="0.00084 0.00082 0.00026 0 7e-05 0" />
+                <geom type="mesh" mesh="link5_visual_0" rgba="0.1943531616 0.1943531616 0.1943531616 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+                <geom name="link5_collider_0" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0.0063 0 0.086" quat="0.5 0.5 0.5 0.5" type="cylinder" size="0.03145 0.0225" />
+                <geom name="link5_collider_1" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="-0.0002 0 0.05" quat="1 0 0 0" type="cylinder" size="0.03145 0.0065" />
+                <body name="link6" pos="0.025286 0 0.083391" quat="-3.673205103e-06 1 0 0">
+                  <joint name="joint6" type="hinge" axis="1 0 0" range="-1.57 1.57" limited="true" damping="1" />
+                  <inertial pos="0.041697 2.4368e-05 0.00014464" mass="0.44089" fullinertia="0.00038 0.00028 0.0005 0 0 0" />
+                  <geom type="mesh" mesh="link6_visual_0" rgba="0.1943531616 0.1943531616 0.1943531616 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+                  <geom type="mesh" mesh="link6_visual_1" rgba="0.9063317533 0.9063317533 0.9063317533 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+                  <geom name="link6_collider_0" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0.038 0 0.0002" quat="0.7071067812 0 0.7071067812 0" type="cylinder" size="0.03015 0.032" />
+                  <body name="link7" pos="0.08657 0.024896 -0.0002436" quat="1 0 0 0">
+                    <joint name="gripper_joint" type="slide" axis="0 1 0" range="0 0.044" limited="true" damping="1" />
+                    <inertial pos="-0.00035522 -0.007827 -0.0029883" mass="0.064798" fullinertia="2e-05 3e-05 3e-05 0 0 0" />
+                    <geom type="mesh" mesh="link7_visual_0" rgba="0.3524737281 0.3524737281 0.3524737281 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+                    <body name="left_pad" pos="0.05843 -0.0249 0" quat="1 0 0 0" />
+                    <geom name="link7_collider_0" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="link7_collider_0" />
+                    <geom name="link7_collider_1" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="link7_collider_1" />
+                    <geom name="link7_collider_2" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="link7_collider_2" />
+                  </body>
+                  <body name="link8" pos="0.08657 -0.0249 -0.00024366" quat="1 0 0 0">
+                    <joint name="joint8" type="slide" axis="0 -1 0" range="0 0.044" limited="true" damping="1" />
+                    <inertial pos="-0.0003552234703 0.007827687518 0.002420056429" mass="0.0647981725781684" fullinertia="2e-05 3e-05 3e-05 0 0 0" />
+                    <geom type="mesh" mesh="link8_visual_0" rgba="0.3524737281 0.3524737281 0.3524737281 1" group="2" contype="0" conaffinity="0" mass="0" pos="0 0 0" quat="1 0 0 0" />
+                    <body name="right_pad" pos="0.05843 0.0249 0" quat="1 0 0 0" />
+                    <geom name="link8_collider_0" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="link8_collider_0" />
+                    <geom name="link8_collider_1" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="link8_collider_1" />
+                    <geom name="link8_collider_2" group="3" rgba="0 0 0 0" condim="6" friction=".8 .005 .0002" pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="link8_collider_2" />
+                  </body>
+                  <body name="gripper_center" pos="0.08657 0 0" quat="1 0 0 0" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint joint1="joint8" joint2="gripper_joint" polycoef="0 1 0 0 0" />
+  </equality>
+  <actuator>
+    <position name="joint1" joint="joint1" ctrlrange="-2.618 2.168" kp="100" />
+    <position name="joint2" joint="joint2" ctrlrange="0 3.66" kp="100" />
+    <position name="joint3" joint="joint3" ctrlrange="0 3.14" kp="100" />
+    <position name="joint4" joint="joint4" ctrlrange="-1.57 1.57" kp="100" />
+    <position name="joint5" joint="joint5" ctrlrange="-1.57 1.57" kp="100" />
+    <position name="joint6" joint="joint6" ctrlrange="-1.57 1.57" kp="100" />
+    <position name="gripper_joint" joint="gripper_joint" ctrlrange="0 0.044" kp="100" />
+  </actuator>
+  <keyframe>
+    <key name="home" qpos="0 1.75 1.55 0 0 0 0.044 0.044" ctrl="0 1.75 1.55 0 0 0 0.044" />
+  </keyframe>
+  <contact>
+    <exclude body1="base_link" body2="link1" />
+    <exclude body1="link7" body2="link8" />
+  </contact>
+</mujoco>

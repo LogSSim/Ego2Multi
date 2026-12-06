@@ -1,0 +1,4 @@
+interface:
+  display_name: "skill-marker"
+  short_description: "双 marker 坐标骨架动作、目标引导 XYZ 修复及手臂消除与虚拟夹爪可视化"
+  default_prompt: "使用 $skill-marker 先校验整批采集，再后台并行生成 fix/head 的普通版和 ours 版 marker 动作及可视化。"

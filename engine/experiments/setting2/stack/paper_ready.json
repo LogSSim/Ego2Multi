@@ -1,0 +1,23 @@
+{
+  "task": "stack",
+  "trained_embodiments": [
+    "xarm7",
+    "arx_r5",
+    "panda",
+    "ur5e"
+  ],
+  "checkpoint": "/opt/ego2multi/workspace/others/humanego/setting2_arx_20261203/stack/paper/latest.pt",
+  "sha256": "3383cff8c88ed918483fe25c97e87b99be027e0da74d2d154c2521edb62452d2",
+  "source_manifest_sha256": "c828749e95c6f77741139f290b5c25d93dfbd30f6fc55d69a0f7fdf8a6c4a021",
+  "checkpoint_sha256": "3383cff8c88ed918483fe25c97e87b99be027e0da74d2d154c2521edb62452d2",
+  "robots": [
+    "xarm7",
+    "arx_r5",
+    "panda",
+    "ur5e"
+  ],
+  "raw_marker_manifest_sha256": "c828749e95c6f77741139f290b5c25d93dfbd30f6fc55d69a0f7fdf8a6c4a021",
+  "dataset_manifest_sha256": "b08d90ad6520e4236630c96914d40f44d8b627bfbf4c7ba724c4e68a527e9d70",
+  "epochs": 48,
+  "steps": 13488
+}

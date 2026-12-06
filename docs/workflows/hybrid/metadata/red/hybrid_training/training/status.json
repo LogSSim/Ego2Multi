@@ -1,0 +1,11 @@
+{
+  "state": "complete",
+  "epoch": 2000,
+  "best_epoch": 284,
+  "best_score": 0.012561334418199899,
+  "sha256": "e4254408af67ef054c7222dc0d834927cd6835df27777c15dd80aa8615e300de",
+  "steps": 150000,
+  "training_windows": 4737,
+  "validation_windows": 633,
+  "test_windows": 625
+}

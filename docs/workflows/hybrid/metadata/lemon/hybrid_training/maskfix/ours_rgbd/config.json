@@ -1,0 +1,19 @@
+{
+  "profile": "ours_rgbd",
+  "recipe": "rectified_letterbox_landmark_checked_body_1118_lama_current_gripper_z_v2",
+  "channels": 4,
+  "source": "/opt/ego2multi/workspace/others/humanego/1112_50_head_ICT_49train1val_20261119/runs/head_marker_ICT/best.pt",
+  "source_sha256": "fa9160d3ac6f021e75ac5fbb63d280d16428177d251f786542bdf7096cab5917",
+  "data_manifest_sha256": "512b7eef3cedc7d4e589d8023d05dd6bdafabb71197d3dccff5284bb4b51f32f",
+  "seed": 7,
+  "epochs": 16,
+  "batch": 64,
+  "views": [
+    "recorded_head_left",
+    "rendered_fixed_right"
+  ],
+  "camera_conditioning": "T_marker_camera_xyz_m_rot6d_v1",
+  "right_camera_serial": "260422274875",
+  "right_camera_sha256": "f964d48ecc68d269170ac9898312e6ac21cbb2f2527f7569a5dcb3fd0bc6cf33",
+  "selection": "fixed final EMA epoch"
+}

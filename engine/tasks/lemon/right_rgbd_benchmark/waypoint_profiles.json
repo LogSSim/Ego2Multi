@@ -1,0 +1,6 @@
+{
+  "xarm7": {"tilt_deg": 0, "jaw_target": 121, "jaw_ramp_per_s": 115},
+  "aloha2": {"tilt_deg": 45},
+  "panda": {"tilt_deg": 60, "grasp_height_offset_mm": -3},
+  "ur5e": {"tilt_deg": 45, "route_ik": false}
+}

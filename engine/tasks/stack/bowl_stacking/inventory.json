@@ -1,0 +1,4005 @@
+{
+  "source": "/home/operator/Ego/collect_data/policy_data/stack_bowls",
+  "episodes": [
+    {
+      "name": "episode_20261130_102933_702153_69fc83",
+      "frames": 160,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 2949300272,
+      "source_mtime_ns": 1796005785913350461,
+      "first_head_timestamp_ns": 1796005773709403793,
+      "last_head_timestamp_ns": 1796005784310248793
+    },
+    {
+      "name": "episode_20261130_102956_299793_13b40c",
+      "frames": 182,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3354833360,
+      "source_mtime_ns": 1796005810100094173,
+      "first_head_timestamp_ns": 1796005796244294793,
+      "last_head_timestamp_ns": 1796005808311583793
+    },
+    {
+      "name": "episode_20261130_103019_044694_a27913",
+      "frames": 200,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3686617552,
+      "source_mtime_ns": 1796005834223463050,
+      "first_head_timestamp_ns": 1796005819045760793,
+      "last_head_timestamp_ns": 1796005832313127793
+    },
+    {
+      "name": "episode_20261130_103041_341345_3b6ac9",
+      "frames": 203,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3741913552,
+      "source_mtime_ns": 1796005856721406512,
+      "first_head_timestamp_ns": 1796005841313630793,
+      "last_head_timestamp_ns": 1796005854781141793
+    },
+    {
+      "name": "episode_20261130_103125_373818_d74eca",
+      "frames": 172,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3170488368,
+      "source_mtime_ns": 1796005898453447862,
+      "first_head_timestamp_ns": 1796005885382661793,
+      "last_head_timestamp_ns": 1796005896783623793
+    },
+    {
+      "name": "episode_20261130_103144_422568_343adf",
+      "frames": 155,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 2857136176,
+      "source_mtime_ns": 1796005916224048125,
+      "first_head_timestamp_ns": 1796005904384154793,
+      "last_head_timestamp_ns": 1796005914651623793
+    },
+    {
+      "name": "episode_20261130_103204_398935_79116f",
+      "frames": 210,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3870941648,
+      "source_mtime_ns": 1796005940274497413,
+      "first_head_timestamp_ns": 1796005924385353793,
+      "last_head_timestamp_ns": 1796005938319498793
+    },
+    {
+      "name": "episode_20261130_103232_983194_12e741",
+      "frames": 215,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3963105744,
+      "source_mtime_ns": 1796005969266118350,
+      "first_head_timestamp_ns": 1796005952987312793,
+      "last_head_timestamp_ns": 1796005967254875793
+    },
+    {
+      "name": "episode_20261130_103301_552130_c87470",
+      "frames": 206,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3797213648,
+      "source_mtime_ns": 1796005997191473883,
+      "first_head_timestamp_ns": 1796005981522231793,
+      "last_head_timestamp_ns": 1796005995189929793
+    },
+    {
+      "name": "episode_20261130_103328_320394_464daa",
+      "frames": 191,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3520725456,
+      "source_mtime_ns": 1796006022887020389,
+      "first_head_timestamp_ns": 1796006008323974793,
+      "last_head_timestamp_ns": 1796006020991429793
+    },
+    {
+      "name": "episode_20261130_103348_576880_d04e12",
+      "frames": 182,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3354833360,
+      "source_mtime_ns": 1796006042389644892,
+      "first_head_timestamp_ns": 1796006028525153793,
+      "last_head_timestamp_ns": 1796006040592659793
+    },
+    {
+      "name": "episode_20261130_103408_097278_14500f",
+      "frames": 184,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3391697360,
+      "source_mtime_ns": 1796006062077573385,
+      "first_head_timestamp_ns": 1796006048059736793,
+      "last_head_timestamp_ns": 1796006060260615793
+    },
+    {
+      "name": "episode_20261130_103427_089300_43acca",
+      "frames": 189,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3483861456,
+      "source_mtime_ns": 1796006081435747144,
+      "first_head_timestamp_ns": 1796006067061051793,
+      "last_head_timestamp_ns": 1796006079595169793
+    },
+    {
+      "name": "episode_20261130_103449_394338_2a1c71",
+      "frames": 186,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3428561360,
+      "source_mtime_ns": 1796006103545232142,
+      "first_head_timestamp_ns": 1796006089395645793,
+      "last_head_timestamp_ns": 1796006101729686793
+    },
+    {
+      "name": "episode_20261130_103529_067004_06c35a",
+      "frames": 181,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3336401360,
+      "source_mtime_ns": 1796006142843484620,
+      "first_head_timestamp_ns": 1796006129064812793,
+      "last_head_timestamp_ns": 1796006141065681793
+    },
+    {
+      "name": "episode_20261130_103546_659809_595358",
+      "frames": 190,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3502293456,
+      "source_mtime_ns": 1796006161051374554,
+      "first_head_timestamp_ns": 1796006146665961793,
+      "last_head_timestamp_ns": 1796006159266654793
+    },
+    {
+      "name": "episode_20261130_103610_899957_8b3004",
+      "frames": 189,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3483861456,
+      "source_mtime_ns": 1796006185257665100,
+      "first_head_timestamp_ns": 1796006170867442793,
+      "last_head_timestamp_ns": 1796006183401535793
+    },
+    {
+      "name": "episode_20261130_103639_748731_4af873",
+      "frames": 187,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3446997456,
+      "source_mtime_ns": 1796006213952266768,
+      "first_head_timestamp_ns": 1796006199735803793,
+      "last_head_timestamp_ns": 1796006212136490793
+    },
+    {
+      "name": "episode_20261130_103658_893332_84cf34",
+      "frames": 164,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3023028272,
+      "source_mtime_ns": 1796006231375742143,
+      "first_head_timestamp_ns": 1796006218870306793,
+      "last_head_timestamp_ns": 1796006229737586793
+    },
+    {
+      "name": "episode_20261130_103718_997584_97f438",
+      "frames": 168,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3096756272,
+      "source_mtime_ns": 1796006251819264608,
+      "first_head_timestamp_ns": 1796006239004987793,
+      "last_head_timestamp_ns": 1796006250138933793
+    },
+    {
+      "name": "episode_20261130_103739_085858_db945b",
+      "frames": 166,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3059892272,
+      "source_mtime_ns": 1796006271733270398,
+      "first_head_timestamp_ns": 1796006259072685793,
+      "last_head_timestamp_ns": 1796006270073423793
+    },
+    {
+      "name": "episode_20261130_103757_846790_07be4c",
+      "frames": 175,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3225784368,
+      "source_mtime_ns": 1796006291158033175,
+      "first_head_timestamp_ns": 1796006277807187793,
+      "last_head_timestamp_ns": 1796006289408107793
+    },
+    {
+      "name": "episode_20261130_103824_182988_f2c51d",
+      "frames": 175,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3225784368,
+      "source_mtime_ns": 1796006317460032404,
+      "first_head_timestamp_ns": 1796006304142278793,
+      "last_head_timestamp_ns": 1796006315743084793
+    },
+    {
+      "name": "episode_20261130_103841_567487_4f181c",
+      "frames": 210,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3870941648,
+      "source_mtime_ns": 1796006337415937553,
+      "first_head_timestamp_ns": 1796006321543332793,
+      "last_head_timestamp_ns": 1796006335477773793
+    },
+    {
+      "name": "episode_20261130_103906_095321_246152",
+      "frames": 169,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3115192368,
+      "source_mtime_ns": 1796006358898211332,
+      "first_head_timestamp_ns": 1796006346078121793,
+      "last_head_timestamp_ns": 1796006357278895793
+    },
+    {
+      "name": "episode_20261130_103927_896426_e82a6a",
+      "frames": 184,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3391697360,
+      "source_mtime_ns": 1796006381929662529,
+      "first_head_timestamp_ns": 1796006367879639793,
+      "last_head_timestamp_ns": 1796006380080236793
+    },
+    {
+      "name": "episode_20261130_103946_720762_373704",
+      "frames": 176,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3244216368,
+      "source_mtime_ns": 1796006399975249027,
+      "first_head_timestamp_ns": 1796006386680622793,
+      "last_head_timestamp_ns": 1796006398348004793
+    },
+    {
+      "name": "episode_20261130_104004_872998_93aef7",
+      "frames": 184,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3391697360,
+      "source_mtime_ns": 1796006418893390874,
+      "first_head_timestamp_ns": 1796006404881922793,
+      "last_head_timestamp_ns": 1796006417082505793
+    },
+    {
+      "name": "episode_20261130_104023_769624_c0c7d2",
+      "frames": 190,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3502293456,
+      "source_mtime_ns": 1796006438065000012,
+      "first_head_timestamp_ns": 1796006423749738793,
+      "last_head_timestamp_ns": 1796006436350356793
+    },
+    {
+      "name": "episode_20261130_104047_138109_045131",
+      "frames": 191,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3520725456,
+      "source_mtime_ns": 1796006461656766564,
+      "first_head_timestamp_ns": 1796006447084520793,
+      "last_head_timestamp_ns": 1796006459751975793
+    },
+    {
+      "name": "episode_20261130_104244_957335_4ea0fe",
+      "frames": 215,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3963105744,
+      "source_mtime_ns": 1796006581292374679,
+      "first_head_timestamp_ns": 1796006564958310793,
+      "last_head_timestamp_ns": 1796006579225984793
+    },
+    {
+      "name": "episode_20261130_104312_380989_13cd3a",
+      "frames": 245,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 4516098928,
+      "source_mtime_ns": 1796006610946350458,
+      "first_head_timestamp_ns": 1796006592360069793,
+      "last_head_timestamp_ns": 1796006608627734793
+    },
+    {
+      "name": "episode_20261130_104338_701560_e03ecc",
+      "frames": 223,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 4110565840,
+      "source_mtime_ns": 1796006636065926157,
+      "first_head_timestamp_ns": 1796006618695002793,
+      "last_head_timestamp_ns": 1796006633495896793
+    },
+    {
+      "name": "episode_20261130_104404_470095_9fc47c",
+      "frames": 204,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3760345552,
+      "source_mtime_ns": 1796006660492466623,
+      "first_head_timestamp_ns": 1796006644429920793,
+      "last_head_timestamp_ns": 1796006657964062793
+    },
+    {
+      "name": "episode_20261130_104428_086699_c7554b",
+      "frames": 264,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 4866317168,
+      "source_mtime_ns": 1796006688636672778,
+      "first_head_timestamp_ns": 1796006668031576793,
+      "last_head_timestamp_ns": 1796006685565994793
+    },
+    {
+      "name": "episode_20261130_104455_671591_92d2c3",
+      "frames": 215,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3963105744,
+      "source_mtime_ns": 1796006712268013439,
+      "first_head_timestamp_ns": 1796006695633256793,
+      "last_head_timestamp_ns": 1796006709900836793
+    },
+    {
+      "name": "episode_20261130_104518_567795_11a0a2",
+      "frames": 217,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3999969744,
+      "source_mtime_ns": 1796006735262294150,
+      "first_head_timestamp_ns": 1796006718567924793,
+      "last_head_timestamp_ns": 1796006732968811793
+    },
+    {
+      "name": "episode_20261130_104541_376193_633e82",
+      "frames": 204,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3760345552,
+      "source_mtime_ns": 1796006757984086860,
+      "first_head_timestamp_ns": 1796006741369254793,
+      "last_head_timestamp_ns": 1796006754903425793
+    },
+    {
+      "name": "episode_20261130_104601_464676_c93dda",
+      "frames": 225,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 4147429840,
+      "source_mtime_ns": 1796006778965889584,
+      "first_head_timestamp_ns": 1796006761437346793,
+      "last_head_timestamp_ns": 1796006776371329793
+    },
+    {
+      "name": "episode_20261130_104625_289406_ae6aba",
+      "frames": 223,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 4110565840,
+      "source_mtime_ns": 1796006802645654265,
+      "first_head_timestamp_ns": 1796006785238713793,
+      "last_head_timestamp_ns": 1796006800039735793
+    },
+    {
+      "name": "episode_20261130_105012_711004_cea610",
+      "frames": 228,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7778930664062,
+              0,
+              655.3362426757812
+            ],
+            [
+              0,
+              725.7778930664062,
+              357.2127685546875
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 4202725840,
+      "source_mtime_ns": 1796007029989928863,
+      "first_head_timestamp_ns": 1796007012712682793,
+      "last_head_timestamp_ns": 1796007027846333793
+    },
+    {
+      "name": "episode_20261130_105202_598307_4efc12",
+      "frames": 212,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3907805648,
+      "source_mtime_ns": 1796007138718033207,
+      "first_head_timestamp_ns": 1796007122582801503,
+      "last_head_timestamp_ns": 1796007136649784503
+    },
+    {
+      "name": "episode_20261130_105223_966093_8ab885",
+      "frames": 233,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 4294889936,
+      "source_mtime_ns": 1796007161993553116,
+      "first_head_timestamp_ns": 1796007143916892503,
+      "last_head_timestamp_ns": 1796007159383896503
+    },
+    {
+      "name": "episode_20261130_105245_229911_2b740e",
+      "frames": 209,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3852509648,
+      "source_mtime_ns": 1796007181605272694,
+      "first_head_timestamp_ns": 1796007165184276503,
+      "last_head_timestamp_ns": 1796007179051356503
+    },
+    {
+      "name": "episode_20261130_105306_965965_951b6c",
+      "frames": 229,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 4221157840,
+      "source_mtime_ns": 1796007204919029108,
+      "first_head_timestamp_ns": 1796007186918240503,
+      "last_head_timestamp_ns": 1796007202118781503
+    },
+    {
+      "name": "episode_20261130_105331_445472_afa179",
+      "frames": 228,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 4202725840,
+      "source_mtime_ns": 1796007229203213345,
+      "first_head_timestamp_ns": 1796007211452535503,
+      "last_head_timestamp_ns": 1796007226586459503
+    },
+    {
+      "name": "episode_20261130_105402_053594_842e23",
+      "frames": 186,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3428561360,
+      "source_mtime_ns": 1796007257282702887,
+      "first_head_timestamp_ns": 1796007242053651503,
+      "last_head_timestamp_ns": 1796007254387427503
+    },
+    {
+      "name": "episode_20261130_105421_133648_11a7e5",
+      "frames": 194,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3576021456,
+      "source_mtime_ns": 1796007276251639095,
+      "first_head_timestamp_ns": 1796007261121239503,
+      "last_head_timestamp_ns": 1796007273988225503
+    },
+    {
+      "name": "episode_20261130_105501_757268_0c3181",
+      "frames": 202,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 3723481552,
+      "source_mtime_ns": 1796007317937874442,
+      "first_head_timestamp_ns": 1796007301722755503,
+      "last_head_timestamp_ns": 1796007315123305503
+    },
+    {
+      "name": "episode_20261130_105530_541265_eb6308",
+      "frames": 228,
+      "camera": {
+        "name": "ZED-M",
+        "serial": "13730344",
+        "fps": 15.0,
+        "role": "head",
+        "left": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "right": {
+          "image_size": [
+            1280,
+            720
+          ],
+          "K": [
+            [
+              725.7434692382812,
+              0,
+              655.333984375
+            ],
+            [
+              0,
+              725.7434692382812,
+              357.2098693847656
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "distortion_coefficients": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rectified": true
+        },
+        "stereo_baseline_m": 0.06295600533485413,
+        "depth_mode": "PERFORMANCE",
+        "saved_depth": "float32 optical Z in meters, aligned to rectified left; NaN/Inf invalid",
+        "saved_color": "RGB, SDK rectified VIEW.LEFT and VIEW.RIGHT"
+      },
+      "source_bytes": 4202725840,
+      "source_mtime_ns": 1796007348284593534,
+      "first_head_timestamp_ns": 1796007330523922503,
+      "last_head_timestamp_ns": 1796007345657915503
+    }
+  ]
+}

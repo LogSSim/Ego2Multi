@@ -1,0 +1,232 @@
+{
+  "episode_20261201_120127_955982_017030": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120127_955982_017030.mjb",
+    "sha256": "60504a5f9103badd043b372e2323b568d396966fc8706cd09c914d1a26c8c7d2",
+    "source_scene_sha256": "e2339f3a0926962b1776bc01b0bbde9abe16a4d12808c2daeb61a2f9a8e88855"
+  },
+  "episode_20261201_120238_839836_d5234a": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120238_839836_d5234a.mjb",
+    "sha256": "74e3ba3844ec54c4fb808a099c99dffa0286a00a0d36b5e45d6a2540622b2173",
+    "source_scene_sha256": "0d7e31ca8e6809062748328a81a197ca29d7a4032153158d4a7b3bd4db00dc91"
+  },
+  "episode_20261201_120214_198897_972a02": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120214_198897_972a02.mjb",
+    "sha256": "65522ad02c9d9bc6a71c5efe810b759c44432e5fdcd938381404eed95c9b737b",
+    "source_scene_sha256": "3e06947b11026ae258272a9e1e57545dba7d235dd2ac66435f9169bdc0a4a2d2"
+  },
+  "episode_20261201_120148_205019_95f0ee": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120148_205019_95f0ee.mjb",
+    "sha256": "0aeff885f4dfc30ead43a203f12505a4cbec1c4ec81361411cd5988a38d34b4e",
+    "source_scene_sha256": "29a329cd1f74ef2e201bf22f9f09572e8e6eca94b336491af243a21b383244ef"
+  },
+  "episode_20261201_120336_978367_c3ffcd": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120336_978367_c3ffcd.mjb",
+    "sha256": "6001a151af99b5b7714e7bc817a70ae3b0902eb850a57a26628d72eba0b1f2ec",
+    "source_scene_sha256": "fffd87458c35906dede9cb5a3b4e7a6d340db164425b2bb19d1fa4d02da6dabc"
+  },
+  "episode_20261201_120403_491943_f1fc7a": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120403_491943_f1fc7a.mjb",
+    "sha256": "21ec5ba8db191bed81465e99048744aaa58fd4e2f09368c36cf2ad8c1926ee54",
+    "source_scene_sha256": "1517cb36ad735b87aa0e567d010aba9ac8567418bb672f3b75dd7aef118f95b5"
+  },
+  "episode_20261201_120424_060497_7f593a": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120424_060497_7f593a.mjb",
+    "sha256": "55fdb151919081a5c55fb48947e683f691d113037f3a040d75698db15301050d",
+    "source_scene_sha256": "2476db275c33f7beedcaff2f6d607c6e0a987575d7bff3585fed40b7582fd8b0"
+  },
+  "episode_20261201_120444_373376_9b3914": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120444_373376_9b3914.mjb",
+    "sha256": "ae810c6cc7f3b53503bc32d6b98f0cc7d4d3a888983d327121c7857cf36a0781",
+    "source_scene_sha256": "650d62da31025619521eaac0cc0ada1cd641a41671b094721224c2ddef1520de"
+  },
+  "episode_20261201_120522_246538_f18542": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120522_246538_f18542.mjb",
+    "sha256": "8efee483b289045aba48175b2b15c8153db0eb30970feefcef6350b136019d7a",
+    "source_scene_sha256": "1c2f6509b0bc69ea0138fa94ffd992aa15f1c98f1b4ec6a097c5de1720cac72b"
+  },
+  "episode_20261201_120546_847658_f2a50a": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120546_847658_f2a50a.mjb",
+    "sha256": "73d7629b3d92e36c014e1387b5ef7c9657db82bd081eb4f048356ac05d6a9474",
+    "source_scene_sha256": "cdd9ce4e066701327edf339a21d83e20402abf9d76437eac664cd618960e7014"
+  },
+  "episode_20261201_120606_849139_31436a": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120606_849139_31436a.mjb",
+    "sha256": "60d655d46b90145dec132190219aeb0fc1a1c9e7c3fc1451ebb471b40271482e",
+    "source_scene_sha256": "bede037739bb822f45fb00ef45bd4ea13fb15e45d42542c4db7a5f5cb0705ad0"
+  },
+  "episode_20261201_120814_166124_bdd47d": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120814_166124_bdd47d.mjb",
+    "sha256": "fde4f975eb8b8229fdf600b43a3d04a71485f4017bca5802ee46e54d12892b00",
+    "source_scene_sha256": "0e86f9a7c6b957620e8066312a448276f67e38edaec1c3c1b2bcf2b28e30d3b8"
+  },
+  "episode_20261201_120832_214451_c07a8e": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120832_214451_c07a8e.mjb",
+    "sha256": "81403fd87c1aad85677d0aef014d76465ed0df8cabf94abf8e43a82166cf1526",
+    "source_scene_sha256": "320661e1b1e319edb36802c5a0c2419529f15aa038a86bfbe862fd2294b7e678"
+  },
+  "episode_20261201_120852_358984_f4c1cc": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120852_358984_f4c1cc.mjb",
+    "sha256": "4a016eb161c47ea65b418ef1fe35a62c2d95f0212b60f63650fda17724628608",
+    "source_scene_sha256": "3ecab79320ffc6196692273931eb2a2ed12c8abbca54e5068ccb9fa41c50c098"
+  },
+  "episode_20261201_120916_488394_bebb05": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120916_488394_bebb05.mjb",
+    "sha256": "455a23b86daff437d4e5ca38c33c3879609f85246f6e93dce49488a42aef3c5e",
+    "source_scene_sha256": "a1e1a54486a1c042754b0df84ef0c2644040767d1db51b9c251f9471ebe17604"
+  },
+  "episode_20261202_171340_259504_76cf3e": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171340_259504_76cf3e.mjb",
+    "sha256": "9773006ea025c5ed79d3a8f5720dbdb1654d0d148c278f0f6879c2c3a18fb384",
+    "source_scene_sha256": "83310f18c1a6d5516f9a05964bdfe38dcc3d6362788d6a62d2b11998d9af0429"
+  },
+  "episode_20261202_171446_986363_6b082c": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171446_986363_6b082c.mjb",
+    "sha256": "ae8d8e03d300ae8c18a9892c7bbf8af75d937fe262bb82c774d6f010b0296d15",
+    "source_scene_sha256": "1a449bf8b3ebe5077a266d531f8d92afca40f4b1cba6aea098eda87bdd55ae26"
+  },
+  "episode_20261202_171400_162997_d19a8f": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171400_162997_d19a8f.mjb",
+    "sha256": "f9d24bdb994720e0b59571f0008ee597915a69fb12f327c088a932e8442ef2b1",
+    "source_scene_sha256": "4391f826035550ffb708a4da919cceba34dfc940957fe441ccae1ceecc35fecf"
+  },
+  "episode_20261202_171425_843001_3e0c51": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171425_843001_3e0c51.mjb",
+    "sha256": "c346a1beaea8738afcbdfafb9a942a7f7b1470322d885c1fd1cb375af19b0595",
+    "source_scene_sha256": "5ed3f160d418915376c3f606aa03bf2bc482c979544e9da572dbf69ce226ff0d"
+  },
+  "episode_20261202_171502_530338_6b9614": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171502_530338_6b9614.mjb",
+    "sha256": "81858e60036c9869a9fe5c53202f99b6684346bbd0c288acddf3567eeddc6897",
+    "source_scene_sha256": "10b046232501826fb39625513e4222456b6dcfc710b90eb795c52d8b95253137"
+  },
+  "episode_20261202_171557_249983_aeb1f6": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171557_249983_aeb1f6.mjb",
+    "sha256": "26868cd42f69da614105d9813f69f9e205a129145c458a1fdf31502f3f80bb9a",
+    "source_scene_sha256": "640d302ed3c50ee0a7a6b650083e4a3c7159435154f98a67d3fc8eb10e12f270"
+  },
+  "episode_20261202_171519_202562_cc2999": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171519_202562_cc2999.mjb",
+    "sha256": "82fe4e14716c6e0953fc615d867b9d88f832551766659692cfcfdc87fc2e2662",
+    "source_scene_sha256": "0fd5852a2b78993bd1c99aca452c645c53feb642d45bac8aa442fe7780a0dfbb"
+  },
+  "episode_20261202_171537_746325_0b2094": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171537_746325_0b2094.mjb",
+    "sha256": "b62d4dade2aa7ac50530b27aba450bade4dd756e880eafbd94f16ea9a9f68ca0",
+    "source_scene_sha256": "b698166fef3bb37d4906eecd5d0133bbf42de049a3017af384a3de1a3db14669"
+  },
+  "episode_20261202_171616_322283_7f238e": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171616_322283_7f238e.mjb",
+    "sha256": "ae060a322cb351ab38398ec236e9a2922cdc6cc70930062be385d726653f6fcb",
+    "source_scene_sha256": "c55a5eada08037fb8bf6b71624ddc3adb9e08498e7c3b2955dfe715e2c3d695c"
+  },
+  "episode_20261202_171709_658407_7da408": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171709_658407_7da408.mjb",
+    "sha256": "3366e0c8e536bbd8f6b0053fdae02620650c841ed777f15164617b99f03bb73d",
+    "source_scene_sha256": "626dd8b283678e91ef64583b2dbf1775023edda69da6d70812d75ff7cab99ca2"
+  },
+  "episode_20261202_171633_730036_45bfbb": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171633_730036_45bfbb.mjb",
+    "sha256": "9d715a20c68320d1db17b053f5437ecf7199eb5b743e0c1b6398c9ceb8822925",
+    "source_scene_sha256": "ec7734e968030bd9b40d2a9bbbd065e1ea427928220c618c4beda83413a481c8"
+  },
+  "episode_20261202_171652_875395_492dcf": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171652_875395_492dcf.mjb",
+    "sha256": "d3822b8a91cf1ba8055bc835f31c630c668270601fd4df29be0c1defdf2b130a",
+    "source_scene_sha256": "acc8a9651106eab6d58b5555a311fa73ae61fe804482b755723dfc5c65c2551b"
+  },
+  "episode_20261202_171729_139872_b5dd6e": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171729_139872_b5dd6e.mjb",
+    "sha256": "feb8683d6f7b39eacee24557c1661a43425caece4835668b45c9373cd93dde66",
+    "source_scene_sha256": "37992a0dd1779f3bed2a9d31a9847ea4ee621582d19a85e4b4080c13708f3785"
+  },
+  "episode_20261202_171750_674320_b739de": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171750_674320_b739de.mjb",
+    "sha256": "f62cd40a18afb427fbdc93af64359f6a579abd5cc5a3268a9266882748662734",
+    "source_scene_sha256": "6647a8d7928f41508fe9a67d62c61c0feed22014ab776a2df3c83236bf3dd71f"
+  },
+  "episode_20261202_171839_466361_330992": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171839_466361_330992.mjb",
+    "sha256": "8527acc6db0249d30eae09b1ebcebe596ab2d8e6e1cb164e630c7355b92c2212",
+    "source_scene_sha256": "0516dfbcf4df2c3429533db304e7114da5448112418c128b1cca5a87e8629f4f"
+  },
+  "episode_20261202_171808_330218_eb75ca": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171808_330218_eb75ca.mjb",
+    "sha256": "398738c478ad89d2bbf211efcdfbf7e7c42f37997b7776fb6580c01e4b12e0bc",
+    "source_scene_sha256": "2dbca166466cd710b99bf10cc0819e1e4ed77376582f329aa09c4593850cff3f"
+  },
+  "episode_20261202_171859_537987_963bd4": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171859_537987_963bd4.mjb",
+    "sha256": "a8b01c0efb9ffbea074c62a96f297af81c461c2d805250a0774953fe52885f0a",
+    "source_scene_sha256": "3f27f08645ffeebf15dd8b00a68c973b6ba2f9feaf5a902404b14e4821f13fa5"
+  },
+  "episode_20261202_171918_410717_946243": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171918_410717_946243.mjb",
+    "sha256": "428b5ac244577e16c7e5121695eea131632d1791d820794b7029138e28724efd",
+    "source_scene_sha256": "5991f450a816c484dc635c246ed6ff010c49fdc09718beabfbde240d19701e41"
+  },
+  "episode_20261202_172010_891158_073a67": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_172010_891158_073a67.mjb",
+    "sha256": "4bc6950587d758716a74d6254c6763a12bd18b2659b0ff14f3e9411c219e7798",
+    "source_scene_sha256": "850a3cc5bec44d5e5bd3e105c91021be987d9b5350a96171b6a8cbbeba696a02"
+  },
+  "episode_20261202_171941_082910_6e2e23": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_171941_082910_6e2e23.mjb",
+    "sha256": "4e8041dd0c4c5246ffb84bc3d1f2c108bf7631a23d47a1e6d902a0fe9f29e2d5",
+    "source_scene_sha256": "bde778f66f69d6d1c87718f5ab87fc04c447f783def7f4c7c581b6d1748ae683"
+  },
+  "episode_20261202_172031_682906_d32321": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_172031_682906_d32321.mjb",
+    "sha256": "4b27dfeaef25945a5a30078b4da70ee78b8d210f1b09bbea0772b234791b7f3e",
+    "source_scene_sha256": "0ddd48a05c7adc6207614b3b29cb60cfd8ca8bcdeda7cc168aaf651e469133c2"
+  },
+  "episode_20261202_172050_659341_38df56": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_172050_659341_38df56.mjb",
+    "sha256": "a5f3fff3fec79afc3066640206d0d9c0d56dbdd84c09cbd6f99fe72338f266f7",
+    "source_scene_sha256": "ad07e023e3e2cabf082230bd50394f66ef69a6d4b3ab10a53ea8fe5490cc2d76"
+  },
+  "episode_20261202_172147_068545_22a848": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_172147_068545_22a848.mjb",
+    "sha256": "22fc0aaebf3e38c1b3f9d77520260276be957ce15804eb18e3189348a8ebdc80",
+    "source_scene_sha256": "2b357c11f372c315d00ab56819b1b0ccfb8684c3d591c2f42623a5c4d0ecfb23"
+  },
+  "episode_20261202_172122_075364_0087af": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_172122_075364_0087af.mjb",
+    "sha256": "966af6da8bc4e7282cb6f7d430020f8bd0787a1b378b0f64f3080c12d3f4039e",
+    "source_scene_sha256": "e1082638988e0f4f5b6e1f53ee718accb2818b2ff2484644a99b759534d95b71"
+  },
+  "episode_20261202_172206_756119_be7ad8": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_172206_756119_be7ad8.mjb",
+    "sha256": "fa69e5b30dd88afc6956e938493ece78996575b172d125df9600eeb6159ce12f",
+    "source_scene_sha256": "eba31b53eeaa1fdc90af98043e020ad8b3eab65fb533fe72d5c6a2b2f8ecad9f"
+  },
+  "episode_20261202_172246_251993_553e99": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_172246_251993_553e99.mjb",
+    "sha256": "70b9f3c683ba92a5946e5a83e270e74a67954013c320a7e19910146d4c380972",
+    "source_scene_sha256": "35f623a23ccc3067efb0d06dbaa71fb7b831e79177c5f29bacdfdd9c7ccade87"
+  },
+  "episode_20261202_172341_948487_1641f2": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_172341_948487_1641f2.mjb",
+    "sha256": "3b470bd0543b45430164cdc709a17c3330fc7fb9d7bfeb57b9d0500abcd26651",
+    "source_scene_sha256": "ee7002479be35447b725eaac50c2008fa7530e423369137745b70d4ca4b59621"
+  },
+  "episode_20261202_172308_588360_790ea0": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_172308_588360_790ea0.mjb",
+    "sha256": "d0543c19b3921be8fc8084291af51c213e343c8bdd81540b7809429db3e86e56",
+    "source_scene_sha256": "d0450442fbb34429ccb9c2bd6f2e2267ba75b0d2699bf36a3069bd5f85291a96"
+  },
+  "episode_20261202_172401_668579_17359d": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261202_172401_668579_17359d.mjb",
+    "sha256": "7f8d2b9342081bba9fe5b69ffc25f28dbca1bd57e1983c5b70bca6706e9ca1ef",
+    "source_scene_sha256": "b477d53170da1c155b8bf05683ac555a13e88c80be7f54a69448fa234af81572"
+  },
+  "episode_20261201_120646_378539_b4376a": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120646_378539_b4376a.mjb",
+    "sha256": "d0e432a84f807ee1da61746ffc8222eab01cc33be461a5cf3025a673ed7791cb",
+    "source_scene_sha256": "d4e0a194efd9ecf4cb1b073045ea1864f33d6c3c2fae25cc977aaf6ad1606fd9"
+  },
+  "episode_20261201_120758_221317_fff224": {
+    "path": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/stack/four_arx_r5/models/arx_r5/episode_20261201_120758_221317_fff224.mjb",
+    "sha256": "866cd9bb3bf22bd59e245b69c4bed787424342391ff96b9ca58acf338c3c3a41",
+    "source_scene_sha256": "880f10a960c35d332d2b8c0f50d8d37f812bc8874e66afc06e34954f365df41f"
+  }
+}

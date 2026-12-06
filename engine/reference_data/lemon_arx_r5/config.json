@@ -1,0 +1,26 @@
+{
+  "wrapper": "/opt/ego2multi/workspace/code/HumanEgo/lemon_arx_r5_20261201/arx_r5_experiment.py",
+  "model": "/opt/ego2multi/workspace/data/humanego/arx_r5_20261201/arx_r5_calibrated_fingers.xml",
+  "scene": "/opt/ego2multi/workspace/others/humanego/camera_marker_rgb_20261126/realsense_1057/scene",
+  "calibration": "/opt/ego2multi/workspace/others/humanego/two_head_marker_ICT_20261125/eval_fix_calibration_20261125.json",
+  "menagerie": "/opt/ego2multi/workspace/data/humanego/menagerie_79a68d4",
+  "demo": "/opt/ego2multi/workspace/data/humanego/two_head_marker_ICT_20261125/episode_20261112_163618_958226_93cbe6.h5",
+  "mount_xyz": [
+    -0.52,
+    0.49,
+    0
+  ],
+  "mount_yaw_deg": -38,
+  "reverse_jaws": true,
+  "waypoint_profile": {
+    "tilt_deg": 40
+  },
+  "reference_placements": "/opt/ego2multi/workspace/others/humanego/lemon_right_rgbd_benchmark_20261130/eval/panda/rigid/new_single/fixed/resets.json",
+  "humanego_checkpoint": "/opt/ego2multi/workspace/others/humanego/humanego_paper_repro_20261130/lemon_cam0_final/checkpoint/latest.pt",
+  "marker_checkpoint": "/opt/ego2multi/workspace/others/humanego/lemon_right_rgbd_benchmark_20261130/training/policy.pt",
+  "gpus": [
+    1,
+    2,
+    3
+  ]
+}

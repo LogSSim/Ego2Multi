@@ -1,0 +1,1580 @@
+{
+  "recipe": "rectified_letterbox_landmark_checked_body_1118_lama_current_gripper_z_v2",
+  "split": {
+    "train": [
+      "episode_20261112_162117_904061_f61752",
+      "episode_20261112_162136_592848_8564ab",
+      "episode_20261112_162152_977367_ef8421",
+      "episode_20261112_162217_321583_0792cd",
+      "episode_20261112_162231_194105_b73da7",
+      "episode_20261112_162245_194434_b0e1f5",
+      "episode_20261112_162259_914841_b2df3a",
+      "episode_20261112_162315_059391_834c7c",
+      "episode_20261112_162336_283791_731851",
+      "episode_20261112_162352_435947_de1404",
+      "episode_20261112_162413_036480_d9f127",
+      "episode_20261112_162429_860743_1cbf80",
+      "episode_20261112_162542_454352_df839c",
+      "episode_20261112_162558_334909_f4e0d0",
+      "episode_20261112_162621_392305_3c3c71",
+      "episode_20261112_162639_241471_7256c1",
+      "episode_20261112_162656_169984_f8a887",
+      "episode_20261112_162713_243519_3a3bba",
+      "episode_20261112_162732_212752_f7ebea",
+      "episode_20261112_162749_973928_33c57c",
+      "episode_20261112_162813_015198_5d8431",
+      "episode_20261112_162830_552077_5b2c5b",
+      "episode_20261112_162951_020319_cf6537",
+      "episode_20261112_163008_045315_6c8cfe",
+      "episode_20261112_163028_046491_4fdad3",
+      "episode_20261112_163054_768310_6f69e0",
+      "episode_20261112_163109_712347_a4585a",
+      "episode_20261112_163135_913809_be3bf6",
+      "episode_20261112_163151_154587_6dc0a5",
+      "episode_20261112_163210_019325_cd4522",
+      "episode_20261112_163231_964336_a8ae33",
+      "episode_20261112_163258_661866_7be544",
+      "episode_20261112_163319_870686_7c2e62",
+      "episode_20261112_163335_607051_7a0032",
+      "episode_20261112_163355_216033_555fa8",
+      "episode_20261112_163416_320954_48adf4",
+      "episode_20261112_163437_417926_315758",
+      "episode_20261112_163454_106217_e3a379",
+      "episode_20261112_163521_443473_df6dbb",
+      "episode_20261112_163537_964336_178ee5",
+      "episode_20261112_163601_277734_0cba75",
+      "episode_20261112_163634_630948_8c6aed",
+      "episode_20261112_163651_455121_50d9f9",
+      "episode_20261112_163707_993353_d1405d",
+      "episode_20261112_163723_424372_4413a7",
+      "episode_20261112_163742_297042_b81d48",
+      "episode_20261112_163809_010621_bf96e1",
+      "episode_20261112_163824_826580_55186e",
+      "episode_20261112_163842_899243_3e51f4"
+    ],
+    "validation": [
+      "episode_20261112_163618_958226_93cbe6"
+    ]
+  },
+  "counts": {
+    "episode_20261112_162117_904061_f61752": {
+      "episode": "episode_20261112_162117_904061_f61752",
+      "frames": 153,
+      "windows": 103,
+      "ring_xy": [
+        -0.342795083976315,
+        0.04681926406913542
+      ],
+      "valid_depth_fraction": [
+        0.7763480987055016,
+        0.3063088255124056
+      ],
+      "detected_ring_lemon": [
+        103,
+        103
+      ],
+      "head_mask_max_before_after": [
+        0.23788194444444444,
+        0.15928819444444445
+      ],
+      "head_mask_mean_before_after": [
+        0.16534789644012945,
+        0.14251904665587917
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162136_592848_8564ab": {
+      "episode": "episode_20261112_162136_592848_8564ab",
+      "frames": 154,
+      "windows": 104,
+      "ring_xy": [
+        -0.33824984359177274,
+        0.044163839959148354
+      ],
+      "valid_depth_fraction": [
+        0.7536894030448718,
+        0.30496527777777777
+      ],
+      "detected_ring_lemon": [
+        101,
+        104
+      ],
+      "head_mask_max_before_after": [
+        0.26793402777777775,
+        0.1696875
+      ],
+      "head_mask_mean_before_after": [
+        0.15566189236111116,
+        0.14840978899572643
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162152_977367_ef8421": {
+      "episode": "episode_20261112_162152_977367_ef8421",
+      "frames": 167,
+      "windows": 117,
+      "ring_xy": [
+        -0.34256775435868003,
+        0.045556576977919996
+      ],
+      "valid_depth_fraction": [
+        0.7480884971509971,
+        0.3054727564102564
+      ],
+      "detected_ring_lemon": [
+        117,
+        117
+      ],
+      "head_mask_max_before_after": [
+        0.28296875,
+        0.17756944444444445
+      ],
+      "head_mask_mean_before_after": [
+        0.15135535375118706,
+        0.1428491512345679
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162217_321583_0792cd": {
+      "episode": "episode_20261112_162217_321583_0792cd",
+      "frames": 130,
+      "windows": 80,
+      "ring_xy": [
+        -0.34083619772597484,
+        0.04549290283799656
+      ],
+      "valid_depth_fraction": [
+        0.8104618055555556,
+        0.306712890625
+      ],
+      "detected_ring_lemon": [
+        80,
+        80
+      ],
+      "head_mask_max_before_after": [
+        0.22128472222222223,
+        0.15039930555555556
+      ],
+      "head_mask_mean_before_after": [
+        0.13533897569444445,
+        0.12236545138888885
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162231_194105_b73da7": {
+      "episode": "episode_20261112_162231_194105_b73da7",
+      "frames": 124,
+      "windows": 74,
+      "ring_xy": [
+        -0.34144238785422265,
+        0.04470575572617139
+      ],
+      "valid_depth_fraction": [
+        0.7878582488738739,
+        0.3062523460960961
+      ],
+      "detected_ring_lemon": [
+        74,
+        74
+      ],
+      "head_mask_max_before_after": [
+        0.24053819444444444,
+        0.14994791666666665
+      ],
+      "head_mask_mean_before_after": [
+        0.16210679429429428,
+        0.13350975975975973
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162245_194434_b0e1f5": {
+      "episode": "episode_20261112_162245_194434_b0e1f5",
+      "frames": 126,
+      "windows": 76,
+      "ring_xy": [
+        -0.3408630868312355,
+        0.04453838004159186
+      ],
+      "valid_depth_fraction": [
+        0.765961028874269,
+        0.3055295138888889
+      ],
+      "detected_ring_lemon": [
+        76,
+        76
+      ],
+      "head_mask_max_before_after": [
+        0.21446180555555555,
+        0.14956597222222223
+      ],
+      "head_mask_mean_before_after": [
+        0.1409000365497075,
+        0.13198008040935674
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162259_914841_b2df3a": {
+      "episode": "episode_20261112_162259_914841_b2df3a",
+      "frames": 141,
+      "windows": 91,
+      "ring_xy": [
+        -0.33931238434733324,
+        0.044538564930585806
+      ],
+      "valid_depth_fraction": [
+        0.777967032967033,
+        0.30468082264957264
+      ],
+      "detected_ring_lemon": [
+        91,
+        91
+      ],
+      "head_mask_max_before_after": [
+        0.19095486111111112,
+        0.1795138888888889
+      ],
+      "head_mask_mean_before_after": [
+        0.1516739163614164,
+        0.14730788308913315
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162315_059391_834c7c": {
+      "episode": "episode_20261112_162315_059391_834c7c",
+      "frames": 136,
+      "windows": 86,
+      "ring_xy": [
+        -0.3404760215816174,
+        0.04473268069502692
+      ],
+      "valid_depth_fraction": [
+        0.7790877341731266,
+        0.30630511143410855
+      ],
+      "detected_ring_lemon": [
+        86,
+        86
+      ],
+      "head_mask_max_before_after": [
+        0.2881944444444444,
+        0.17074652777777777
+      ],
+      "head_mask_mean_before_after": [
+        0.16688024870801038,
+        0.13792655846253227
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162336_283791_731851": {
+      "episode": "episode_20261112_162336_283791_731851",
+      "frames": 161,
+      "windows": 111,
+      "ring_xy": [
+        -0.34147428700164606,
+        0.04365880517549378
+      ],
+      "valid_depth_fraction": [
+        0.7712035472972973,
+        0.30646099224224227
+      ],
+      "detected_ring_lemon": [
+        111,
+        111
+      ],
+      "head_mask_max_before_after": [
+        0.22237847222222223,
+        0.1478125
+      ],
+      "head_mask_mean_before_after": [
+        0.1486508383383384,
+        0.1303483170670671
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162352_435947_de1404": {
+      "episode": "episode_20261112_162352_435947_de1404",
+      "frames": 154,
+      "windows": 104,
+      "ring_xy": [
+        -0.3400435384779271,
+        0.04349553020845705
+      ],
+      "valid_depth_fraction": [
+        0.7700484107905983,
+        0.3059002737713675
+      ],
+      "detected_ring_lemon": [
+        104,
+        104
+      ],
+      "head_mask_max_before_after": [
+        0.22526041666666666,
+        0.14713541666666666
+      ],
+      "head_mask_mean_before_after": [
+        0.13681189903846144,
+        0.12772803151709397
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162413_036480_d9f127": {
+      "episode": "episode_20261112_162413_036480_d9f127",
+      "frames": 126,
+      "windows": 76,
+      "ring_xy": [
+        -0.33980885297164276,
+        0.04447342361138237
+      ],
+      "valid_depth_fraction": [
+        0.805835846125731,
+        0.3062095668859649
+      ],
+      "detected_ring_lemon": [
+        76,
+        76
+      ],
+      "head_mask_max_before_after": [
+        0.8281944444444445,
+        0.1334375
+      ],
+      "head_mask_mean_before_after": [
+        0.13096742507309939,
+        0.12045801352339178
+      ],
+      "head_mask_over35_before_after": [
+        1,
+        0
+      ]
+    },
+    "episode_20261112_162429_860743_1cbf80": {
+      "episode": "episode_20261112_162429_860743_1cbf80",
+      "frames": 123,
+      "windows": 73,
+      "ring_xy": [
+        -0.33857502998239075,
+        0.044760968942542834
+      ],
+      "valid_depth_fraction": [
+        0.8099191400304414,
+        0.3065922279299848
+      ],
+      "detected_ring_lemon": [
+        73,
+        73
+      ],
+      "head_mask_max_before_after": [
+        0.21819444444444444,
+        0.13892361111111112
+      ],
+      "head_mask_mean_before_after": [
+        0.13774139079147635,
+        0.12208547374429221
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162542_454352_df839c": {
+      "episode": "episode_20261112_162542_454352_df839c",
+      "frames": 152,
+      "windows": 102,
+      "ring_xy": [
+        -0.33697774527845353,
+        0.043978202519660434
+      ],
+      "valid_depth_fraction": [
+        0.8297875816993464,
+        0.3062038739106754
+      ],
+      "detected_ring_lemon": [
+        102,
+        102
+      ],
+      "head_mask_max_before_after": [
+        0.7595486111111112,
+        0.13710069444444445
+      ],
+      "head_mask_mean_before_after": [
+        0.18679840686274507,
+        0.09872583061002183
+      ],
+      "head_mask_over35_before_after": [
+        11,
+        0
+      ]
+    },
+    "episode_20261112_162558_334909_f4e0d0": {
+      "episode": "episode_20261112_162558_334909_f4e0d0",
+      "frames": 158,
+      "windows": 108,
+      "ring_xy": [
+        -0.3411076950582597,
+        0.045613708407329506
+      ],
+      "valid_depth_fraction": [
+        0.8088216949588477,
+        0.30535268775720165
+      ],
+      "detected_ring_lemon": [
+        108,
+        108
+      ],
+      "head_mask_max_before_after": [
+        0.7750868055555555,
+        0.13949652777777777
+      ],
+      "head_mask_mean_before_after": [
+        0.21079700360082307,
+        0.11742460776748974
+      ],
+      "head_mask_over35_before_after": [
+        15,
+        0
+      ]
+    },
+    "episode_20261112_162621_392305_3c3c71": {
+      "episode": "episode_20261112_162621_392305_3c3c71",
+      "frames": 152,
+      "windows": 102,
+      "ring_xy": [
+        -0.3381598882172836,
+        0.04256143160830389
+      ],
+      "valid_depth_fraction": [
+        0.8587949346405229,
+        0.3077406726579521
+      ],
+      "detected_ring_lemon": [
+        102,
+        102
+      ],
+      "head_mask_max_before_after": [
+        0.6738715277777778,
+        0.10847222222222222
+      ],
+      "head_mask_mean_before_after": [
+        0.09345332924836604,
+        0.07994110838779955
+      ],
+      "head_mask_over35_before_after": [
+        1,
+        0
+      ]
+    },
+    "episode_20261112_162639_241471_7256c1": {
+      "episode": "episode_20261112_162639_241471_7256c1",
+      "frames": 167,
+      "windows": 117,
+      "ring_xy": [
+        -0.34455814825785935,
+        0.045780955707907994
+      ],
+      "valid_depth_fraction": [
+        0.8328021130104464,
+        0.30580692070275406
+      ],
+      "detected_ring_lemon": [
+        117,
+        117
+      ],
+      "head_mask_max_before_after": [
+        0.7118576388888889,
+        0.1165625
+      ],
+      "head_mask_mean_before_after": [
+        0.15918165360873693,
+        0.09900833926875596
+      ],
+      "head_mask_over35_before_after": [
+        11,
+        0
+      ]
+    },
+    "episode_20261112_162656_169984_f8a887": {
+      "episode": "episode_20261112_162656_169984_f8a887",
+      "frames": 186,
+      "windows": 136,
+      "ring_xy": [
+        -0.338277731568414,
+        0.04350225125799115
+      ],
+      "valid_depth_fraction": [
+        0.8457912071078432,
+        0.3064778645833333
+      ],
+      "detected_ring_lemon": [
+        136,
+        136
+      ],
+      "head_mask_max_before_after": [
+        0.7706944444444445,
+        0.0992013888888889
+      ],
+      "head_mask_mean_before_after": [
+        0.11869523590686276,
+        0.08436389399509803
+      ],
+      "head_mask_over35_before_after": [
+        1,
+        0
+      ]
+    },
+    "episode_20261112_162713_243519_3a3bba": {
+      "episode": "episode_20261112_162713_243519_3a3bba",
+      "frames": 190,
+      "windows": 140,
+      "ring_xy": [
+        -0.34025920517203123,
+        0.04297273740355237
+      ],
+      "valid_depth_fraction": [
+        0.8457683531746032,
+        0.3055561755952381
+      ],
+      "detected_ring_lemon": [
+        140,
+        140
+      ],
+      "head_mask_max_before_after": [
+        0.7370659722222223,
+        0.10012152777777777
+      ],
+      "head_mask_mean_before_after": [
+        0.09883494543650796,
+        0.08263541666666666
+      ],
+      "head_mask_over35_before_after": [
+        2,
+        0
+      ]
+    },
+    "episode_20261112_162732_212752_f7ebea": {
+      "episode": "episode_20261112_162732_212752_f7ebea",
+      "frames": 144,
+      "windows": 94,
+      "ring_xy": [
+        -0.3371741986109733,
+        0.0435058898443243
+      ],
+      "valid_depth_fraction": [
+        0.8322486332742317,
+        0.3057143912529551
+      ],
+      "detected_ring_lemon": [
+        94,
+        94
+      ],
+      "head_mask_max_before_after": [
+        0.7588888888888888,
+        0.11743055555555555
+      ],
+      "head_mask_mean_before_after": [
+        0.1044837839834515,
+        0.09096409574468084
+      ],
+      "head_mask_over35_before_after": [
+        1,
+        0
+      ]
+    },
+    "episode_20261112_162749_973928_33c57c": {
+      "episode": "episode_20261112_162749_973928_33c57c",
+      "frames": 152,
+      "windows": 102,
+      "ring_xy": [
+        -0.3405643344693924,
+        0.043863947452175214
+      ],
+      "valid_depth_fraction": [
+        0.852885859204793,
+        0.30640063316993466
+      ],
+      "detected_ring_lemon": [
+        102,
+        102
+      ],
+      "head_mask_max_before_after": [
+        0.6782986111111111,
+        0.09682291666666666
+      ],
+      "head_mask_mean_before_after": [
+        0.13086448120915037,
+        0.08392803649237475
+      ],
+      "head_mask_over35_before_after": [
+        8,
+        0
+      ]
+    },
+    "episode_20261112_162813_015198_5d8431": {
+      "episode": "episode_20261112_162813_015198_5d8431",
+      "frames": 146,
+      "windows": 96,
+      "ring_xy": [
+        -0.3365136306561295,
+        0.04460046191712179
+      ],
+      "valid_depth_fraction": [
+        0.8748003472222222,
+        0.30567943431712963
+      ],
+      "detected_ring_lemon": [
+        96,
+        96
+      ],
+      "head_mask_max_before_after": [
+        0.6078645833333334,
+        0.07798611111111112
+      ],
+      "head_mask_mean_before_after": [
+        0.39896629050925925,
+        0.05637677228009259
+      ],
+      "head_mask_over35_before_after": [
+        64,
+        0
+      ]
+    },
+    "episode_20261112_162830_552077_5b2c5b": {
+      "episode": "episode_20261112_162830_552077_5b2c5b",
+      "frames": 174,
+      "windows": 124,
+      "ring_xy": [
+        -0.34255515841118866,
+        0.04706186542449642
+      ],
+      "valid_depth_fraction": [
+        0.8574173947132616,
+        0.30609304995519715
+      ],
+      "detected_ring_lemon": [
+        124,
+        124
+      ],
+      "head_mask_max_before_after": [
+        0.1529340277777778,
+        0.09616319444444445
+      ],
+      "head_mask_mean_before_after": [
+        0.07748473902329753,
+        0.06915434587813622
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_162951_020319_cf6537": {
+      "episode": "episode_20261112_162951_020319_cf6537",
+      "frames": 167,
+      "windows": 117,
+      "ring_xy": [
+        -0.3407633290822958,
+        0.04662454636614681
+      ],
+      "valid_depth_fraction": [
+        0.8448544337606838,
+        0.30586820394112063
+      ],
+      "detected_ring_lemon": [
+        117,
+        117
+      ],
+      "head_mask_max_before_after": [
+        0.6397743055555556,
+        0.09602430555555555
+      ],
+      "head_mask_mean_before_after": [
+        0.16643014007597334,
+        0.07563850308641978
+      ],
+      "head_mask_over35_before_after": [
+        19,
+        0
+      ]
+    },
+    "episode_20261112_163008_045315_6c8cfe": {
+      "episode": "episode_20261112_163008_045315_6c8cfe",
+      "frames": 172,
+      "windows": 122,
+      "ring_xy": [
+        -0.3402990752152316,
+        0.04508066107341502
+      ],
+      "valid_depth_fraction": [
+        0.8451450079690346,
+        0.30656790755919855
+      ],
+      "detected_ring_lemon": [
+        122,
+        122
+      ],
+      "head_mask_max_before_after": [
+        0.6592361111111111,
+        0.09944444444444445
+      ],
+      "head_mask_mean_before_after": [
+        0.11600580601092894,
+        0.0789014116575592
+      ],
+      "head_mask_over35_before_after": [
+        8,
+        0
+      ]
+    },
+    "episode_20261112_163028_046491_4fdad3": {
+      "episode": "episode_20261112_163028_046491_4fdad3",
+      "frames": 176,
+      "windows": 126,
+      "ring_xy": [
+        -0.34162998184125126,
+        0.046475087348121835
+      ],
+      "valid_depth_fraction": [
+        0.8561105599647266,
+        0.3074477788800705
+      ],
+      "detected_ring_lemon": [
+        126,
+        126
+      ],
+      "head_mask_max_before_after": [
+        0.13887152777777778,
+        0.08935763888888888
+      ],
+      "head_mask_mean_before_after": [
+        0.08910328483245154,
+        0.07668237433862432
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163054_768310_6f69e0": {
+      "episode": "episode_20261112_163054_768310_6f69e0",
+      "frames": 168,
+      "windows": 118,
+      "ring_xy": [
+        -0.3413686387258816,
+        0.04640247461049227
+      ],
+      "valid_depth_fraction": [
+        0.836869997645951,
+        0.3059146951506591
+      ],
+      "detected_ring_lemon": [
+        118,
+        118
+      ],
+      "head_mask_max_before_after": [
+        0.088125,
+        0.08881944444444445
+      ],
+      "head_mask_mean_before_after": [
+        0.08150438441619585,
+        0.08175803319209035
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163109_712347_a4585a": {
+      "episode": "episode_20261112_163109_712347_a4585a",
+      "frames": 147,
+      "windows": 97,
+      "ring_xy": [
+        -0.34009904908514255,
+        0.04485733229633326
+      ],
+      "valid_depth_fraction": [
+        0.8590490764604811,
+        0.30595611397479955
+      ],
+      "detected_ring_lemon": [
+        97,
+        97
+      ],
+      "head_mask_max_before_after": [
+        0.07491319444444444,
+        0.07491319444444444
+      ],
+      "head_mask_mean_before_after": [
+        0.06648303264604812,
+        0.06685602806414662
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163135_913809_be3bf6": {
+      "episode": "episode_20261112_163135_913809_be3bf6",
+      "frames": 139,
+      "windows": 89,
+      "ring_xy": [
+        -0.3389168489162468,
+        0.046392787773178415
+      ],
+      "valid_depth_fraction": [
+        0.8661200842696629,
+        0.3054609472534332
+      ],
+      "detected_ring_lemon": [
+        89,
+        89
+      ],
+      "head_mask_max_before_after": [
+        0.6491319444444444,
+        0.08184027777777778
+      ],
+      "head_mask_mean_before_after": [
+        0.07920685081148564,
+        0.062031054931335865
+      ],
+      "head_mask_over35_before_after": [
+        2,
+        0
+      ]
+    },
+    "episode_20261112_163151_154587_6dc0a5": {
+      "episode": "episode_20261112_163151_154587_6dc0a5",
+      "frames": 134,
+      "windows": 84,
+      "ring_xy": [
+        -0.3376704215643252,
+        0.0447822579967066
+      ],
+      "valid_depth_fraction": [
+        0.8615490658068783,
+        0.30768353174603175
+      ],
+      "detected_ring_lemon": [
+        84,
+        84
+      ],
+      "head_mask_max_before_after": [
+        0.65328125,
+        0.09182291666666667
+      ],
+      "head_mask_mean_before_after": [
+        0.09306072255291,
+        0.07252500826719574
+      ],
+      "head_mask_over35_before_after": [
+        1,
+        0
+      ]
+    },
+    "episode_20261112_163210_019325_cd4522": {
+      "episode": "episode_20261112_163210_019325_cd4522",
+      "frames": 190,
+      "windows": 140,
+      "ring_xy": [
+        -0.3360331088886052,
+        0.041774453765686115
+      ],
+      "valid_depth_fraction": [
+        0.8624546130952381,
+        0.30570163690476193
+      ],
+      "detected_ring_lemon": [
+        140,
+        140
+      ],
+      "head_mask_max_before_after": [
+        0.07345486111111112,
+        0.07345486111111112
+      ],
+      "head_mask_mean_before_after": [
+        0.06404947916666666,
+        0.0643531746031746
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163231_964336_a8ae33": {
+      "episode": "episode_20261112_163231_964336_a8ae33",
+      "frames": 177,
+      "windows": 127,
+      "ring_xy": [
+        -0.3425803439720727,
+        0.048207795679405044
+      ],
+      "valid_depth_fraction": [
+        0.8388687937445319,
+        0.3055461231408574
+      ],
+      "detected_ring_lemon": [
+        127,
+        127
+      ],
+      "head_mask_max_before_after": [
+        0.08890625,
+        0.08965277777777778
+      ],
+      "head_mask_mean_before_after": [
+        0.07990061789151354,
+        0.07997142935258089
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163258_661866_7be544": {
+      "episode": "episode_20261112_163258_661866_7be544",
+      "frames": 142,
+      "windows": 92,
+      "ring_xy": [
+        -0.3320249307962143,
+        0.048065409301414605
+      ],
+      "valid_depth_fraction": [
+        0.8984756189613526,
+        0.30695897493961355
+      ],
+      "detected_ring_lemon": [
+        92,
+        92
+      ],
+      "head_mask_max_before_after": [
+        0.185,
+        0.044409722222222225
+      ],
+      "head_mask_mean_before_after": [
+        0.11321784420289856,
+        0.039771097524154586
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163319_870686_7c2e62": {
+      "episode": "episode_20261112_163319_870686_7c2e62",
+      "frames": 137,
+      "windows": 87,
+      "ring_xy": [
+        -0.3406459040802631,
+        0.04711567229930479
+      ],
+      "valid_depth_fraction": [
+        0.8375977809706258,
+        0.30582195881226054
+      ],
+      "detected_ring_lemon": [
+        87,
+        87
+      ],
+      "head_mask_max_before_after": [
+        0.6731597222222222,
+        0.10506944444444444
+      ],
+      "head_mask_mean_before_after": [
+        0.1501089559386973,
+        0.08332136015325671
+      ],
+      "head_mask_over35_before_after": [
+        10,
+        0
+      ]
+    },
+    "episode_20261112_163335_607051_7a0032": {
+      "episode": "episode_20261112_163335_607051_7a0032",
+      "frames": 178,
+      "windows": 128,
+      "ring_xy": [
+        -0.3391891636676576,
+        0.044761474747425145
+      ],
+      "valid_depth_fraction": [
+        0.8456952582465278,
+        0.30687201605902775
+      ],
+      "detected_ring_lemon": [
+        128,
+        128
+      ],
+      "head_mask_max_before_after": [
+        0.6798263888888889,
+        0.10868055555555556
+      ],
+      "head_mask_mean_before_after": [
+        0.10292100694444442,
+        0.08109334309895835
+      ],
+      "head_mask_over35_before_after": [
+        5,
+        0
+      ]
+    },
+    "episode_20261112_163355_216033_555fa8": {
+      "episode": "episode_20261112_163355_216033_555fa8",
+      "frames": 140,
+      "windows": 90,
+      "ring_xy": [
+        -0.33996407619487895,
+        0.043119520731076236
+      ],
+      "valid_depth_fraction": [
+        0.8514863040123457,
+        0.3066128472222222
+      ],
+      "detected_ring_lemon": [
+        90,
+        90
+      ],
+      "head_mask_max_before_after": [
+        0.08305555555555555,
+        0.08305555555555555
+      ],
+      "head_mask_mean_before_after": [
+        0.07360898919753085,
+        0.07387500000000001
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163416_320954_48adf4": {
+      "episode": "episode_20261112_163416_320954_48adf4",
+      "frames": 153,
+      "windows": 103,
+      "ring_xy": [
+        -0.3390901245841525,
+        0.043910891568515534
+      ],
+      "valid_depth_fraction": [
+        0.8633935072815534,
+        0.30538919228694716
+      ],
+      "detected_ring_lemon": [
+        103,
+        103
+      ],
+      "head_mask_max_before_after": [
+        0.2769270833333333,
+        0.07088541666666667
+      ],
+      "head_mask_mean_before_after": [
+        0.06564472087378644,
+        0.06386175161812295
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163437_417926_315758": {
+      "episode": "episode_20261112_163437_417926_315758",
+      "frames": 163,
+      "windows": 113,
+      "ring_xy": [
+        -0.343398758103984,
+        0.047637936343488854
+      ],
+      "valid_depth_fraction": [
+        0.8539150073746312,
+        0.3050410213864307
+      ],
+      "detected_ring_lemon": [
+        113,
+        113
+      ],
+      "head_mask_max_before_after": [
+        0.6553819444444444,
+        0.1000173611111111
+      ],
+      "head_mask_mean_before_after": [
+        0.08445412364798426,
+        0.0744364552605703
+      ],
+      "head_mask_over35_before_after": [
+        1,
+        0
+      ]
+    },
+    "episode_20261112_163454_106217_e3a379": {
+      "episode": "episode_20261112_163454_106217_e3a379",
+      "frames": 156,
+      "windows": 106,
+      "ring_xy": [
+        -0.34168122978553417,
+        0.04619545969416183
+      ],
+      "valid_depth_fraction": [
+        0.8507758451257862,
+        0.3053034918763103
+      ],
+      "detected_ring_lemon": [
+        106,
+        106
+      ],
+      "head_mask_max_before_after": [
+        0.08364583333333334,
+        0.08364583333333334
+      ],
+      "head_mask_mean_before_after": [
+        0.07705106787211742,
+        0.0773050969601677
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163521_443473_df6dbb": {
+      "episode": "episode_20261112_163521_443473_df6dbb",
+      "frames": 168,
+      "windows": 118,
+      "ring_xy": [
+        -0.34164894542599333,
+        0.046163064600870066
+      ],
+      "valid_depth_fraction": [
+        0.8466459216101695,
+        0.30645745056497176
+      ],
+      "detected_ring_lemon": [
+        118,
+        118
+      ],
+      "head_mask_max_before_after": [
+        0.12383680555555555,
+        0.09482638888888889
+      ],
+      "head_mask_mean_before_after": [
+        0.08208877707156305,
+        0.08112273422787192
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163537_964336_178ee5": {
+      "episode": "episode_20261112_163537_964336_178ee5",
+      "frames": 165,
+      "windows": 115,
+      "ring_xy": [
+        -0.3396007711902542,
+        0.04669676031981064
+      ],
+      "valid_depth_fraction": [
+        0.8545335144927536,
+        0.3065421195652174
+      ],
+      "detected_ring_lemon": [
+        113,
+        115
+      ],
+      "head_mask_max_before_after": [
+        0.13604166666666667,
+        0.09111111111111111
+      ],
+      "head_mask_mean_before_after": [
+        0.084332729468599,
+        0.07670591787439612
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163601_277734_0cba75": {
+      "episode": "episode_20261112_163601_277734_0cba75",
+      "frames": 190,
+      "windows": 140,
+      "ring_xy": [
+        -0.3416306170234675,
+        0.046727387103373055
+      ],
+      "valid_depth_fraction": [
+        0.8352461557539682,
+        0.30645585317460317
+      ],
+      "detected_ring_lemon": [
+        140,
+        140
+      ],
+      "head_mask_max_before_after": [
+        0.7064583333333333,
+        0.10579861111111111
+      ],
+      "head_mask_mean_before_after": [
+        0.21941096230158721,
+        0.08889087301587305
+      ],
+      "head_mask_over35_before_after": [
+        29,
+        0
+      ]
+    },
+    "episode_20261112_163618_958226_93cbe6": {
+      "episode": "episode_20261112_163618_958226_93cbe6",
+      "frames": 167,
+      "windows": 117,
+      "ring_xy": [
+        -0.34300007409983635,
+        0.04697953371740041
+      ],
+      "valid_depth_fraction": [
+        0.844054042022792,
+        0.30643162393162393
+      ],
+      "detected_ring_lemon": [
+        117,
+        117
+      ],
+      "head_mask_max_before_after": [
+        0.69953125,
+        0.09666666666666666
+      ],
+      "head_mask_mean_before_after": [
+        0.16586731362773016,
+        0.08542482787274452
+      ],
+      "head_mask_over35_before_after": [
+        15,
+        0
+      ]
+    },
+    "episode_20261112_163634_630948_8c6aed": {
+      "episode": "episode_20261112_163634_630948_8c6aed",
+      "frames": 154,
+      "windows": 104,
+      "ring_xy": [
+        -0.34339048308893305,
+        0.04771920388663266
+      ],
+      "valid_depth_fraction": [
+        0.8308019497863248,
+        0.3056503739316239
+      ],
+      "detected_ring_lemon": [
+        104,
+        104
+      ],
+      "head_mask_max_before_after": [
+        0.1411111111111111,
+        0.10171875
+      ],
+      "head_mask_mean_before_after": [
+        0.09098290598290601,
+        0.09031800881410258
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163651_455121_50d9f9": {
+      "episode": "episode_20261112_163651_455121_50d9f9",
+      "frames": 157,
+      "windows": 107,
+      "ring_xy": [
+        -0.34261430622460887,
+        0.04595454765387649
+      ],
+      "valid_depth_fraction": [
+        0.8361511876947041,
+        0.3063316134475597
+      ],
+      "detected_ring_lemon": [
+        107,
+        107
+      ],
+      "head_mask_max_before_after": [
+        0.71828125,
+        0.10380208333333334
+      ],
+      "head_mask_mean_before_after": [
+        0.10641501168224299,
+        0.09096849039460017
+      ],
+      "head_mask_over35_before_after": [
+        1,
+        0
+      ]
+    },
+    "episode_20261112_163707_993353_d1405d": {
+      "episode": "episode_20261112_163707_993353_d1405d",
+      "frames": 133,
+      "windows": 83,
+      "ring_xy": [
+        -0.34233071847095703,
+        0.04726211498988393
+      ],
+      "valid_depth_fraction": [
+        0.8333260123828647,
+        0.305625
+      ],
+      "detected_ring_lemon": [
+        83,
+        83
+      ],
+      "head_mask_max_before_after": [
+        0.09690972222222222,
+        0.09756944444444444
+      ],
+      "head_mask_mean_before_after": [
+        0.08698376840696118,
+        0.08722033969210172
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    },
+    "episode_20261112_163723_424372_4413a7": {
+      "episode": "episode_20261112_163723_424372_4413a7",
+      "frames": 156,
+      "windows": 106,
+      "ring_xy": [
+        -0.33985948989719006,
+        0.04501371313237014
+      ],
+      "valid_depth_fraction": [
+        0.8461653236373166,
+        0.30604183045073374
+      ],
+      "detected_ring_lemon": [
+        106,
+        106
+      ],
+      "head_mask_max_before_after": [
+        0.70109375,
+        0.09947916666666666
+      ],
+      "head_mask_mean_before_after": [
+        0.12060829402515716,
+        0.08077699161425576
+      ],
+      "head_mask_over35_before_after": [
+        6,
+        0
+      ]
+    },
+    "episode_20261112_163742_297042_b81d48": {
+      "episode": "episode_20261112_163742_297042_b81d48",
+      "frames": 165,
+      "windows": 115,
+      "ring_xy": [
+        -0.34215239519415863,
+        0.047578863372356214
+      ],
+      "valid_depth_fraction": [
+        0.8283230676328502,
+        0.3064618055555556
+      ],
+      "detected_ring_lemon": [
+        115,
+        115
+      ],
+      "head_mask_max_before_after": [
+        0.7206076388888889,
+        0.11359375
+      ],
+      "head_mask_mean_before_after": [
+        0.23856083937198072,
+        0.09544459541062804
+      ],
+      "head_mask_over35_before_after": [
+        26,
+        0
+      ]
+    },
+    "episode_20261112_163809_010621_bf96e1": {
+      "episode": "episode_20261112_163809_010621_bf96e1",
+      "frames": 139,
+      "windows": 89,
+      "ring_xy": [
+        -0.3416242134994886,
+        0.04485089450167569
+      ],
+      "valid_depth_fraction": [
+        0.8497466058052434,
+        0.30673572097378277
+      ],
+      "detected_ring_lemon": [
+        89,
+        89
+      ],
+      "head_mask_max_before_after": [
+        0.7215972222222222,
+        0.10371527777777778
+      ],
+      "head_mask_mean_before_after": [
+        0.16734453027465662,
+        0.07755071785268416
+      ],
+      "head_mask_over35_before_after": [
+        13,
+        0
+      ]
+    },
+    "episode_20261112_163824_826580_55186e": {
+      "episode": "episode_20261112_163824_826580_55186e",
+      "frames": 137,
+      "windows": 87,
+      "ring_xy": [
+        -0.3406974584178126,
+        0.04543124527888093
+      ],
+      "valid_depth_fraction": [
+        0.8450584690293742,
+        0.3060057471264368
+      ],
+      "detected_ring_lemon": [
+        87,
+        87
+      ],
+      "head_mask_max_before_after": [
+        0.6669270833333333,
+        0.11831597222222222
+      ],
+      "head_mask_mean_before_after": [
+        0.20451189335887623,
+        0.08551265166028098
+      ],
+      "head_mask_over35_before_after": [
+        19,
+        0
+      ]
+    },
+    "episode_20261112_163842_899243_3e51f4": {
+      "episode": "episode_20261112_163842_899243_3e51f4",
+      "frames": 154,
+      "windows": 104,
+      "ring_xy": [
+        -0.34168234548875387,
+        0.04628373562550894
+      ],
+      "valid_depth_fraction": [
+        0.8443546340811966,
+        0.3063037526709402
+      ],
+      "detected_ring_lemon": [
+        104,
+        104
+      ],
+      "head_mask_max_before_after": [
+        0.1453472222222222,
+        0.09192708333333334
+      ],
+      "head_mask_mean_before_after": [
+        0.08824252136752134,
+        0.08127086672008545
+      ],
+      "head_mask_over35_before_after": [
+        0,
+        0
+      ]
+    }
+  },
+  "head": "data/head_left_rgb and data/head_depth_m, original ZED 13730344 recordings",
+  "right": "MuJoCo side optical RGB and optical Z at the calibrated 640x480 camera, aligned to recorded pose/time",
+  "right_camera_serial": "260422274875",
+  "right_camera_sha256": "f964d48ecc68d269170ac9898312e6ac21cbb2f2527f7569a5dcb3fd0bc6cf33",
+  "head_recordings": "/opt/ego2multi/workspace/data/humanego/1112_50",
+  "body_masks": "/opt/ego2multi/workspace/others/humanego/1112_50_new_skill_1118_20261119/data/head/ours",
+  "landmark_source": "/opt/ego2multi/workspace/others/humanego/new_skill_1118/baseline_cache/episodes",
+  "render_source": "/opt/ego2multi/workspace/data/humanego/two_head_marker_ICT_20261125",
+  "scene": "/opt/ego2multi/workspace/others/humanego/camera_marker_rgb_20261126/realsense_1057/scene",
+  "lama_sha256": "1faef5301d78db7dda502fe59966957ec4b79dd64e16f03ed96913c7a4eb68d6",
+  "scene_sha256": "21a320e18cd945eae0e8bf42cd12ebec958ed6665ac5257741a16f6ff0a43e97",
+  "view_order": [
+    "recorded_head_left",
+    "rendered_fixed_right"
+  ],
+  "frame": "desk_marker",
+  "horizon": 50,
+  "shard_sha256": {
+    "episode_20261112_162117_904061_f61752": "dbc7124d0c8b8e6b028f33020d08f75aef874b83a10f73ecb9fbfa17914ce1d5",
+    "episode_20261112_162136_592848_8564ab": "ab4edb490eef3a232c168ac8281d4d0ddd4d8af49a008684732f5cba38e0519c",
+    "episode_20261112_162152_977367_ef8421": "a8c66e1170e0f9267b72d822e7f2ec9f638398d2a89930eb23863c526617dded",
+    "episode_20261112_162217_321583_0792cd": "7decd5f1c19521ae35729aa16c535ed1f16ce90b5577d4ffa584c08c6c1e4379",
+    "episode_20261112_162231_194105_b73da7": "76787e983a4403d2b451abd91642cd15a1ca960ea0dd49ce663136aa7ac03f8a",
+    "episode_20261112_162245_194434_b0e1f5": "2db64db3abbf8433cf21a2060bc07295066cbc90bead139c53c8ae7712aaa516",
+    "episode_20261112_162259_914841_b2df3a": "4c4852166f3d944ff5cb1fb0747d87ab31044531525fc89ea4500250f99502d8",
+    "episode_20261112_162315_059391_834c7c": "85f9d0b4a7e71a42e30417d8b9dd8e4da1430e8fac24abc2c9a7ebba4402404a",
+    "episode_20261112_162336_283791_731851": "93a0d5e330c73ce3d332a83e5225a14df66a70af6670f2d761b3a1ccf7ee73cb",
+    "episode_20261112_162352_435947_de1404": "db6ec5ee28f0a852970b51a292b8f98775402aa69267951480f4c47d4fae00f4",
+    "episode_20261112_162413_036480_d9f127": "262fc0837599ab3fdd65127bb00cf430b9ef0615f8ec5baa4afe770163016198",
+    "episode_20261112_162429_860743_1cbf80": "48bb4bd7419bbd1b591a1fd7b162577dbc6a31191173e42d212fbe959e15eb0f",
+    "episode_20261112_162542_454352_df839c": "d9437cb18865ddd322922cc068260971cf13b4f64dc61da87e564726abf31c6e",
+    "episode_20261112_162558_334909_f4e0d0": "bd4b23b7e796b617b61582ff1d3b51a240fda44eb2093c58662e8de3748c15ca",
+    "episode_20261112_162621_392305_3c3c71": "279f91606f6ef9b15f5e67265589facdbb4d708407ba14cf97a7a6dddcb5d8ba",
+    "episode_20261112_162639_241471_7256c1": "daab925c0533be9d26abaacfa130eeb91ea1b0d15580f4128bd4abe4c9e5ba89",
+    "episode_20261112_162656_169984_f8a887": "650042a709290b8d947946cfc0dad5731ce6de65e79f259c9d7de0cb19bdce01",
+    "episode_20261112_162713_243519_3a3bba": "ee81fb3034afdf39ed646b7390d374b631004400c344535d296296f9bffce148",
+    "episode_20261112_162732_212752_f7ebea": "799a22a127aa7f58eed182ac3701926db1cdd964ec387553d86f64e8be8d862f",
+    "episode_20261112_162749_973928_33c57c": "fd8651b88ab8fc792d8719c8eae37d102680b5271d4577664db7bb4b4c9194fb",
+    "episode_20261112_162813_015198_5d8431": "897d9f3283bf8a498a7daa470ee3bce7b49fc57d58010e26d8b472ea849a9630",
+    "episode_20261112_162830_552077_5b2c5b": "f3d7fd17d77c0326165e8e88763294ff13853e60792bcfd598b05fc2e4f60ace",
+    "episode_20261112_162951_020319_cf6537": "04d6ca9aedd56dbd32474b911ec83a68f822a63d2c44e1fdb0a212ae9818d058",
+    "episode_20261112_163008_045315_6c8cfe": "1e3a7d2735e10f22fe563defbf92f10a5ead2d1c1f8231df57f806dcacb5ae2c",
+    "episode_20261112_163028_046491_4fdad3": "c37c7f73830c224572fe689dd195bbe52598c478dbc462de193a559470f0cb6d",
+    "episode_20261112_163054_768310_6f69e0": "80ffd75ac7620e999bae89727ddfaad3adfe5b1e79662583c303ab2d8013bdcd",
+    "episode_20261112_163109_712347_a4585a": "5e9c730cbcb234429fa7a9484ac8f522ec382b0deae672048ac954883370c3b8",
+    "episode_20261112_163135_913809_be3bf6": "2a01fbccebde877b492af23503a3648145379d8c16b955731504701b738afc8c",
+    "episode_20261112_163151_154587_6dc0a5": "a73b99a18fdd522bbcc1dca897741394bfb14d89723457d779e2d932561ff4ef",
+    "episode_20261112_163210_019325_cd4522": "3bd2e7902159887a8f06dfe1287dd7a5e4bb8a5c712934126450646c8cbe2ecb",
+    "episode_20261112_163231_964336_a8ae33": "1e7bed70bdbcf30689f8fa2e1bd204b6ad77dfc55083472cd72d49fbbb33690a",
+    "episode_20261112_163258_661866_7be544": "40faabddebad229c859ba7ba3e830b0115ef89311d859c0fc88e69df6abf5b92",
+    "episode_20261112_163319_870686_7c2e62": "c4219c9be445cb4c5741327139ca991e3f7d267436452ea4230dc90da4914c88",
+    "episode_20261112_163335_607051_7a0032": "04c3188d4b2a2e421dfe75bc0d36799512400249de07e50e181451366e0ee4b6",
+    "episode_20261112_163355_216033_555fa8": "a5000fc0a7120d080078a637ac2e8b532bbaef5fb6a79670d3aebc97421064af",
+    "episode_20261112_163416_320954_48adf4": "2c82dfb64590b4e929e28541d50ba9f9e0c5387995efab344ecc17290d1d2ced",
+    "episode_20261112_163437_417926_315758": "886711f5be622a139b25a841497708e086dc6ed4edbef41b45674c94e217e03b",
+    "episode_20261112_163454_106217_e3a379": "cd90f7591f944bb10152b573dacc947e0b4a70d8a3331df1703b18606bab32dd",
+    "episode_20261112_163521_443473_df6dbb": "ca99c5fa39549d11b66ef09fcb2c37d4f23db6dc1c872879cbbba7408d27ac95",
+    "episode_20261112_163537_964336_178ee5": "cb2fef30e154b80c2b82be5f9515a58cc1f60eb60d819717bae8061417ede523",
+    "episode_20261112_163601_277734_0cba75": "169438204fd1161075deee132e36a4f7c3b19e5dedc5119c5666a42812a73066",
+    "episode_20261112_163618_958226_93cbe6": "0c9c77e181cdaaa9d067b022b80caef09383fa8227d9ee26b0a4d34b6ea89905",
+    "episode_20261112_163634_630948_8c6aed": "9dca8b6d16aea3da5cbe8b7aec9f44dd7f175b69fc7ca762c3cf5fb62d32c981",
+    "episode_20261112_163651_455121_50d9f9": "d8658dc29779987dc3ddfc46170d814dc0b1f86319f8889f76c753fb0fa6c456",
+    "episode_20261112_163707_993353_d1405d": "c59c6e5289113244a12ad340ced9b79a8f9b68e98819c2bb091d5e793f9d37d7",
+    "episode_20261112_163723_424372_4413a7": "a70bf05b8bdfe2aff787eaf877b3854f786038d20944a0b87a896ae32b917530",
+    "episode_20261112_163742_297042_b81d48": "606a052c5553e61714e6c22769eac38632fa7738e835d47e68fb867ee83380f1",
+    "episode_20261112_163809_010621_bf96e1": "208581f539e3de327f5b0b1bbf90569e7dd859800ac868a59a9edd8d3d281fb7",
+    "episode_20261112_163824_826580_55186e": "9fac77440df6b8090b7de2d2446502c72dc82e3ef487115ea51ac43aa56d4ae1",
+    "episode_20261112_163842_899243_3e51f4": "be52986eb4326c9f83471372aa15d9103afa3d4d432d31acb6ad35d02e1634b8"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "state": "complete",
+  "epoch": 16,
+  "steps": 1296,
+  "sha256": "6f9b9c516d44d165511ebf5bb3c045526492c544fd5ef8e32ae236b85d314ff3",
+  "training_windows": 5123,
+  "validation_windows": 117
+}

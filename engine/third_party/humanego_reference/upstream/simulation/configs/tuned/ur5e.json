@@ -1,0 +1,90 @@
+{
+ "robot": "ur5e",
+ "autotune_run": "ur5e_v3",
+ "chosen": "batch1_0.911",
+ "requires": {
+  "control.grasp_assist.enabled": true
+ },
+ "held_out": {
+  "n_scenes": 24,
+  "seed": 7777,
+  "per_arm": 0.833,
+  "per_side": {
+   "right": 0.958,
+   "left": 0.708
+  },
+  "both": 0.667
+ },
+ "params": {
+  "control.grasp_assist.lateral_gain": 0.9524575250744156,
+  "control.grasp_assist.along_max": 0.019504986238460597,
+  "control.grasp_assist.height_max": -0.0007266144129390167,
+  "control.grasp_assist.arrive_tol": 0.009657319643796574,
+  "control.grasp_assist.close_hold": 0.5296016694440897,
+  "control.grasp_assist.regrasp_max": 2,
+  "control.grasp_assist.retry_lower": 0.0027174007212013803,
+  "control.grasp_assist.retry_inward": 0.010250978101764306,
+  "control.alpha": 0.5279328671327562,
+  "control.duration_smooth_param": 9.298307923497445,
+  "control.tcp_offset": -0.003624210657760564,
+  "control.tool_pitch_deg": 6.837762421160271,
+  "control.grasp_threshold": 0.5115026326297095,
+  "control.grasp_assist.q_empty": 0.08730146378264417,
+  "control.release.place_down": true,
+  "control.release.margin": 0.03,
+  "control.release.lift": 0.08
+ },
+ "note": "release: set the bread down 3 cm above its resting height, open, lift the open hand 8 cm, then go home Re-checked on physics v2 at the measured table height: the re-tune (ur5e_v4) found nothing better (best candidate 0.833 = current 0.833 per arm, seed 7777), so these parameters are kept.",
+ "final": {
+  "n_scenes": 100,
+  "seed": 9001,
+  "per_arm": 0.76,
+  "per_side": {
+   "right": 0.99,
+   "left": 0.53
+  },
+  "both": 0.53,
+  "per_arm_wilson95": [
+   0.696,
+   0.814
+  ],
+  "label": "reserved test set"
+ },
+ "final_production": {
+  "n_scenes": 100,
+  "seed": 9001,
+  "per_arm": 0.575,
+  "per_side": {
+   "right": 0.86,
+   "left": 0.29
+  },
+  "both": 0.22,
+  "per_arm_wilson95": [
+   0.506,
+   0.641
+  ]
+ },
+ "final_robustness": {
+  "clean": {
+   "per_arm": 0.76,
+   "wilson95": [
+    0.696,
+    0.814
+   ]
+  },
+  "masks": {
+   "per_arm": 0.75,
+   "wilson95": [
+    0.686,
+    0.805
+   ]
+  },
+  "all": {
+   "per_arm": 0.765,
+   "wilson95": [
+    0.702,
+    0.818
+   ]
+  }
+ }
+}

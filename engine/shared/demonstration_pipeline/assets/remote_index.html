@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1118 · H20 点云回放</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#09111c;color:#edf5ff;font:14px/1.5 system-ui;height:100vh;display:flex;flex-direction:column}header{background:#17273b;padding:12px 18px}h1{margin:0;font-size:20px}header p{margin:3px 0;color:#aac5df}nav{padding:10px 18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}select,button{background:#243b55;color:white;border:1px solid #4b6481;border-radius:4px;padding:6px 10px;font:inherit}#episode{max-width:460px}#progress{color:#74dfb3}main{flex:1;min-height:400px;position:relative}iframe{width:100%;height:100%;border:0;position:absolute}#pending{padding:50px 25px;text-align:center;color:#aac5df}small{color:#aac5df}</style>
+<header><h1>1118 · 双目中点＋HaWoR 捏取姿态</h1><p>H20 · 50 条采集 · FIX / HEAD 独立处理 · 实测深度点云与同步夹爪回放</p></header>
+<nav><button id="prev">上一条</button><label>采集 <select id="episode"></select></label><button id="next">下一条</button><label>相机 <select id="camera"><option value="fix">FIX 固定相机</option><option value="head">HEAD 头戴相机</option></select></label><span id="progress">读取处理进度…</span></nav>
+<main><div id="pending">该条数据正在处理中，完成后会自动显示。</div><iframe id="viewer" title="同步点云与 RGB 回放" hidden></iframe></main>
+<script>
+(()=>{'use strict';const el=id=>document.getElementById(id);let manifest=null,current='';
+function show(){if(!manifest)return;const episode=el('episode').value,camera=el('camera').value,task=manifest.tasks?.[episode+'_'+camera];el('prev').disabled=el('episode').selectedIndex<=0;el('next').disabled=el('episode').selectedIndex>=el('episode').options.length-1;
+if(task?.status==='complete'&&task.viewer){const url=task.viewer;if(current!==url){el('viewer').src=url;current=url}el('viewer').hidden=false;el('pending').hidden=true}else{el('viewer').hidden=true;el('pending').hidden=false;el('pending').textContent=task?.status==='failed'?'该条处理失败，请查看处理状态。':'该条数据正在处理中，完成后会自动显示。'}}
+async function refresh(){try{const response=await fetch('status.json',{cache:'no-store'});if(!response.ok)throw Error(response.status);manifest=await response.json();if(!el('episode').options.length){manifest.episodes.forEach((episode,i)=>{const option=document.createElement('option');option.value=episode;option.textContent=`${i+1}. ${episode}`;el('episode').append(option)})}el('progress').textContent=`已完成 ${manifest.completed_camera_episodes} / ${manifest.expected_camera_episodes} 个相机片段`+(manifest.failed_camera_episodes?` · ${manifest.failed_camera_episodes} 个失败`:'')+(manifest.phase==='complete'?' · 全批完成':'');show()}catch(error){el('progress').textContent='等待任务发布进度…'}}
+el('episode').onchange=show;el('camera').onchange=show;el('prev').onclick=()=>{el('episode').selectedIndex--;show()};el('next').onclick=()=>{el('episode').selectedIndex++;show()};refresh();setInterval(refresh,10000);
+})();
+</script></html>

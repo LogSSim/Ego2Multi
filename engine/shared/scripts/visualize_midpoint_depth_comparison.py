@@ -1,0 +1,416 @@
+#!/usr/bin/env python3
+"""Compare saved fused and direct 2D-midpoint/depth positions on ZED RGB.
+
+All columns use the same image, fixed episode crop, orientation, and opening.
+Direct estimates have no fallback. A valid depth is a numerical observation of
+the visible surface, not evidence that the pixel belongs to the hand.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+
+import cv2
+import numpy as np
+import yaml
+
+from visualize_continuous_gripper import geometry, line, project, text, AXIS_COLORS
+from visualize_wilor_thumb_index import validate_video
+
+ROOT = Path(__file__).resolve().parents[1]
+WIDTH, HEIGHT, PW, PH, FPS = 1920, 1120, 640, 360, 15
+BG, WHITE, MUTED = (26, 22, 18), (243, 244, 242), (180, 174, 159)
+BAD, THUMB, INDEX, MID = (85, 85, 248), (65, 160, 254), (242, 145, 60), (240, 233, 85)
+METHODS = [('baseline', 'Existing depth fusion', (70, 166, 250)),
+           ('center', '2D midpoint | single depth pixel', (220, 158, 231)),
+           ('patch', '2D midpoint | robust 7x7 depth', (207, 222, 63))]
+DEPTH_MIN, DEPTH_MAX = .2, 1.2
+
+
+def pixel(uv, crop, width=PW, height=PH):
+    return (np.asarray(uv) - crop[:2]) * np.array([width, height]) / crop[2:]
+
+
+def marker(image, p, color, radius=5, hollow=False):
+    if np.isfinite(p).all() and np.max(np.abs(p)) < 10000:
+        xy = tuple(np.rint(p).astype(int))
+        cv2.circle(image, xy, radius + 2, (15, 15, 15), -1, cv2.LINE_AA)
+        cv2.circle(image, xy, radius, color, 2 if hollow else -1, cv2.LINE_AA)
+
+
+def fixed_crop(points, shape, padding, min_width):
+    h, w = shape[:2]
+    points = np.asarray(points).reshape(-1, 2)
+    points = points[np.isfinite(points).all(axis=1)]
+    if not len(points):
+        return np.array([0., 0., float(w), float(h)])
+    lo, hi = points.min(axis=0) - padding, points.max(axis=0) + padding
+    cw = min(float(w), max(float(min_width), hi[0] - lo[0], (hi[1] - lo[1]) * PW / PH))
+    ch = cw * PH / PW
+    if ch > h:
+        ch, cw = float(h), float(h) * PW / PH
+    xy = np.clip((lo + hi) / 2 - [cw / 2, ch / 2], [0, 0], [w - cw, h - ch])
+    return np.array([*xy, cw, ch])
+
+
+def choose_crops(d, shape, cfg):
+    hand = np.concatenate([d[k] for k in ('uv_thumb_px', 'uv_index_px', 'uv_midpoint_px')])
+    visible_hand = hand[np.isfinite(hand).all(axis=1)]
+    points = [visible_hand]
+    for key, _, _ in METHODS:
+        for row in np.flatnonzero(d[f'{key}_valid']):
+            R = d['orientation_matrix'][row]
+            if not np.isfinite(R).all():
+                continue
+            T = np.eye(4)
+            T[:3, :3], T[:3, 3] = R, d[f'{key}_xyz_m'][row]
+            pts = project(geometry(T, cfg['visualkpts_gripper_width_max'], cfg), d['camera_matrix'])
+            if np.isfinite(pts).all() and np.max(np.abs(pts)) < 5000:
+                points.append(pts)
+    return (fixed_crop(np.concatenate(points), shape, 70, 800),
+            fixed_crop(visible_hand, shape, 75, 480))
+
+
+def warp(image, crop):
+    M = np.array([[PW / crop[2], 0, -crop[0] * PW / crop[2]],
+                  [0, PH / crop[3], -crop[1] * PH / crop[3]]], dtype=np.float32)
+    return cv2.warpAffine(image, M, (PW, PH), flags=cv2.INTER_NEAREST)
+
+
+def draw_2d(image, d, row, crop):
+    uv = pixel(np.stack([d['uv_thumb_px'][row], d['uv_index_px'][row], d['uv_midpoint_px'][row]]), crop)
+    line(image, uv[0], uv[1], (210, 210, 210), 1)
+    for p, color, label, offset in zip(uv, (THUMB, INDEX, MID), ('T', 'I', 'M'),
+                                      ((-15, -8), (8, -7), (-17, 18))):
+        if label == 'M' and np.isfinite(p).all() and np.max(np.abs(p)) < 10000:
+            cv2.circle(image, tuple(np.rint(p).astype(int)), 8, MID, 1, cv2.LINE_AA)
+        else:
+            marker(image, p, color, 4)
+        if np.isfinite(p).all() and np.max(np.abs(p)) < 10000:
+            text(image, label, tuple(np.rint(p + offset).astype(int)), .43, color, 1)
+
+
+def draw_pose(image, d, row, key, crop, color, cfg):
+    if not bool(d[f'{key}_valid'][row]):
+        text(image, 'NO ACCEPTED POSITION', (20, 35), .66, BAD, 2)
+        return
+    xyz, R = d[f'{key}_xyz_m'][row], d['orientation_matrix'][row]
+    center_uv = pixel(project(xyz[None], d['camera_matrix'])[0], crop)
+    if np.isfinite(R).all() and np.isfinite(d['gripper_open_fraction'][row]):
+        T = np.eye(4)
+        T[:3, :3], T[:3, 3] = R, xyz
+        width = cfg['visualkpts_gripper_width_min'] + float(d['gripper_open_fraction'][row]) * (
+            cfg['visualkpts_gripper_width_max'] - cfg['visualkpts_gripper_width_min'])
+        uv = pixel(project(geometry(T, width, cfg), d['camera_matrix']), crop)
+        for a, b in ((4, 2), (4, 3), (2, 0), (3, 1)):
+            line(image, uv[a], uv[b], color, 3)
+        for p in uv:
+            marker(image, p, color, 3)
+        axes = np.vstack([xyz, xyz + .05 * R.T])
+        axis_uv = pixel(project(axes, d['camera_matrix']), crop)
+        for j, axis_color in enumerate(AXIS_COLORS, 1):
+            line(image, axis_uv[0], axis_uv[j], axis_color, 2)
+            if np.isfinite(axis_uv[j]).all() and np.max(np.abs(axis_uv[j])) < 10000:
+                text(image, 'XYZ'[j - 1], tuple(np.rint(axis_uv[j] + [4, -4]).astype(int)), .43, axis_color, 2)
+    else:
+        text(image, 'POSITION ONLY: SHARED ROTATION INVALID', (12, 35), .44, BAD, 2)
+    marker(image, center_uv, WHITE, 5)
+    if np.isfinite(center_uv).all() and np.max(np.abs(center_uv)) < 10000:
+        text(image, 'TCP', tuple(np.rint(center_uv + [8, 18]).astype(int)), .44, WHITE, 2)
+
+
+def depth_image(depth):
+    good = np.isfinite(depth) & (depth > 0)
+    norm = np.zeros(depth.shape, dtype=np.uint8)
+    norm[good] = np.rint(np.clip((depth[good] - DEPTH_MIN) / (DEPTH_MAX - DEPTH_MIN), 0, 1) * 255).astype(np.uint8)
+    color = cv2.applyColorMap(norm, cv2.COLORMAP_TURBO)
+    color[~good] = (15, 15, 15)
+    return color
+
+
+def chart(canvas, metrics, row, time_s, x, title, lo, hi):
+    x0, y0, w, h = x + 64, 778, 551, 227
+    text(canvas, title, (x + 18, 742), .60, WHITE, 1)
+    t = (time_s - time_s[0]) / max(1e-6, float(time_s[-1] - time_s[0]))
+    xx = x0 + t * w
+    for fraction in (0., .5, 1.):
+        yy = round(y0 + fraction * h)
+        cv2.line(canvas, (x0, yy), (x0 + w, yy), (68, 62, 53), 1)
+        text(canvas, f'{hi - fraction * (hi - lo):.2f}', (x + 5, yy + 5), .41, MUTED)
+    for values, (_, _, color) in zip(metrics, METHODS):
+        yy = y0 + (hi - values) / (hi - lo) * h
+        points = np.column_stack([xx, yy])
+        for a, b in zip(points, points[1:]):
+            if np.isfinite([a, b]).all():
+                line(canvas, a, b, color, 2, outline=False)
+        marker(canvas, points[row], color, 3)
+    cursor = round(xx[row])
+    cv2.line(canvas, (cursor, y0 - 6), (cursor, y0 + h + 6), WHITE, 1)
+    text(canvas, f'{time_s[0]:.1f}s', (x0, y0 + h + 24), .42, MUTED)
+    text(canvas, f'{time_s[-1]:.2f}s', (x0 + w - 62, y0 + h + 24), .42, MUTED)
+
+
+def metrics_for(d):
+    depths, steps = [], []
+    for key, _, _ in METHODS:
+        xyz = d[f'{key}_xyz_m'].astype(float).copy()
+        good = d[f'{key}_valid'].astype(bool) & np.isfinite(xyz).all(axis=1)
+        xyz[~good] = np.nan
+        depths.append(xyz[:, 2])
+        delta = d[f'{key}_step_m'].astype(float).copy() * 1000
+        delta[~d[f'{key}_step_valid'].astype(bool)] = np.nan
+        steps.append(delta)
+    finite_z = np.concatenate(depths)
+    finite_z = finite_z[np.isfinite(finite_z)]
+    lo = max(0., float(finite_z.min()) - .03) if len(finite_z) else 0.
+    hi = float(finite_z.max()) + .03 if len(finite_z) else 1.
+    finite_step = np.concatenate(steps)
+    finite_step = finite_step[np.isfinite(finite_step)]
+    step_hi = max(1., float(finite_step.max()) * 1.08) if len(finite_step) else 1.
+    return dict(depths=depths, steps=steps, zrange=(lo, hi), step_hi=step_hi)
+
+
+def value_string(value):
+    return f'{float(value):.3f} m' if np.isfinite(value) else 'missing/nonfinite'
+
+
+def render(rgb, depth, d, row, number, crops, cfg, metrics):
+    canvas = np.full((HEIGHT, WIDTH, 3), BG, np.uint8)
+    crop, hand_crop = crops
+    panel = warp(rgb, crop)
+    for col, (key, label, color) in enumerate(METHODS):
+        x = col * PW
+        canvas[88:448, x:x + PW] = panel
+        target = canvas[88:448, x:x + PW]
+        draw_pose(target, d, row, key, crop, color, cfg)
+        draw_2d(target, d, row, crop)
+        # The midpoint ray coincides with the direct TCP in image space. Keep
+        # the white TCP visible inside the midpoint ring after drawing the line.
+        if bool(d[f'{key}_valid'][row]):
+            tcp = pixel(project(d[f'{key}_xyz_m'][row:row + 1], d['camera_matrix'])[0], crop)
+            marker(target, tcp, WHITE, 4)
+        text(canvas, label, (x + 16, 32), .65, color, 2)
+        subtitle = (f'EP {number:02d} | frame {int(d["frame_index"][row]):03d}/{len(d["frame_index"])-1:03d} | t={d["time_s"][row]:.3f}s'
+                    if col == 0 else 'Same RGB / fixed crop / orientation / opening')
+        text(canvas, subtitle, (x + 16, 64), .47, MUTED)
+        valid = bool(d[f'{key}_valid'][row])
+        status_title = ('FUSED POSITION AVAILABLE' if key == 'baseline' else 'DEPTH SAMPLE ACCEPTED') if valid else 'POSITION INVALID | no fallback'
+        text(canvas, status_title, (x + 16, 480), .59, color if valid else BAD, 2)
+        xyz = d[f'{key}_xyz_m'][row]
+        msg = f'XYZ [m] {xyz[0]:+.3f}  {xyz[1]:+.3f}  {xyz[2]:+.3f}' if valid else 'XYZ [m] --  --  --'
+        text(canvas, msg, (x + 16, 514), .57, WHITE)
+        step = metrics['steps'][col][row]
+        text(canvas, f'Adjacent step: {step:.1f} mm' if np.isfinite(step) else 'Adjacent step: unavailable across gap', (x + 16, 547), .53, MUTED)
+        if key == 'baseline':
+            text(canvas, 'Original Sapiens2 + depth fused position', (x + 16, 580), .49, MUTED)
+            text(canvas, f'Palm reference Z: {value_string(d["palm_reference_depth_m"][row])}', (x + 16, 610), .48, MUTED)
+        else:
+            text(canvas, f'Depth reading: {value_string(d[f"{key}_depth_m"][row])}', (x + 16, 580), .49, MUTED)
+            status_key = f'{key}_status'
+            status = str(d[status_key][row]) if status_key in d else ('accepted' if valid else 'rejected')
+            suffix = f' | n={int(d["patch_count"][row])}, span={float(d["patch_span_m"][row])*1000:.1f}mm' if key == 'patch' else ''
+            text(canvas, f'Status: {status}' + suffix, (x + 16, 610), .43, MUTED if valid else BAD)
+        if col:
+            cv2.line(canvas, (x, 0), (x, 625), (78, 69, 58), 1)
+    text(canvas, 'T = thumb  I = index  M = their 2D midpoint  |  white dot = virtual TCP  |  direct methods have no fallback', (18, 651), .55, WHITE)
+    text(canvas, f'Shared raw WiLoR orientation and opening ({float(d["gripper_open_fraction"][row]):.3f}). Display gripper width 5-18 cm is not calibrated hardware.', (18, 684), .53, MUTED)
+    # Heatmap uses its own episode-fixed hand region for easier depth inspection.
+    heat = warp(depth_image(depth), hand_crop)
+    draw_2d(heat, d, row, hand_crop)
+    uv = d['uv_midpoint_px'][row]
+    if np.isfinite(uv).all():
+        a, b = pixel(np.stack([np.rint(uv) - 3.5, np.rint(uv) + 3.5]), hand_crop)
+        if np.max(np.abs([a, b])) < 10000:
+            cv2.rectangle(heat, tuple(np.rint(a).astype(int)), tuple(np.rint(b).astype(int)), WHITE, 1)
+    canvas[758:1018, 18:480] = cv2.resize(heat, (462, 260), interpolation=cv2.INTER_NEAREST)
+    text(canvas, 'Aligned ZED depth | fixed hand crop', (18, 742), .56, WHITE)
+    gradient = np.repeat(np.arange(256, dtype=np.uint8)[:, None], 22, axis=1)
+    canvas[759:1015, 497:519] = cv2.applyColorMap(gradient, cv2.COLORMAP_TURBO)
+    text(canvas, f'{DEPTH_MIN:.1f}m', (526, 772), .47, MUTED)
+    text(canvas, f'{DEPTH_MAX:.1f}m', (526, 1013), .47, MUTED)
+    text(canvas, 'Black: missing | colors clip outside 0.2-1.2 m', (18, 1043), .44, MUTED)
+    chart(canvas, metrics['depths'], row, d['time_s'], 640, 'TCP Z [m] | gaps are retained', *metrics['zrange'])
+    chart(canvas, metrics['steps'], row, d['time_s'], 1280, 'Adjacent XYZ step [mm]', 0., metrics['step_hi'])
+    text(canvas, 'Numerically accepted depth is not a hand-ground-truth measurement. The pixel between fingertips may lie on an object or background.', (18, 1080), .54, MUTED)
+    text(canvas, 'The same midpoint pixel projects back to the same RGB location at any depth: compare Z/XYZ values, not overlay alignment alone.', (18, 1108), .51, MUTED)
+    return canvas
+
+
+def load_episode(ep, data_root):
+    source = ep / 'midpoint_depth_comparison.npz'
+    with np.load(source, allow_pickle=False) as z:
+        d = {k: z[k] for k in z.files}
+    records = [json.loads(row) for row in (data_root / ep.name / 'frames.jsonl').read_text().splitlines() if row.strip()]
+    n = len(records)
+    np.testing.assert_array_equal(d['frame_index'], [r['index'] for r in records])
+    if 'zed_image_timestamp_ns' in d:
+        np.testing.assert_array_equal(d['zed_image_timestamp_ns'], [r['zed']['image_timestamp_ns'] for r in records])
+    for key, _, _ in METHODS:
+        if d[f'{key}_xyz_m'].shape != (n, 3) or d[f'{key}_valid'].shape != (n,):
+            raise ValueError(f'{source}: bad position shape')
+        if not np.isfinite(d[f'{key}_xyz_m'][d[f'{key}_valid']]).all():
+            raise ValueError(f'{source}: accepted position is nonfinite')
+    for key in ('uv_thumb_px', 'uv_index_px', 'uv_midpoint_px'):
+        if d[key].shape != (n, 2):
+            raise ValueError(f'{source}: bad {key} shape')
+    return d, records
+
+
+def select_cases(d, number):
+    chosen = {}
+    for key in ('center', 'patch'):
+        bad = np.flatnonzero(~d[f'{key}_valid'].astype(bool))
+        if len(bad):
+            chosen.setdefault(int(bad[len(bad) // 2]), []).append(f'{key} invalid (middle invalid frame)')
+        delta = np.linalg.norm(d[f'{key}_xyz_m'] - d['baseline_xyz_m'], axis=1)
+        good = d[f'{key}_valid'].astype(bool) & d['baseline_valid'].astype(bool) & np.isfinite(delta)
+        if good.any():
+            row = int(np.nanargmax(np.where(good, delta, np.nan)))
+            chosen.setdefault(row, []).append(f'{key} largest valid disagreement: {delta[row] * 1000:.1f} mm')
+    if not chosen:
+        chosen[len(d['frame_index']) // 2] = ['episode midpoint']
+    return [dict(episode_number=number, row_index=row, frame_index=int(d['frame_index'][row]),
+                 time_s=float(d['time_s'][row]), selection='; '.join(labels),
+                 image=f'case_ep{number:02d}_frame{int(d["frame_index"][row]):03d}.jpg',
+                 depth_detail=f'depth_ep{number:02d}_frame{int(d["frame_index"][row]):03d}.jpg')
+            for row, labels in sorted(chosen.items())]
+
+
+def save_depth_detail(out, case, rgb, depth, d, row):
+    crop = fixed_crop(np.stack([d['uv_thumb_px'][row], d['uv_index_px'][row]]), rgb.shape, 70, 400)
+    canvas = np.full((PH + 220, 2 * PW, 3), BG, np.uint8)
+    for col, image in enumerate((rgb, depth_image(depth))):
+        panel = warp(image, crop)
+        draw_2d(panel, d, row, crop)
+        midpoint = d['uv_midpoint_px'][row]
+        if np.isfinite(midpoint).all():
+            a, b = pixel(np.stack([np.rint(midpoint) - 3.5, np.rint(midpoint) + 3.5]), crop)
+            cv2.rectangle(panel, tuple(np.rint(a).astype(int)), tuple(np.rint(b).astype(int)), WHITE, 1)
+        canvas[80:80 + PH, col * PW:(col + 1) * PW] = panel
+    text(canvas, f'EP {case["episode_number"]:02d} frame {int(d["frame_index"][row]):03d} | RGB sample region', (18, 31), .66, WHITE, 2)
+    text(canvas, 'Aligned ZED depth | same crop', (PW + 18, 31), .66, WHITE, 2)
+    text(canvas, 'T: thumb   I: index   M: pixel midpoint   square: 7x7', (18, 62), .5, MUTED)
+    text(canvas, 'Fixed colors 0.2-1.2 m | black = missing', (PW + 18, 62), .5, MUTED)
+    message = f'Z fused {value_string(d["baseline_xyz_m"][row,2])} | center {value_string(d["center_depth_m"][row])} | patch {value_string(d["patch_depth_m"][row])}'
+    text(canvas, message, (18, PH + 118), .61, WHITE, 2)
+    text(canvas, f'Palm surface reference: {value_string(d["palm_reference_depth_m"][row])} (diagnostic only)', (18, PH + 152), .55, MUTED)
+    text(canvas, 'Midpoint depth may belong to an object/background. This image supplies no ground-truth hand depth.', (18, PH + 189), .52, MUTED)
+    cv2.imwrite(str(out / case['depth_detail']), canvas)
+
+
+def write_page(out, manifest, cases):
+    options = '<option value="all">全部三段</option>' + ''.join(f'<option value="{s["number"]}">第 {s["number"]} 段 · {s["frames"]} 帧</option>' for s in manifest['episodes'])
+    sources = json.dumps({str(s['number']): {'webm': s['video_webm'], 'mp4': s['video']} for s in manifest['episodes']} |
+                         {'all': {'webm': 'midpoint_depth_all.webm', 'mp4': 'midpoint_depth_all.mp4'}})
+    links = ''.join(f'<li><a href="{s["image"]}">第{s["episode_number"]}段 帧{s["frame_index"]}</a> · <a href="{s["depth_detail"]}">RGB/深度局部放大</a>：{s["selection"]}</li>' for s in cases)
+    page = '''<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>双指2D中点＋ZED深度位置对比</title><style>body{margin:0;background:#141a20;color:#eef3f5;font:16px/1.65 system-ui}main{max-width:1700px;margin:auto;padding:24px}h1{font-size:28px;margin-bottom:8px}p{color:#bac9d1}video{width:100%;max-height:78vh;background:#000}button,select,a{font:inherit}button,select{background:#2c404c;color:#eef3f5;border:1px solid #506475;border-radius:6px;padding:8px 13px;margin:4px}a{color:#9fd1ff}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.note{padding:12px 18px;background:#253641;border-radius:8px}</style><main>
+<h1>直接取双指 2D 中点深度：与现有融合位置比较</h1>
+<p>左：现有 Sapiens2＋深度融合位置；中：拇指尖和食指尖的像素中点＋单像素深度；右：同一像素中点＋7×7 邻域筛选后的深度中位数。三列共享原始 RGB、每段固定裁剪、WiLoR 原始朝向与连续开口，仅替换 XYZ。T/I 为两指尖，M 为 2D 中点，白色 TCP 为反投影后的虚拟末端。</p>
+<div class="toolbar"><select id="clip" aria-label="选择片段">OPTIONS</select><button id="back">上一帧</button><button id="next">下一帧</button><select id="speed" aria-label="播放速度"><option value="0.25">0.25×</option><option value="0.5" selected>0.5×</option><option value="1">1×</option></select><a id="download" href="midpoint_depth_all.mp4" download>下载 MP4</a><a id="download-webm" href="midpoint_depth_all.webm" download>下载 WebM</a></div>
+<video id="video" controls playsinline preload="metadata" poster="poster.jpg" src="midpoint_depth_all.webm" aria-label="双指中点深度与融合位置对比"></video>
+<div class="note">两个直接深度方案均不使用回退或时间插值。深度无效时保留缺失，画面不绘制伪造的夹爪位置，曲线断开。有效仅表示通过数值检查；双指中点可能落在物体或背景上，因此不能作为手部真实位置的保证。曲线差异不是精度排名。</div>
+<p>左下为每段固定手部区域的对齐 ZED 深度图，黑色表示缺失，颜色范围固定为 0.2–1.2 m，超出该范围仅在显示时截断。小白框是中点周围 7×7 取样区域。Z 和相邻帧位置步长保留全部有效值，无时间平滑。同一个2D中点无论取何种深度，反投影后都会投回同一像素，因此不能只凭RGB上的叠加位置判断深度质量，需查看Z/XYZ数值与曲线。</p>
+<p>夹爪图示宽度 5–18 cm 取自 VisualKpts，仅供可视化，不是实机标定值。坐标为 ZED 左相机系，单位米。本次不执行机器人动作。</p>
+<p><a href="contact_sheet.jpg">代表性案例总览</a> · <a href="manifest.json">来源及视频完整解码记录</a> · <a href="cases.json">案例选择记录</a> · <a href="README.md">说明</a></p><ul>CASES</ul></main>
+<script>const sources=SOURCES,v=document.getElementById('video'),c=document.getElementById('clip'),sp=document.getElementById('speed'),format=v.canPlayType('video/webm; codecs="vp9"')?'webm':'mp4';function loadClip(){v.src=sources[c.value][format];document.getElementById('download').href=sources[c.value].mp4;document.getElementById('download-webm').href=sources[c.value].webm;v.load()}c.onchange=loadClip;v.addEventListener('loadedmetadata',()=>{v.playbackRate=Number(sp.value)});sp.onchange=()=>{v.playbackRate=Number(sp.value)};function step(d){v.pause();if(!Number.isFinite(v.duration))return;const last=Math.max(0,Math.round(v.duration*15)-1),f=Math.max(0,Math.min(last,Math.floor(v.currentTime*15+1e-4)+d));v.currentTime=(f+.25)/15;}document.getElementById('back').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);if(format!=='webm')loadClip();</script></html>'''
+    (out / 'index.html').write_text(page.replace('OPTIONS', options).replace('SOURCES', sources).replace('CASES', links), encoding='utf8')
+
+
+def webm(out, manifest, ffmpeg):
+    for ep in manifest['episodes']:
+        source = out / ep['video']
+        target = source.with_suffix('.webm')
+        subprocess.run([ffmpeg, '-hide_banner', '-loglevel', 'error', '-y', '-i', str(source), '-an',
+            '-c:v', 'libvpx-vp9', '-deadline', 'good', '-cpu-used', '4', '-row-mt', '1', '-tile-columns', '2',
+            '-threads', '8', '-b:v', '0', '-crf', '28', '-pix_fmt', 'yuv420p', str(target)], check=True)
+        ep['video_webm'] = target.name
+        ep['webm_validation'] = validate_video(target, ep['frames'], ffmpeg)
+    playlist = out / 'concat_webm.txt'
+    playlist.write_text(''.join(f"file '{s['video_webm']}'\n" for s in manifest['episodes']))
+    target = out / 'midpoint_depth_all.webm'
+    subprocess.run([ffmpeg, '-hide_banner', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(playlist),
+                    '-c', 'copy', str(target)], check=True)
+    manifest['combined_webm_validation'] = validate_video(target, manifest['total_frames'], ffmpeg)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--data-root', type=Path, default=ROOT / 'new_data')
+    ap.add_argument('--input-root', type=Path)
+    ap.add_argument('--output', type=Path)
+    ap.add_argument('--ffmpeg', default=str(ROOT / 'preours/.env/bin/ffmpeg'))
+    args = ap.parse_args()
+    inputs = args.input_root or args.data_root / 'midpoint_depth_comparison'
+    out = args.output or inputs / 'preview'
+    out.mkdir(parents=True, exist_ok=True)
+    cfg = yaml.safe_load((ROOT / 'cfg/preprocess/base/VisualKpts.yaml').read_text())
+    episodes = sorted(p for p in inputs.glob('episode_*') if p.is_dir())
+    if not episodes:
+        raise ValueError(f'No comparison inputs in {inputs}')
+    summaries, cases, contact = [], [], []
+    for number, ep in enumerate(episodes, 1):
+        d, records = load_episode(ep, args.data_root)
+        raw_ep = args.data_root / ep.name
+        with np.load(raw_ep / records[0]['file'], allow_pickle=False) as z:
+            crops = choose_crops(d, z['zed_left_rgb'].shape, cfg)
+        metrics = metrics_for(d)
+        chosen = select_cases(d, number)
+        path = out / f'episode_{number:02d}_midpoint_depth.mp4'
+        proc = subprocess.Popen([args.ffmpeg, '-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo',
+            '-pixel_format', 'bgr24', '-video_size', f'{WIDTH}x{HEIGHT}', '-framerate', str(FPS), '-i', 'pipe:0',
+            '-an', '-c:v', 'libx264', '-threads', '4', '-preset', 'fast', '-crf', '18', '-pix_fmt', 'yuv420p',
+            '-movflags', '+faststart', str(path)], stdin=subprocess.PIPE)
+        try:
+            for row, record in enumerate(records):
+                with np.load(raw_ep / record['file'], allow_pickle=False) as z:
+                    rgb = cv2.cvtColor(z['zed_left_rgb'], cv2.COLOR_RGB2BGR)
+                    depth = z['zed_depth_m']
+                frame = render(rgb, depth, d, row, number, crops, cfg, metrics)
+                proc.stdin.write(np.ascontiguousarray(frame).tobytes())
+                if number == 1 and row == len(records) // 2:
+                    cv2.imwrite(str(out / 'poster.jpg'), frame)
+                for case in chosen:
+                    if case['row_index'] == row:
+                        canvas = np.full((HEIGHT + 70, WIDTH, 3), BG, np.uint8)
+                        canvas[:HEIGHT] = frame
+                        text(canvas, 'CASE SELECTION: ' + case['selection'], (18, HEIGHT + 29), .54, WHITE)
+                        text(canvas, 'Largest disagreement is not largest error. Invalid frames retain missing positions.', (18, HEIGHT + 56), .49, MUTED)
+                        cv2.imwrite(str(out / case['image']), canvas)
+                        save_depth_detail(out, case, rgb, depth, d, row)
+                        contact.append(cv2.resize(canvas, (1440, round(canvas.shape[0] * .75)), interpolation=cv2.INTER_AREA))
+        finally:
+            proc.stdin.close()
+            if proc.wait() != 0:
+                raise RuntimeError('ffmpeg encoding failed')
+        summaries.append(dict(number=number, episode=ep.name, frames=len(records), video=path.name,
+            fixed_rgb_crop_xywh=crops[0].tolist(), fixed_depth_crop_xywh=crops[1].tolist(),
+            valid_counts={key: int(d[f'{key}_valid'].sum()) for key, _, _ in METHODS},
+            source_sha256=hashlib.sha256((ep / 'midpoint_depth_comparison.npz').read_bytes()).hexdigest(),
+            validation=validate_video(path, len(records), args.ffmpeg)))
+        cases.extend(dict(case, episode=ep.name) for case in chosen)
+        print(f'{ep.name}: {len(records)} frames rendered', flush=True)
+    if contact:
+        cv2.imwrite(str(out / 'contact_sheet.jpg'), np.vstack(contact))
+    (out / 'cases.json').write_text(json.dumps(cases, indent=2) + '\n')
+    playlist = out / 'concat.txt'
+    playlist.write_text(''.join(f"file '{s['video']}'\n" for s in summaries))
+    combined = out / 'midpoint_depth_all.mp4'
+    subprocess.run([args.ffmpeg, '-hide_banner', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0',
+                    '-i', str(playlist), '-c', 'copy', '-movflags', '+faststart', str(combined)], check=True)
+    total = sum(ep['frames'] for ep in summaries)
+    manifest = dict(total_frames=total, playback_fps=FPS, episodes=summaries,
+        note='Same raw orientation/opening and fixed crop, position sources differ. Direct midpoint depths have no fallback. Numerical validity is not anatomical truth.',
+        depth_display_range_m=[DEPTH_MIN, DEPTH_MAX],
+        combined_validation=validate_video(combined, total, args.ffmpeg))
+    webm(out, manifest, args.ffmpeg)
+    (out / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+    write_page(out, manifest, cases)
+    (out / 'README.md').write_text('''# 双指 2D 中点深度位置对比\n\n三列分别为现有融合、双指像素中点单像素深度、同一像素中点7×7鲁棒深度。三列使用同一RGB帧、每段固定裁剪、WiLoR原始朝向与连续开口，仅更换XYZ。两种直接方案无回退或时间插值，失效帧不绘制TCP；相邻步长不跨缺失点相连。\n\n左下深度图用每段固定的手区域，黑色为缺失，颜色显示截断于0.2–1.2m；截断仅用于绘图，不影响数据或右侧曲线。T/I/M表示拇指尖、食指尖、2D中点，小白框表示7×7取样区域。\n\n数值通过筛选不等于手部真实深度：两指中间像素可落在物体、桌面或背景上。最大分歧案例也不能当成最大误差。此视频比较原始位置，没有额外平滑；夹爪5–18cm几何仅供示意。\n\n各段与合并视频均有MP4和VP9 WebM，并经过完整解码计帧。所有362帧均保留，15fps播放，画面时间与曲线使用原ZED时间戳。manifest.json保存源NPZ SHA256、裁剪范围、有效计数、视频检查结果。cases.json记录案例选择逻辑。\n''', encoding='utf8')
+    print(f'Completed: {out}', flush=True)
+
+
+if __name__ == '__main__':
+    main()

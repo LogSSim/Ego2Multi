@@ -1,0 +1,10190 @@
+[
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      28,
+      2.468537094248327
+    ],
+    "reachable": true,
+    "max_position_mm": 32.93120917079561,
+    "max_angle_deg": 30.41264527714429,
+    "worst_segment_joint_deg": 40.191222124464474
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      28,
+      2.4685619869610127
+    ],
+    "reachable": true,
+    "max_position_mm": 32.93120917076364,
+    "max_angle_deg": 30.4126452771409,
+    "worst_segment_joint_deg": 40.17050219602387
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      28,
+      2.468582447793706
+    ],
+    "reachable": true,
+    "max_position_mm": 32.93120917077057,
+    "max_angle_deg": 30.412645277144954,
+    "worst_segment_joint_deg": 40.15337682095094
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      28,
+      2.4685999712329707
+    ],
+    "reachable": true,
+    "max_position_mm": 32.93120917078908,
+    "max_angle_deg": 30.412645277144964,
+    "worst_segment_joint_deg": 40.13892975109418
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      28,
+      2.4686012384622353
+    ],
+    "reachable": true,
+    "max_position_mm": 32.93120917080086,
+    "max_angle_deg": 30.4126452771402,
+    "worst_segment_joint_deg": 40.13791049206201
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      28,
+      2.992435315603237
+    ],
+    "reachable": true,
+    "max_position_mm": 43.32955356523113,
+    "max_angle_deg": 34.641217340079706,
+    "worst_segment_joint_deg": 56.75128168098445
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      28,
+      2.9924353160250305
+    ],
+    "reachable": true,
+    "max_position_mm": 43.32955356523019,
+    "max_angle_deg": 34.64121734008078,
+    "worst_segment_joint_deg": 56.751281672737996
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      28,
+      2.9924353166919553
+    ],
+    "reachable": true,
+    "max_position_mm": 43.32955356522321,
+    "max_angle_deg": 34.64121734008137,
+    "worst_segment_joint_deg": 56.75128189742956
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      28,
+      2.992435316998016
+    ],
+    "reachable": true,
+    "max_position_mm": 43.32955356523228,
+    "max_angle_deg": 34.641217340083074,
+    "worst_segment_joint_deg": 56.75128194410739
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      28,
+      2.9924353170498263
+    ],
+    "reachable": true,
+    "max_position_mm": 43.32955356522286,
+    "max_angle_deg": 34.64121734008001,
+    "worst_segment_joint_deg": 56.75128194687584
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      28,
+      3.200442237206857
+    ],
+    "reachable": true,
+    "max_position_mm": 107.77132021972471,
+    "max_angle_deg": 21.72921488361006,
+    "worst_segment_joint_deg": 40.18826039030249
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      28,
+      3.715040734754197
+    ],
+    "reachable": true,
+    "max_position_mm": 127.83520592586333,
+    "max_angle_deg": 22.262998238298376,
+    "worst_segment_joint_deg": 56.7512819180403
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      32,
+      2.893409058542215
+    ],
+    "reachable": true,
+    "max_position_mm": 34.79148879176101,
+    "max_angle_deg": 33.55784350893292,
+    "worst_segment_joint_deg": 40.191222124464474
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      32,
+      2.8934311829817303
+    ],
+    "reachable": true,
+    "max_position_mm": 34.79148879176496,
+    "max_angle_deg": 33.557843508934994,
+    "worst_segment_joint_deg": 40.17050219602387
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      32,
+      2.8934493795704275
+    ],
+    "reachable": true,
+    "max_position_mm": 34.79148879177814,
+    "max_angle_deg": 33.557843508933054,
+    "worst_segment_joint_deg": 40.15337682095094
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      32,
+      2.8934650119367293
+    ],
+    "reachable": true,
+    "max_position_mm": 34.79148879175715,
+    "max_angle_deg": 33.55784350893172,
+    "worst_segment_joint_deg": 40.13892975109418
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      32,
+      2.893466146578939
+    ],
+    "reachable": true,
+    "max_position_mm": 34.79148879176733,
+    "max_angle_deg": 33.55784350893236,
+    "worst_segment_joint_deg": 40.13791049206201
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      32,
+      3.473099729250621
+    ],
+    "reachable": true,
+    "max_position_mm": 45.00816333726412,
+    "max_angle_deg": 38.05717101123015,
+    "worst_segment_joint_deg": 61.933258475898974
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      32,
+      3.4730997296269437
+    ],
+    "reachable": true,
+    "max_position_mm": 45.008163337268996,
+    "max_angle_deg": 38.05717101123172,
+    "worst_segment_joint_deg": 61.93325846726573
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      32,
+      3.473099730278626
+    ],
+    "reachable": true,
+    "max_position_mm": 45.00816333727689,
+    "max_angle_deg": 38.057171011229705,
+    "worst_segment_joint_deg": 61.933258674435955
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      32,
+      3.473099730564497
+    ],
+    "reachable": true,
+    "max_position_mm": 45.00816333726119,
+    "max_angle_deg": 38.057171011230395,
+    "worst_segment_joint_deg": 61.93325871709858
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      32,
+      3.4730997306123537
+    ],
+    "reachable": true,
+    "max_position_mm": 45.008163337269636,
+    "max_angle_deg": 38.05717101122653,
+    "worst_segment_joint_deg": 61.933258719585695
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      32,
+      3.845489904590681
+    ],
+    "reachable": true,
+    "max_position_mm": 129.05065457074494,
+    "max_angle_deg": 26.345308264638803,
+    "worst_segment_joint_deg": 40.18826039030249
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      32,
+      4.251354189805599
+    ],
+    "reachable": true,
+    "max_position_mm": 48.41193101415771,
+    "max_angle_deg": 43.68950629585743,
+    "worst_segment_joint_deg": 62.546703693836534
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      32,
+      4.25135419018508
+    ],
+    "reachable": true,
+    "max_position_mm": 48.41193101416091,
+    "max_angle_deg": 43.68950629585504,
+    "worst_segment_joint_deg": 62.546703684846975
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      32,
+      4.251354190786086
+    ],
+    "reachable": true,
+    "max_position_mm": 48.411931014151364,
+    "max_angle_deg": 43.689506295856226,
+    "worst_segment_joint_deg": 62.54670389188014
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      32,
+      4.251354191061913
+    ],
+    "reachable": true,
+    "max_position_mm": 48.411931014136634,
+    "max_angle_deg": 43.68950629585753,
+    "worst_segment_joint_deg": 62.54670393438115
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      32,
+      4.25135419110952
+    ],
+    "reachable": true,
+    "max_position_mm": 48.41193101416187,
+    "max_angle_deg": 43.689506295857484,
+    "worst_segment_joint_deg": 62.54670393683924
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      32,
+      4.408271834216197
+    ],
+    "reachable": true,
+    "max_position_mm": 152.82990362830066,
+    "max_angle_deg": 27.301050834737982,
+    "worst_segment_joint_deg": 61.93325869325303
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      32,
+      5.5922524956741055
+    ],
+    "reachable": true,
+    "max_position_mm": 175.56114997023892,
+    "max_angle_deg": 36.55021523568349,
+    "worst_segment_joint_deg": 62.54670391062085
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      33,
+      3.6106161386292492
+    ],
+    "reachable": true,
+    "max_position_mm": 37.77270743264684,
+    "max_angle_deg": 38.784634148208944,
+    "worst_segment_joint_deg": 46.805322669791146
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      33,
+      3.610672468039611
+    ],
+    "reachable": true,
+    "max_position_mm": 37.772707432607135,
+    "max_angle_deg": 38.78463414820848,
+    "worst_segment_joint_deg": 46.80532266807786
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      33,
+      3.610718979491729
+    ],
+    "reachable": true,
+    "max_position_mm": 37.77270743260873,
+    "max_angle_deg": 38.78463414820972,
+    "worst_segment_joint_deg": 46.805322666663756
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      33,
+      3.6107585292414055
+    ],
+    "reachable": true,
+    "max_position_mm": 37.772707432619015,
+    "max_angle_deg": 38.7846341482076,
+    "worst_segment_joint_deg": 46.8053226654751
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      33,
+      3.6107613524368602
+    ],
+    "reachable": true,
+    "max_position_mm": 37.772707432654464,
+    "max_angle_deg": 38.78463414820816,
+    "worst_segment_joint_deg": 46.80532266539032
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      33,
+      4.972051374424914
+    ],
+    "reachable": true,
+    "max_position_mm": 161.99972664262634,
+    "max_angle_deg": 34.74501103502368,
+    "worst_segment_joint_deg": 46.805322669548175
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      35,
+      4.929837613315872
+    ],
+    "reachable": true,
+    "max_position_mm": 57.62741121870901,
+    "max_angle_deg": 48.4765545718775,
+    "worst_segment_joint_deg": 55.14632747835215
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      35,
+      4.929840530046646
+    ],
+    "reachable": true,
+    "max_position_mm": 57.627411218691726,
+    "max_angle_deg": 48.47655457188162,
+    "worst_segment_joint_deg": 55.14697813049263
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      35,
+      4.929840539100782
+    ],
+    "reachable": true,
+    "max_position_mm": 57.62741121868701,
+    "max_angle_deg": 48.47655457188599,
+    "worst_segment_joint_deg": 55.14492484177373
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      35,
+      4.929841183063942
+    ],
+    "reachable": true,
+    "max_position_mm": 57.62741121869945,
+    "max_angle_deg": 48.476554571879845,
+    "worst_segment_joint_deg": 55.1461455796166
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      35,
+      4.9298425954263445
+    ],
+    "reachable": true,
+    "max_position_mm": 57.62741121869968,
+    "max_angle_deg": 48.47655457188349,
+    "worst_segment_joint_deg": 55.14409743907845
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      35,
+      5.659253379224121
+    ],
+    "reachable": true,
+    "max_position_mm": 74.16277727236645,
+    "max_angle_deg": 53.465014376450426,
+    "worst_segment_joint_deg": 77.82814931127916
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      35,
+      5.6592533937784095
+    ],
+    "reachable": true,
+    "max_position_mm": 74.1627772723739,
+    "max_angle_deg": 53.46501437645053,
+    "worst_segment_joint_deg": 77.82842589318845
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      35,
+      5.659253599731162
+    ],
+    "reachable": true,
+    "max_position_mm": 74.16277727237214,
+    "max_angle_deg": 53.46501437645373,
+    "worst_segment_joint_deg": 77.82859286985554
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      35,
+      5.659253695900544
+    ],
+    "reachable": true,
+    "max_position_mm": 74.16277727237195,
+    "max_angle_deg": 53.46501437645258,
+    "worst_segment_joint_deg": 77.82873460214967
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      35,
+      5.6592537251141115
+    ],
+    "reachable": true,
+    "max_position_mm": 74.1627772723761,
+    "max_angle_deg": 53.46501437645385,
+    "worst_segment_joint_deg": 77.82881272676427
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      35,
+      6.700233672719743
+    ],
+    "reachable": true,
+    "max_position_mm": 230.54673099615385,
+    "max_angle_deg": 21.75882832309101,
+    "worst_segment_joint_deg": 55.143180694138714
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      35,
+      7.3264322501836805
+    ],
+    "reachable": true,
+    "max_position_mm": 238.60955923684526,
+    "max_angle_deg": 26.640790216380218,
+    "worst_segment_joint_deg": 77.82955229380774
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      36,
+      5.170638435041118
+    ],
+    "reachable": true,
+    "max_position_mm": 127.97570342328538,
+    "max_angle_deg": 50.471434155633965,
+    "worst_segment_joint_deg": 82.85834963807805
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      36,
+      5.170638517311971
+    ],
+    "reachable": true,
+    "max_position_mm": 127.9757034232856,
+    "max_angle_deg": 50.47143415564124,
+    "worst_segment_joint_deg": 82.85834963807578
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      36,
+      5.170638625783707
+    ],
+    "reachable": true,
+    "max_position_mm": 127.97570342328554,
+    "max_angle_deg": 50.471434155634626,
+    "worst_segment_joint_deg": 82.85834963807484
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      36,
+      5.170638658771203
+    ],
+    "reachable": true,
+    "max_position_mm": 127.97570342328612,
+    "max_angle_deg": 50.47143415564016,
+    "worst_segment_joint_deg": 82.85834963807268
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      36,
+      5.170639045561628
+    ],
+    "reachable": true,
+    "max_position_mm": 127.97570342328568,
+    "max_angle_deg": 50.471434155647536,
+    "worst_segment_joint_deg": 82.85834963807514
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      36,
+      6.490987145600308
+    ],
+    "reachable": true,
+    "max_position_mm": 223.62320830094748,
+    "max_angle_deg": 21.77408497572399,
+    "worst_segment_joint_deg": 77.82955229380774
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      38,
+      8.054635383027998
+    ],
+    "reachable": true,
+    "max_position_mm": 301.9089200703128,
+    "max_angle_deg": 24.2770982831546,
+    "worst_segment_joint_deg": 53.01197602306681
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      39,
+      4.722206614790653
+    ],
+    "reachable": true,
+    "max_position_mm": 47.16359664597025,
+    "max_angle_deg": 45.75882444444388,
+    "worst_segment_joint_deg": 51.77410550076478
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      39,
+      4.7222066147906645
+    ],
+    "reachable": true,
+    "max_position_mm": 47.16359664596347,
+    "max_angle_deg": 45.758824444445075,
+    "worst_segment_joint_deg": 51.77410550075847
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      39,
+      4.7222066147907205
+    ],
+    "reachable": true,
+    "max_position_mm": 47.16359664600488,
+    "max_angle_deg": 45.758824444442226,
+    "worst_segment_joint_deg": 51.774105500759084
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      39,
+      4.722206614790731
+    ],
+    "reachable": true,
+    "max_position_mm": 47.16359664598125,
+    "max_angle_deg": 45.75882444444227,
+    "worst_segment_joint_deg": 51.77410550074626
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      39,
+      4.7222066147907995
+    ],
+    "reachable": true,
+    "max_position_mm": 47.16359664596755,
+    "max_angle_deg": 45.758824444444876,
+    "worst_segment_joint_deg": 51.77410550075852
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      39,
+      4.722206614790867
+    ],
+    "reachable": true,
+    "max_position_mm": 47.163596645993124,
+    "max_angle_deg": 45.75882444444503,
+    "worst_segment_joint_deg": 51.77410550075582
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      39,
+      6.7010298007558315
+    ],
+    "reachable": true,
+    "max_position_mm": 227.23745513133014,
+    "max_angle_deg": 21.70775207103629,
+    "worst_segment_joint_deg": 32.72164191663604
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      41,
+      5.380800270025445
+    ],
+    "reachable": true,
+    "max_position_mm": 53.126021354920226,
+    "max_angle_deg": 50.02666455536739,
+    "worst_segment_joint_deg": 62.546703693836534
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      41,
+      5.3808002703494475
+    ],
+    "reachable": true,
+    "max_position_mm": 53.12602135490122,
+    "max_angle_deg": 50.0266645553658,
+    "worst_segment_joint_deg": 62.546703684846975
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      41,
+      5.380800270910331
+    ],
+    "reachable": true,
+    "max_position_mm": 53.12602135491178,
+    "max_angle_deg": 50.026664555369294,
+    "worst_segment_joint_deg": 62.54670389188014
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      41,
+      5.3808002711565805
+    ],
+    "reachable": true,
+    "max_position_mm": 53.12602135493861,
+    "max_angle_deg": 50.02666455536418,
+    "worst_segment_joint_deg": 62.54670393438115
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      41,
+      5.380800271198973
+    ],
+    "reachable": true,
+    "max_position_mm": 53.126021354915565,
+    "max_angle_deg": 50.02666455536445,
+    "worst_segment_joint_deg": 62.54670393683924
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      41,
+      7.296718453619194
+    ],
+    "reachable": true,
+    "max_position_mm": 199.48096573265875,
+    "max_angle_deg": 46.62409370328313,
+    "worst_segment_joint_deg": 62.54670391062085
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      42,
+      4.672030187380992
+    ],
+    "reachable": true,
+    "max_position_mm": 46.283969211740946,
+    "max_angle_deg": 44.759500439113495,
+    "worst_segment_joint_deg": 55.89288932671128
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      42,
+      4.672082812653525
+    ],
+    "reachable": true,
+    "max_position_mm": 46.28396921175016,
+    "max_angle_deg": 44.759500439112145,
+    "worst_segment_joint_deg": 55.89288904023879
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      42,
+      4.67212624079579
+    ],
+    "reachable": true,
+    "max_position_mm": 46.28396921177588,
+    "max_angle_deg": 44.75950043911086,
+    "worst_segment_joint_deg": 55.892888803788026
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      42,
+      4.672163176285494
+    ],
+    "reachable": true,
+    "max_position_mm": 46.283969211715245,
+    "max_angle_deg": 44.75950043911434,
+    "worst_segment_joint_deg": 55.89288860497844
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      42,
+      4.672165814828867
+    ],
+    "reachable": true,
+    "max_position_mm": 46.28396921176065,
+    "max_angle_deg": 44.75950043911303,
+    "worst_segment_joint_deg": 55.89288859100749
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      42,
+      6.605506514282619
+    ],
+    "reachable": true,
+    "max_position_mm": 186.9528642304397,
+    "max_angle_deg": 44.491856882022134,
+    "worst_segment_joint_deg": 50.15436114303425
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      42,
+      6.692280087451361
+    ],
+    "reachable": true,
+    "max_position_mm": 76.59908288010972,
+    "max_angle_deg": 58.42566474325415,
+    "worst_segment_joint_deg": 77.82814931127916
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      42,
+      6.692280095033352
+    ],
+    "reachable": true,
+    "max_position_mm": 76.59908288010735,
+    "max_angle_deg": 58.425664743252014,
+    "worst_segment_joint_deg": 77.82842589318845
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      42,
+      6.692280298309179
+    ],
+    "reachable": true,
+    "max_position_mm": 76.5990828801247,
+    "max_angle_deg": 58.425664743259446,
+    "worst_segment_joint_deg": 77.82859286985554
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      42,
+      6.692280391530978
+    ],
+    "reachable": true,
+    "max_position_mm": 76.59908288009571,
+    "max_angle_deg": 58.42566474326144,
+    "worst_segment_joint_deg": 77.82873460214967
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      42,
+      6.6922804191949625
+    ],
+    "reachable": true,
+    "max_position_mm": 76.59908288011279,
+    "max_angle_deg": 58.425664743263795,
+    "worst_segment_joint_deg": 77.82881272676427
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      42,
+      8.84263675225973
+    ],
+    "reachable": true,
+    "max_position_mm": 307.2797289733654,
+    "max_angle_deg": 24.299212968506996,
+    "worst_segment_joint_deg": 54.067082466173844
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      42,
+      8.98548404841125
+    ],
+    "reachable": true,
+    "max_position_mm": 275.94860367849725,
+    "max_angle_deg": 35.65741121328017,
+    "worst_segment_joint_deg": 77.82955229380774
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      43,
+      5.524377661284821
+    ],
+    "reachable": true,
+    "max_position_mm": 59.943477879700666,
+    "max_angle_deg": 51.27283637007458,
+    "worst_segment_joint_deg": 55.14632747835215
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      43,
+      5.5243800938803345
+    ],
+    "reachable": true,
+    "max_position_mm": 59.943477879703885,
+    "max_angle_deg": 51.272836370066784,
+    "worst_segment_joint_deg": 55.14492484177373
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      43,
+      5.524380787249726
+    ],
+    "reachable": true,
+    "max_position_mm": 59.94347787970865,
+    "max_angle_deg": 51.27283637007513,
+    "worst_segment_joint_deg": 55.14697813049263
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      43,
+      5.524381150956751
+    ],
+    "reachable": true,
+    "max_position_mm": 59.94347787971066,
+    "max_angle_deg": 51.27283637007126,
+    "worst_segment_joint_deg": 55.1461455796166
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      43,
+      5.524381860433424
+    ],
+    "reachable": true,
+    "max_position_mm": 59.94347787973487,
+    "max_angle_deg": 51.27283637007257,
+    "worst_segment_joint_deg": 55.14409743907845
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      43,
+      6.479973979217958
+    ],
+    "reachable": true,
+    "max_position_mm": 63.029905826246164,
+    "max_angle_deg": 55.986564581120625,
+    "worst_segment_joint_deg": 61.92412841812948
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      43,
+      6.479975752184576
+    ],
+    "reachable": true,
+    "max_position_mm": 63.029905826264404,
+    "max_angle_deg": 55.98656458112879,
+    "worst_segment_joint_deg": 61.92412841813407
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      43,
+      6.479977876716374
+    ],
+    "reachable": true,
+    "max_position_mm": 63.02990582625813,
+    "max_angle_deg": 55.98656458112718,
+    "worst_segment_joint_deg": 61.92412841814606
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      43,
+      6.47997938714745
+    ],
+    "reachable": true,
+    "max_position_mm": 63.029905826233815,
+    "max_angle_deg": 55.98656458112071,
+    "worst_segment_joint_deg": 61.92412841813071
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      43,
+      6.479982907646298
+    ],
+    "reachable": true,
+    "max_position_mm": 63.02990582624906,
+    "max_angle_deg": 55.98656458112178,
+    "worst_segment_joint_deg": 61.92412841812806
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      43,
+      7.6732632555523255
+    ],
+    "reachable": true,
+    "max_position_mm": 244.3268741957663,
+    "max_angle_deg": 26.732603582444035,
+    "worst_segment_joint_deg": 55.143180694138714
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      43,
+      7.841586307900147
+    ],
+    "reachable": true,
+    "max_position_mm": 77.84846877518777,
+    "max_angle_deg": 64.17339836675806,
+    "worst_segment_joint_deg": 77.82814931127916
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      43,
+      7.8415863216904516
+    ],
+    "reachable": true,
+    "max_position_mm": 77.84846877518363,
+    "max_angle_deg": 64.17339836675872,
+    "worst_segment_joint_deg": 77.82842589318845
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      43,
+      7.841586616250102
+    ],
+    "reachable": true,
+    "max_position_mm": 77.84846877517221,
+    "max_angle_deg": 64.1733983667632,
+    "worst_segment_joint_deg": 77.82873460214967
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      43,
+      7.8415866444905955
+    ],
+    "reachable": true,
+    "max_position_mm": 77.84846877518842,
+    "max_angle_deg": 64.17339836676125,
+    "worst_segment_joint_deg": 77.82881272676427
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      43,
+      7.904285751184559
+    ],
+    "reachable": true,
+    "max_position_mm": 77.84846877518152,
+    "max_angle_deg": 63.38399101086876,
+    "worst_segment_joint_deg": 77.82859286985554
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      43,
+      9.1136515589726
+    ],
+    "reachable": true,
+    "max_position_mm": 314.61815956060093,
+    "max_angle_deg": 31.955479432404623,
+    "worst_segment_joint_deg": 37.628909392629794
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      43,
+      9.301414850076902
+    ],
+    "reachable": true,
+    "max_position_mm": 280.1276617987742,
+    "max_angle_deg": 35.906239766590836,
+    "worst_segment_joint_deg": 55.143180694138714
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      43,
+      10.863113869589036
+    ],
+    "reachable": true,
+    "max_position_mm": 300.0419078210425,
+    "max_angle_deg": 50.53726519877215,
+    "worst_segment_joint_deg": 77.82955229380774
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      44,
+      5.27249934436988
+    ],
+    "reachable": true,
+    "max_position_mm": 49.54098358911324,
+    "max_angle_deg": 48.44723076161258,
+    "worst_segment_joint_deg": 56.991105034617576
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      44,
+      5.272499344369884
+    ],
+    "reachable": true,
+    "max_position_mm": 49.54098358910267,
+    "max_angle_deg": 48.44723076161718,
+    "worst_segment_joint_deg": 56.99110503459876
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      44,
+      5.272499344369931
+    ],
+    "reachable": true,
+    "max_position_mm": 49.54098358908991,
+    "max_angle_deg": 48.44723076161838,
+    "worst_segment_joint_deg": 56.99110503461462
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      44,
+      5.272499344369965
+    ],
+    "reachable": true,
+    "max_position_mm": 49.540983589104975,
+    "max_angle_deg": 48.44723076161577,
+    "worst_segment_joint_deg": 56.99110503461503
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      44,
+      5.272499344370013
+    ],
+    "reachable": true,
+    "max_position_mm": 49.54098358911617,
+    "max_angle_deg": 48.44723076161317,
+    "worst_segment_joint_deg": 56.99110503461645
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      44,
+      5.272499344370105
+    ],
+    "reachable": true,
+    "max_position_mm": 49.540983589120884,
+    "max_angle_deg": 48.44723076160913,
+    "worst_segment_joint_deg": 56.991105034618045
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      44,
+      6.266050340482798
+    ],
+    "reachable": true,
+    "max_position_mm": 69.28200997857454,
+    "max_angle_deg": 55.40970092350511,
+    "worst_segment_joint_deg": 57.20862620511584
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      44,
+      6.266086631761488
+    ],
+    "reachable": true,
+    "max_position_mm": 69.28200997896583,
+    "max_angle_deg": 55.40970092351187,
+    "worst_segment_joint_deg": 57.20862620510936
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      44,
+      6.266088806261053
+    ],
+    "reachable": true,
+    "max_position_mm": 69.28200997900555,
+    "max_angle_deg": 55.409700923514556,
+    "worst_segment_joint_deg": 57.208626205120915
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      44,
+      6.266100069827269
+    ],
+    "reachable": true,
+    "max_position_mm": 69.28200997908417,
+    "max_angle_deg": 55.40970092351112,
+    "worst_segment_joint_deg": 57.20862620510151
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      44,
+      6.266105637692284
+    ],
+    "reachable": true,
+    "max_position_mm": 69.28200997916943,
+    "max_angle_deg": 55.40970092351369,
+    "worst_segment_joint_deg": 57.20862620511378
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      44,
+      6.82681493217251
+    ],
+    "reachable": true,
+    "max_position_mm": 69.65449962110318,
+    "max_angle_deg": 57.93237551894672,
+    "worst_segment_joint_deg": 62.74908040615555
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      44,
+      6.826849497472636
+    ],
+    "reachable": true,
+    "max_position_mm": 69.65449962093437,
+    "max_angle_deg": 57.93237551894851,
+    "worst_segment_joint_deg": 62.74908040616634
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      44,
+      6.826851567504974
+    ],
+    "reachable": true,
+    "max_position_mm": 69.65449962091482,
+    "max_angle_deg": 57.932375518946984,
+    "worst_segment_joint_deg": 62.74908040615125
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      44,
+      6.826862350333804
+    ],
+    "reachable": true,
+    "max_position_mm": 69.65449962083552,
+    "max_angle_deg": 57.93237551894906,
+    "worst_segment_joint_deg": 62.7490804061568
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      44,
+      6.826867612089599
+    ],
+    "reachable": true,
+    "max_position_mm": 69.65449962083007,
+    "max_angle_deg": 57.93237551894733,
+    "worst_segment_joint_deg": 62.7490804061525
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      44,
+      6.848542571632403
+    ],
+    "reachable": true,
+    "max_position_mm": 76.55463676970545,
+    "max_angle_deg": 58.83025201053508,
+    "worst_segment_joint_deg": 69.84977629531554
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      44,
+      6.84854805654241
+    ],
+    "reachable": true,
+    "max_position_mm": 76.55463676966019,
+    "max_angle_deg": 58.83025201052972,
+    "worst_segment_joint_deg": 69.84955416793117
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      44,
+      6.848552525489747
+    ],
+    "reachable": true,
+    "max_position_mm": 76.5546367696771,
+    "max_angle_deg": 58.830252010539475,
+    "worst_segment_joint_deg": 69.84980950141997
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      44,
+      6.8485571383127075
+    ],
+    "reachable": true,
+    "max_position_mm": 76.5546367694829,
+    "max_angle_deg": 58.83025201053365,
+    "worst_segment_joint_deg": 69.84824136182105
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      44,
+      6.862026361615103
+    ],
+    "reachable": true,
+    "max_position_mm": 76.55463676973305,
+    "max_angle_deg": 58.673561043088064,
+    "worst_segment_joint_deg": 69.84996293893654
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      44,
+      7.393896195882751
+    ],
+    "reachable": true,
+    "max_position_mm": 75.95982762496169,
+    "max_angle_deg": 61.26532242269283,
+    "worst_segment_joint_deg": 69.84977629531554
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      44,
+      7.3939016744447
+    ],
+    "reachable": true,
+    "max_position_mm": 75.95982762494998,
+    "max_angle_deg": 61.26532242269417,
+    "worst_segment_joint_deg": 69.84955416793117
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      44,
+      7.393906129352046
+    ],
+    "reachable": true,
+    "max_position_mm": 75.95982762509459,
+    "max_angle_deg": 61.26532242269178,
+    "worst_segment_joint_deg": 69.84980950141997
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      44,
+      7.393910783338145
+    ],
+    "reachable": true,
+    "max_position_mm": 75.95982762438733,
+    "max_angle_deg": 61.26532242269233,
+    "worst_segment_joint_deg": 69.84824136182105
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      44,
+      7.518215850041107
+    ],
+    "reachable": true,
+    "max_position_mm": 75.95982762515435,
+    "max_angle_deg": 59.86872731973785,
+    "worst_segment_joint_deg": 69.84996293893654
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      44,
+      7.620597261267708
+    ],
+    "reachable": true,
+    "max_position_mm": 73.58260645214945,
+    "max_angle_deg": 61.68879759395666,
+    "worst_segment_joint_deg": 59.69798318569407
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      44,
+      7.621679017021549
+    ],
+    "reachable": true,
+    "max_position_mm": 73.58260645213089,
+    "max_angle_deg": 61.71711375756628,
+    "worst_segment_joint_deg": 59.69798318523346
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      44,
+      7.621681182160322
+    ],
+    "reachable": true,
+    "max_position_mm": 73.58260645213923,
+    "max_angle_deg": 61.71711375755915,
+    "worst_segment_joint_deg": 59.69798318605099
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      44,
+      7.621682755494267
+    ],
+    "reachable": true,
+    "max_position_mm": 73.58260645213203,
+    "max_angle_deg": 61.71711375756409,
+    "worst_segment_joint_deg": 59.697983187198965
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      44,
+      7.621686313118432
+    ],
+    "reachable": true,
+    "max_position_mm": 73.58260645211843,
+    "max_angle_deg": 61.7171137575567,
+    "worst_segment_joint_deg": 59.69798318812377
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      44,
+      7.6403867160677335
+    ],
+    "reachable": true,
+    "max_position_mm": 241.63171670495808,
+    "max_angle_deg": 26.650272130609103,
+    "worst_segment_joint_deg": 35.17493975950866
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      44,
+      8.66738320308491
+    ],
+    "reachable": true,
+    "max_position_mm": 278.8660699825093,
+    "max_angle_deg": 23.134278304788175,
+    "worst_segment_joint_deg": 52.35357582700807
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      44,
+      9.25890843163103
+    ],
+    "reachable": true,
+    "max_position_mm": 252.8716678915144,
+    "max_angle_deg": 59.626281744580304,
+    "worst_segment_joint_deg": 106.42881611942015
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      44,
+      9.363945318998512
+    ],
+    "reachable": true,
+    "max_position_mm": 295.60027910271396,
+    "max_angle_deg": 23.659084821504674,
+    "worst_segment_joint_deg": 69.84944785476856
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      44,
+      9.686893850243878
+    ],
+    "reachable": true,
+    "max_position_mm": 298.29404658228333,
+    "max_angle_deg": 28.682959801099297,
+    "worst_segment_joint_deg": 52.35357582700807
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      44,
+      9.83006881306676
+    ],
+    "reachable": true,
+    "max_position_mm": 343.0843743125642,
+    "max_angle_deg": 64.37553095483727,
+    "worst_segment_joint_deg": 106.42886292154297
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      44,
+      9.863942013339072
+    ],
+    "reachable": true,
+    "max_position_mm": 301.1688488563779,
+    "max_angle_deg": 20.415141778784307,
+    "worst_segment_joint_deg": 40.032382864780736
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      44,
+      10.084804909416034
+    ],
+    "reachable": true,
+    "max_position_mm": 325.930023194586,
+    "max_angle_deg": 30.681731965350266,
+    "worst_segment_joint_deg": 62.1101243973248
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      44,
+      10.410588725779869
+    ],
+    "reachable": true,
+    "max_position_mm": 313.67800030971983,
+    "max_angle_deg": 29.562750400746125,
+    "worst_segment_joint_deg": 69.84944785476856
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      44,
+      10.521065066466043
+    ],
+    "reachable": true,
+    "max_position_mm": 335.68738025296943,
+    "max_angle_deg": 25.249578334240034,
+    "worst_segment_joint_deg": 39.25251137927647
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      44,
+      10.601705001107831
+    ],
+    "reachable": true,
+    "max_position_mm": 373.4012693078665,
+    "max_angle_deg": 64.37553095483746,
+    "worst_segment_joint_deg": 106.42880579099409
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      44,
+      10.709003404535363
+    ],
+    "reachable": true,
+    "max_position_mm": 362.61015631999703,
+    "max_angle_deg": 64.37553095484076,
+    "worst_segment_joint_deg": 106.42874884100983
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      44,
+      10.865386287496628
+    ],
+    "reachable": true,
+    "max_position_mm": 289.6284100391742,
+    "max_angle_deg": 42.59052484980513,
+    "worst_segment_joint_deg": 44.81180059376671
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      44,
+      10.986923236752775
+    ],
+    "reachable": true,
+    "max_position_mm": 310.6174728255006,
+    "max_angle_deg": 27.867327462875696,
+    "worst_segment_joint_deg": 41.918048649586034
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      44,
+      11.143816389390434
+    ],
+    "reachable": true,
+    "max_position_mm": 303.8877309417225,
+    "max_angle_deg": 51.74367958943492,
+    "worst_segment_joint_deg": 55.143180694138714
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      44,
+      11.560185950467877
+    ],
+    "reachable": true,
+    "max_position_mm": 344.5532528338715,
+    "max_angle_deg": 27.172796704796912,
+    "worst_segment_joint_deg": 49.053267721011785
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      44,
+      11.782493972511153
+    ],
+    "reachable": true,
+    "max_position_mm": 353.9931385929657,
+    "max_angle_deg": 37.60723371741074,
+    "worst_segment_joint_deg": 44.66822365020836
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      44,
+      12.274799785340242
+    ],
+    "reachable": true,
+    "max_position_mm": 334.22716232992224,
+    "max_angle_deg": 49.018162528658095,
+    "worst_segment_joint_deg": 68.43114353179405
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      44,
+      12.87021904209913
+    ],
+    "reachable": true,
+    "max_position_mm": 298.42124585053836,
+    "max_angle_deg": 57.31241950830552,
+    "worst_segment_joint_deg": 62.54670390156903
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      44,
+      14.23482771468051
+    ],
+    "reachable": true,
+    "max_position_mm": 387.198969196608,
+    "max_angle_deg": 52.769455801274646,
+    "worst_segment_joint_deg": 73.71383340796544
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      45,
+      6.202571944842345
+    ],
+    "reachable": true,
+    "max_position_mm": 57.52305779306983,
+    "max_angle_deg": 53.4472278586514,
+    "worst_segment_joint_deg": 68.66090877439882
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      45,
+      6.202571944842403
+    ],
+    "reachable": true,
+    "max_position_mm": 57.52305779310394,
+    "max_angle_deg": 53.447227858656454,
+    "worst_segment_joint_deg": 68.66090877440136
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      45,
+      6.202571944842459
+    ],
+    "reachable": true,
+    "max_position_mm": 57.52305779309527,
+    "max_angle_deg": 53.44722785865346,
+    "worst_segment_joint_deg": 68.66090877440624
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      45,
+      6.202571944842466
+    ],
+    "reachable": true,
+    "max_position_mm": 57.523057793071104,
+    "max_angle_deg": 53.44722785864795,
+    "worst_segment_joint_deg": 68.66090877438944
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      45,
+      6.2025719448424725
+    ],
+    "reachable": true,
+    "max_position_mm": 57.523057793031775,
+    "max_angle_deg": 53.44722785865617,
+    "worst_segment_joint_deg": 68.66090877440575
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      45,
+      6.202571944842501
+    ],
+    "reachable": true,
+    "max_position_mm": 57.52305779307272,
+    "max_angle_deg": 53.44722785865455,
+    "worst_segment_joint_deg": 68.66090877441836
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      45,
+      7.321698171694756
+    ],
+    "reachable": true,
+    "max_position_mm": 72.96197248889075,
+    "max_angle_deg": 60.844357124560645,
+    "worst_segment_joint_deg": 65.65568473646695
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      45,
+      7.3227187536600695
+    ],
+    "reachable": true,
+    "max_position_mm": 72.96197248881698,
+    "max_angle_deg": 61.11787063460323,
+    "worst_segment_joint_deg": 65.65568473646248
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      45,
+      7.32271875366014
+    ],
+    "reachable": true,
+    "max_position_mm": 72.96197248884528,
+    "max_angle_deg": 61.11787063460088,
+    "worst_segment_joint_deg": 65.6556847364649
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      45,
+      7.322718753660183
+    ],
+    "reachable": true,
+    "max_position_mm": 72.96197248880775,
+    "max_angle_deg": 61.117870634605175,
+    "worst_segment_joint_deg": 65.65568473646148
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      45,
+      7.322718753660282
+    ],
+    "reachable": true,
+    "max_position_mm": 72.96197248885713,
+    "max_angle_deg": 61.117870634603484,
+    "worst_segment_joint_deg": 65.65568473646454
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      45,
+      7.322718753660396
+    ],
+    "reachable": true,
+    "max_position_mm": 72.96197248891671,
+    "max_angle_deg": 61.11787063460474,
+    "worst_segment_joint_deg": 65.65568473646206
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      45,
+      7.767053210876282
+    ],
+    "reachable": true,
+    "max_position_mm": 69.90951630759655,
+    "max_angle_deg": 62.38411546760492,
+    "worst_segment_joint_deg": 68.75493541569877
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      45,
+      7.7670553811125655
+    ],
+    "reachable": true,
+    "max_position_mm": 69.90951630759106,
+    "max_angle_deg": 62.384115467609845,
+    "worst_segment_joint_deg": 68.75493541569878
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      45,
+      7.767066620557845
+    ],
+    "reachable": true,
+    "max_position_mm": 69.9095163075389,
+    "max_angle_deg": 62.38411546761091,
+    "worst_segment_joint_deg": 68.75493541569877
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      45,
+      7.767072177780376
+    ],
+    "reachable": true,
+    "max_position_mm": 69.90951630754294,
+    "max_angle_deg": 62.38411546761009,
+    "worst_segment_joint_deg": 68.75493541569878
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      45,
+      7.848042220619527
+    ],
+    "reachable": true,
+    "max_position_mm": 72.65730668256535,
+    "max_angle_deg": 61.43103625828032,
+    "worst_segment_joint_deg": 68.75493541569877
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      45,
+      8.353754426376646
+    ],
+    "reachable": true,
+    "max_position_mm": 74.68328397950614,
+    "max_angle_deg": 67.0272049598305,
+    "worst_segment_joint_deg": 75.36639937252178
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      45,
+      8.353760246055833
+    ],
+    "reachable": true,
+    "max_position_mm": 74.68328397954514,
+    "max_angle_deg": 67.02720495929411,
+    "worst_segment_joint_deg": 75.36637991417447
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      45,
+      8.353764346458227
+    ],
+    "reachable": true,
+    "max_position_mm": 74.6832839794965,
+    "max_angle_deg": 67.02720495949796,
+    "worst_segment_joint_deg": 75.36645432715548
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      45,
+      8.353771264994599
+    ],
+    "reachable": true,
+    "max_position_mm": 74.68328397958247,
+    "max_angle_deg": 67.02720495987022,
+    "worst_segment_joint_deg": 75.36613577683947
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      45,
+      8.609406072574396
+    ],
+    "reachable": true,
+    "max_position_mm": 88.23089620188375,
+    "max_angle_deg": 62.89346232012369,
+    "worst_segment_joint_deg": 75.36649058746272
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      45,
+      8.915475965236668
+    ],
+    "reachable": true,
+    "max_position_mm": 82.77445730008574,
+    "max_angle_deg": 70.10161132813369,
+    "worst_segment_joint_deg": 67.89276175332805
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      45,
+      8.915478121114699
+    ],
+    "reachable": true,
+    "max_position_mm": 82.77445730007462,
+    "max_angle_deg": 70.10161132812675,
+    "worst_segment_joint_deg": 67.89276175333985
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      45,
+      8.915489287278561
+    ],
+    "reachable": true,
+    "max_position_mm": 82.77445730009559,
+    "max_angle_deg": 70.10161132812514,
+    "worst_segment_joint_deg": 67.89276175341477
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      45,
+      8.91549480532139
+    ],
+    "reachable": true,
+    "max_position_mm": 82.77445730009495,
+    "max_angle_deg": 70.10161132812733,
+    "worst_segment_joint_deg": 67.89276175346689
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      45,
+      9.1904456127326
+    ],
+    "reachable": true,
+    "max_position_mm": 103.2705280794879,
+    "max_angle_deg": 65.34129118117015,
+    "worst_segment_joint_deg": 67.89276175307013
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      45,
+      9.241571700761474
+    ],
+    "reachable": true,
+    "max_position_mm": 277.9686552724441,
+    "max_angle_deg": 35.77640922147076,
+    "worst_segment_joint_deg": 38.02627083882973
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      45,
+      9.287048549948745
+    ],
+    "reachable": true,
+    "max_position_mm": 372.2492655344313,
+    "max_angle_deg": 66.50126790356687,
+    "worst_segment_joint_deg": 98.43174222682802
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      45,
+      9.458829844992005
+    ],
+    "reachable": true,
+    "max_position_mm": 368.28702058210985,
+    "max_angle_deg": 66.50126790356646,
+    "worst_segment_joint_deg": 90.7311841513931
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      45,
+      9.489228036016076
+    ],
+    "reachable": true,
+    "max_position_mm": 86.79584872177851,
+    "max_angle_deg": 74.86807989844571,
+    "worst_segment_joint_deg": 84.18676174310684
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      45,
+      9.489233853652337
+    ],
+    "reachable": true,
+    "max_position_mm": 86.79584872180403,
+    "max_angle_deg": 74.86807989844445,
+    "worst_segment_joint_deg": 84.1867367087165
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      45,
+      9.489238046441534
+    ],
+    "reachable": true,
+    "max_position_mm": 86.79584872179836,
+    "max_angle_deg": 74.86807989844735,
+    "worst_segment_joint_deg": 84.18683787391966
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      45,
+      9.489244658543683
+    ],
+    "reachable": true,
+    "max_position_mm": 86.79584872178206,
+    "max_angle_deg": 74.86807989845191,
+    "worst_segment_joint_deg": 84.18641003324798
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      45,
+      9.956118905817894
+    ],
+    "reachable": true,
+    "max_position_mm": 128.55409893991774,
+    "max_angle_deg": 66.86126789518434,
+    "worst_segment_joint_deg": 84.18688693198038
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      45,
+      10.65903178794049
+    ],
+    "reachable": true,
+    "max_position_mm": 378.5495068276913,
+    "max_angle_deg": 61.81555089684573,
+    "worst_segment_joint_deg": 105.72893294701983
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      45,
+      10.86835999574274
+    ],
+    "reachable": true,
+    "max_position_mm": 378.54850456393706,
+    "max_angle_deg": 66.62153613439641,
+    "worst_segment_joint_deg": 105.69178698746147
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      45,
+      11.053949360756219
+    ],
+    "reachable": true,
+    "max_position_mm": 301.9015533655462,
+    "max_angle_deg": 47.952986225384095,
+    "worst_segment_joint_deg": 40.02367799747013
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      45,
+      11.245256360776665
+    ],
+    "reachable": true,
+    "max_position_mm": 378.54909911371016,
+    "max_angle_deg": 68.67792408458463,
+    "worst_segment_joint_deg": 96.91630148337664
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      45,
+      11.352312818873596
+    ],
+    "reachable": true,
+    "max_position_mm": 317.0574443024732,
+    "max_angle_deg": 38.6354177053828,
+    "worst_segment_joint_deg": 52.35357582700807
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      45,
+      11.486926426050669
+    ],
+    "reachable": true,
+    "max_position_mm": 358.61231514972945,
+    "max_angle_deg": 24.335672821495564,
+    "worst_segment_joint_deg": 46.124889496197575
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      45,
+      11.554640247028999
+    ],
+    "reachable": true,
+    "max_position_mm": 386.4879705848853,
+    "max_angle_deg": 68.68481555646419,
+    "worst_segment_joint_deg": 101.76749888192964
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      45,
+      11.73558574472851
+    ],
+    "reachable": true,
+    "max_position_mm": 386.42277188034996,
+    "max_angle_deg": 66.62153613439965,
+    "worst_segment_joint_deg": 105.73679509075745
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      45,
+      11.76868256286712
+    ],
+    "reachable": true,
+    "max_position_mm": 381.94631536478505,
+    "max_angle_deg": 66.6215361344012,
+    "worst_segment_joint_deg": 105.77886499094603
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      45,
+      12.105633127827053
+    ],
+    "reachable": true,
+    "max_position_mm": 330.16107382734134,
+    "max_angle_deg": 40.07599687433945,
+    "worst_segment_joint_deg": 69.84944785476856
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      45,
+      12.731900072874797
+    ],
+    "reachable": true,
+    "max_position_mm": 361.122864083419,
+    "max_angle_deg": 34.40649970311858,
+    "worst_segment_joint_deg": 51.18101001591969
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      45,
+      12.758763058803734
+    ],
+    "reachable": true,
+    "max_position_mm": 313.3952670212658,
+    "max_angle_deg": 43.87026974879739,
+    "worst_segment_joint_deg": 46.19617468406976
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      45,
+      12.856223911902182
+    ],
+    "reachable": true,
+    "max_position_mm": 367.0688693421127,
+    "max_angle_deg": 32.844274405553705,
+    "worst_segment_joint_deg": 56.61942006734592
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      45,
+      12.857405626331781
+    ],
+    "reachable": true,
+    "max_position_mm": 366.9963138898223,
+    "max_angle_deg": 34.30019104177797,
+    "worst_segment_joint_deg": 54.976356348238866
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      45,
+      13.24462487203001
+    ],
+    "reachable": true,
+    "max_position_mm": 338.05153788523955,
+    "max_angle_deg": 50.907626206028795,
+    "worst_segment_joint_deg": 52.35357582700807
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      45,
+      13.644572398324831
+    ],
+    "reachable": true,
+    "max_position_mm": 372.7376788195248,
+    "max_angle_deg": 46.12292991794119,
+    "worst_segment_joint_deg": 51.62279564777511
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      45,
+      13.760178324971546
+    ],
+    "reachable": true,
+    "max_position_mm": 372.7026393599548,
+    "max_angle_deg": 37.599360729840896,
+    "worst_segment_joint_deg": 48.200524550708934
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      45,
+      14.01709308178124
+    ],
+    "reachable": true,
+    "max_position_mm": 350.0570670514418,
+    "max_angle_deg": 51.48741591224995,
+    "worst_segment_joint_deg": 69.84944785476856
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      45,
+      14.18166915534612
+    ],
+    "reachable": true,
+    "max_position_mm": 401.27592832196325,
+    "max_angle_deg": 65.84658415825162,
+    "worst_segment_joint_deg": 105.17654164859145
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      45,
+      14.23862442496433
+    ],
+    "reachable": true,
+    "max_position_mm": 401.27595612845073,
+    "max_angle_deg": 71.82266445332192,
+    "worst_segment_joint_deg": 105.17659806628545
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      45,
+      14.319223387398656
+    ],
+    "reachable": true,
+    "max_position_mm": 408.557702221812,
+    "max_angle_deg": 74.4365051449474,
+    "worst_segment_joint_deg": 90.73119020613748
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      45,
+      14.607069213659017
+    ],
+    "reachable": true,
+    "max_position_mm": 395.6799731320544,
+    "max_angle_deg": 74.43650514494574,
+    "worst_segment_joint_deg": 90.7311841513931
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      45,
+      14.780457687601464
+    ],
+    "reachable": true,
+    "max_position_mm": 429.4003152420736,
+    "max_angle_deg": 71.82266445332074,
+    "worst_segment_joint_deg": 105.17646058301538
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      45,
+      14.789749980195822
+    ],
+    "reachable": true,
+    "max_position_mm": 402.3990198519733,
+    "max_angle_deg": 71.82266445332046,
+    "worst_segment_joint_deg": 105.17652920197777
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      45,
+      14.854648540800849
+    ],
+    "reachable": true,
+    "max_position_mm": 319.47527412849803,
+    "max_angle_deg": 54.778988155542024,
+    "worst_segment_joint_deg": 49.264296319896694
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      45,
+      15.20778751352414
+    ],
+    "reachable": true,
+    "max_position_mm": 403.6635851195874,
+    "max_angle_deg": 45.850436361891546,
+    "worst_segment_joint_deg": 63.1580036145602
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      45,
+      15.354654719110911
+    ],
+    "reachable": true,
+    "max_position_mm": 398.1011571826528,
+    "max_angle_deg": 47.32731624147913,
+    "worst_segment_joint_deg": 69.50747555401328
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      45,
+      15.406897169236887
+    ],
+    "reachable": true,
+    "max_position_mm": 390.1191559587033,
+    "max_angle_deg": 48.08151717566743,
+    "worst_segment_joint_deg": 49.14785344919865
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      45,
+      15.548786371761036
+    ],
+    "reachable": true,
+    "max_position_mm": 395.52317673240753,
+    "max_angle_deg": 53.875836737239354,
+    "worst_segment_joint_deg": 58.247230885475524
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      45,
+      15.596673212570703
+    ],
+    "reachable": true,
+    "max_position_mm": 414.2950066365371,
+    "max_angle_deg": 80.09547674993571,
+    "worst_segment_joint_deg": 98.78092052700264
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      45,
+      16.048024371359894
+    ],
+    "reachable": true,
+    "max_position_mm": 414.2948343478432,
+    "max_angle_deg": 73.3648289653285,
+    "worst_segment_joint_deg": 106.3559756120879
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      45,
+      16.147354635019042
+    ],
+    "reachable": true,
+    "max_position_mm": 420.48225032077795,
+    "max_angle_deg": 77.46890330633559,
+    "worst_segment_joint_deg": 106.35603430110787
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      45,
+      16.231380391666054
+    ],
+    "reachable": true,
+    "max_position_mm": 426.89582409126575,
+    "max_angle_deg": 80.09547674993155,
+    "worst_segment_joint_deg": 90.73119020613748
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      45,
+      16.695988509317782
+    ],
+    "reachable": true,
+    "max_position_mm": 452.76357015031584,
+    "max_angle_deg": 77.46890330634241,
+    "worst_segment_joint_deg": 106.35589126083819
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      45,
+      16.706869511496144
+    ],
+    "reachable": true,
+    "max_position_mm": 414.8536112839314,
+    "max_angle_deg": 77.46890330633553,
+    "worst_segment_joint_deg": 106.3559626618096
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      45,
+      16.951112839433126
+    ],
+    "reachable": true,
+    "max_position_mm": 420.9888135863616,
+    "max_angle_deg": 57.52238446847995,
+    "worst_segment_joint_deg": 67.43877170948858
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      45,
+      17.199642301568055
+    ],
+    "reachable": true,
+    "max_position_mm": 414.72549930234817,
+    "max_angle_deg": 62.611560988200196,
+    "worst_segment_joint_deg": 51.5662015617741
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      45,
+      17.252822126856323
+    ],
+    "reachable": true,
+    "max_position_mm": 453.31774758959244,
+    "max_angle_deg": 56.177008267723046,
+    "worst_segment_joint_deg": 73.0340936458087
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      48,
+      7.878387159800564
+    ],
+    "reachable": true,
+    "max_position_mm": 84.08025856125043,
+    "max_angle_deg": 59.08943302183668,
+    "worst_segment_joint_deg": 102.65409140102555
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      48,
+      7.878387416365678
+    ],
+    "reachable": true,
+    "max_position_mm": 84.08025856122178,
+    "max_angle_deg": 59.08943302183466,
+    "worst_segment_joint_deg": 102.65409140102878
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      48,
+      7.878387457002722
+    ],
+    "reachable": true,
+    "max_position_mm": 84.08025856123776,
+    "max_angle_deg": 59.08943302184137,
+    "worst_segment_joint_deg": 102.65409140102891
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      48,
+      7.878387521481259
+    ],
+    "reachable": true,
+    "max_position_mm": 84.08025856124927,
+    "max_angle_deg": 59.08943302183883,
+    "worst_segment_joint_deg": 102.65409140102862
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      48,
+      9.741586191158058
+    ],
+    "reachable": true,
+    "max_position_mm": 204.00084148856405,
+    "max_angle_deg": 42.81343748504609,
+    "worst_segment_joint_deg": 91.8444164889907
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      49,
+      7.345352584699041
+    ],
+    "reachable": true,
+    "max_position_mm": 86.54358122488703,
+    "max_angle_deg": 56.230310483600626,
+    "worst_segment_joint_deg": 100.43977753283639
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      49,
+      7.345352849409939
+    ],
+    "reachable": true,
+    "max_position_mm": 86.543581224884,
+    "max_angle_deg": 56.23031048359502,
+    "worst_segment_joint_deg": 100.43977753283355
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      49,
+      7.345352890927595
+    ],
+    "reachable": true,
+    "max_position_mm": 86.54358122486687,
+    "max_angle_deg": 56.23031048359544,
+    "worst_segment_joint_deg": 100.4397775328341
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      49,
+      7.345352957377952
+    ],
+    "reachable": true,
+    "max_position_mm": 86.54358122489823,
+    "max_angle_deg": 56.23031048358985,
+    "worst_segment_joint_deg": 100.43977753283085
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      49,
+      7.353641022419032
+    ],
+    "reachable": true,
+    "max_position_mm": 78.79871323377765,
+    "max_angle_deg": 55.95098464528261,
+    "worst_segment_joint_deg": 100.90331810983011
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      49,
+      7.353642930424414
+    ],
+    "reachable": true,
+    "max_position_mm": 78.79871333550611,
+    "max_angle_deg": 55.950984645283796,
+    "worst_segment_joint_deg": 100.90331810983041
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      49,
+      7.353643392762751
+    ],
+    "reachable": true,
+    "max_position_mm": 78.79871335085241,
+    "max_angle_deg": 55.95098464528277,
+    "worst_segment_joint_deg": 100.90331810983666
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      49,
+      7.353643457551859
+    ],
+    "reachable": true,
+    "max_position_mm": 78.79871335520679,
+    "max_angle_deg": 55.950984645285466,
+    "worst_segment_joint_deg": 100.90331810983044
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      49,
+      7.3536440635278195
+    ],
+    "reachable": true,
+    "max_position_mm": 78.79871337094983,
+    "max_angle_deg": 55.95098464528582,
+    "worst_segment_joint_deg": 100.90331810982455
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      49,
+      7.85925573744358
+    ],
+    "reachable": true,
+    "max_position_mm": 91.84633467434355,
+    "max_angle_deg": 59.12060493594032,
+    "worst_segment_joint_deg": 85.9436692696235
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      49,
+      7.859259416645736
+    ],
+    "reachable": true,
+    "max_position_mm": 91.8463145600153,
+    "max_angle_deg": 59.12060493593556,
+    "worst_segment_joint_deg": 85.94366926962346
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      49,
+      7.859260025762938
+    ],
+    "reachable": true,
+    "max_position_mm": 91.846313415221,
+    "max_angle_deg": 59.12060493594046,
+    "worst_segment_joint_deg": 85.94366926962346
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      49,
+      7.859260182721286
+    ],
+    "reachable": true,
+    "max_position_mm": 91.84631229441999,
+    "max_angle_deg": 59.12060493593641,
+    "worst_segment_joint_deg": 85.94366926962346
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      49,
+      7.859260828736312
+    ],
+    "reachable": true,
+    "max_position_mm": 91.84631287400667,
+    "max_angle_deg": 59.12060493593537,
+    "worst_segment_joint_deg": 85.94366926962347
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      49,
+      8.738676018739094
+    ],
+    "reachable": true,
+    "max_position_mm": 96.9738936068927,
+    "max_angle_deg": 64.45348704316734,
+    "worst_segment_joint_deg": 82.23691281623096
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      49,
+      8.738676260555438
+    ],
+    "reachable": true,
+    "max_position_mm": 96.97389360689691,
+    "max_angle_deg": 64.45348704316675,
+    "worst_segment_joint_deg": 82.23691281623842
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      49,
+      8.738676298654081
+    ],
+    "reachable": true,
+    "max_position_mm": 96.97389360689463,
+    "max_angle_deg": 64.4534870431694,
+    "worst_segment_joint_deg": 82.2369128162353
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      49,
+      8.738676359282957
+    ],
+    "reachable": true,
+    "max_position_mm": 96.97389360689313,
+    "max_angle_deg": 64.45348704316483,
+    "worst_segment_joint_deg": 82.23691281623853
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      49,
+      8.803925267401413
+    ],
+    "reachable": true,
+    "max_position_mm": 113.53373103160845,
+    "max_angle_deg": 66.589572578331,
+    "worst_segment_joint_deg": 88.91444914360918
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      49,
+      8.803927451777815
+    ],
+    "reachable": true,
+    "max_position_mm": 113.53363601310417,
+    "max_angle_deg": 66.5895725783274,
+    "worst_segment_joint_deg": 88.91444841069058
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      49,
+      8.803927980671848
+    ],
+    "reachable": true,
+    "max_position_mm": 113.53363127034869,
+    "max_angle_deg": 66.58957257833072,
+    "worst_segment_joint_deg": 88.91444835472925
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      49,
+      8.803928053598726
+    ],
+    "reachable": true,
+    "max_position_mm": 113.53362588038263,
+    "max_angle_deg": 66.5895725783345,
+    "worst_segment_joint_deg": 88.91444831562465
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      49,
+      8.803928751743477
+    ],
+    "reachable": true,
+    "max_position_mm": 113.53362993510213,
+    "max_angle_deg": 66.58957257833325,
+    "worst_segment_joint_deg": 88.91444830984338
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      49,
+      8.943244284567603
+    ],
+    "reachable": true,
+    "max_position_mm": 194.9487794661801,
+    "max_angle_deg": 39.320076994967714,
+    "worst_segment_joint_deg": 92.173584587884
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      49,
+      9.141428342824492
+    ],
+    "reachable": true,
+    "max_position_mm": 198.2235773792227,
+    "max_angle_deg": 39.23248891124008,
+    "worst_segment_joint_deg": 92.38179329673943
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      49,
+      9.89542166108494
+    ],
+    "reachable": true,
+    "max_position_mm": 206.5901897455788,
+    "max_angle_deg": 42.6202785789164,
+    "worst_segment_joint_deg": 78.053155828039
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      49,
+      10.845411582496652
+    ],
+    "reachable": true,
+    "max_position_mm": 364.47982562973965,
+    "max_angle_deg": 20.67093691459025,
+    "worst_segment_joint_deg": 60.916268134144694
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      49,
+      11.07123644834443
+    ],
+    "reachable": true,
+    "max_position_mm": 215.64053609504847,
+    "max_angle_deg": 50.861622703516865,
+    "worst_segment_joint_deg": 81.12844812855981
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      49,
+      11.265315485496844
+    ],
+    "reachable": true,
+    "max_position_mm": 218.74324399421153,
+    "max_angle_deg": 50.44801618586835,
+    "worst_segment_joint_deg": 78.053155828039
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      50,
+      9.85254372276686
+    ],
+    "reachable": true,
+    "max_position_mm": 120.56995567207814,
+    "max_angle_deg": 71.07739972906366,
+    "worst_segment_joint_deg": 91.91177989861248
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      50,
+      9.852543956401668
+    ],
+    "reachable": true,
+    "max_position_mm": 120.56995567199117,
+    "max_angle_deg": 71.07739972905863,
+    "worst_segment_joint_deg": 91.91177989841127
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      50,
+      9.85254399293906
+    ],
+    "reachable": true,
+    "max_position_mm": 120.56995567196724,
+    "max_angle_deg": 71.07739972906332,
+    "worst_segment_joint_deg": 91.91177989837136
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      50,
+      9.852544051326856
+    ],
+    "reachable": true,
+    "max_position_mm": 120.56995567194643,
+    "max_angle_deg": 71.07739972905917,
+    "worst_segment_joint_deg": 91.91177989832663
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      50,
+      9.853337645998282
+    ],
+    "reachable": true,
+    "max_position_mm": 133.83305101977072,
+    "max_angle_deg": 70.98027966384107,
+    "worst_segment_joint_deg": 89.0933905616951
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      50,
+      9.853340545771678
+    ],
+    "reachable": true,
+    "max_position_mm": 133.83290208904316,
+    "max_angle_deg": 70.9802796638314,
+    "worst_segment_joint_deg": 89.09339056150627
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      50,
+      9.853341094823492
+    ],
+    "reachable": true,
+    "max_position_mm": 133.83289664329925,
+    "max_angle_deg": 70.98027966383626,
+    "worst_segment_joint_deg": 89.09339056149868
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      50,
+      9.853341210251276
+    ],
+    "reachable": true,
+    "max_position_mm": 133.83288797285547,
+    "max_angle_deg": 70.98027966384028,
+    "worst_segment_joint_deg": 89.09339056149362
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      50,
+      9.853341848987656
+    ],
+    "reachable": true,
+    "max_position_mm": 133.83289801378842,
+    "max_angle_deg": 70.98027966383373,
+    "worst_segment_joint_deg": 89.09339056148802
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      50,
+      11.759625533762492
+    ],
+    "reachable": true,
+    "max_position_mm": 383.005793757794,
+    "max_angle_deg": 19.279062258993218,
+    "worst_segment_joint_deg": 59.7518244054804
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      50,
+      12.393115093114424
+    ],
+    "reachable": true,
+    "max_position_mm": 379.12710785021847,
+    "max_angle_deg": 29.070755046914485,
+    "worst_segment_joint_deg": 68.7549354156988
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      50,
+      12.691284551939807
+    ],
+    "reachable": true,
+    "max_position_mm": 226.38798836380568,
+    "max_angle_deg": 60.80290105615957,
+    "worst_segment_joint_deg": 81.12844812855981
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      50,
+      12.859281541953566
+    ],
+    "reachable": true,
+    "max_position_mm": 230.01067037587597,
+    "max_angle_deg": 60.952140221374506,
+    "worst_segment_joint_deg": 78.053155828039
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      50,
+      13.26766718191617
+    ],
+    "reachable": true,
+    "max_position_mm": 396.38518986575554,
+    "max_angle_deg": 29.824548620458526,
+    "worst_segment_joint_deg": 64.3265750359484
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      50,
+      14.376102154783366
+    ],
+    "reachable": true,
+    "max_position_mm": 400.6413675826974,
+    "max_angle_deg": 40.110894063760554,
+    "worst_segment_joint_deg": 62.78653803124966
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      50,
+      15.191724003435143
+    ],
+    "reachable": true,
+    "max_position_mm": 415.5832763705792,
+    "max_angle_deg": 39.67274647643487,
+    "worst_segment_joint_deg": 65.68404558368688
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      50,
+      16.380981049928454
+    ],
+    "reachable": true,
+    "max_position_mm": 450.43731208514646,
+    "max_angle_deg": 53.753216205807206,
+    "worst_segment_joint_deg": 63.44481002256808
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      50,
+      17.268365321626305
+    ],
+    "reachable": true,
+    "max_position_mm": 436.4815995596286,
+    "max_angle_deg": 55.23567986741769,
+    "worst_segment_joint_deg": 66.29652914744918
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.6,
+      0.39
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.29
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.57,
+      0.5
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.39
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.52,
+      0.49
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.5,
+      0.22
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.33
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.47,
+      0.48
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.55
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.43,
+      0.52
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.4,
+      0.53
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.34,
+      0.56
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.26,
+      0.55
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.24,
+      0.57
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.37,
+      0.63
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.46,
+      0.62
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.44,
+      0.22
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.51,
+      0.29
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.42,
+      0.46
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -178,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -178,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -178,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -178,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -90,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -90,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -90,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -90,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -38,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -38,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -38,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": -38,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 0,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 0,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 0,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 0,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 55,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 55,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 55,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 55,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 95,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 95,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 95,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 95,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 135,
+    "tilt": 0,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 135,
+    "tilt": 20,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 135,
+    "tilt": 40,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  },
+  {
+    "mount": [
+      -0.56,
+      0.21
+    ],
+    "yaw": 135,
+    "tilt": 55,
+    "cost": [
+      100000,
+      100000
+    ],
+    "reachable": false
+  }
+]

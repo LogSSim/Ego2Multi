@@ -1,0 +1,23 @@
+{
+  "task": "lemon",
+  "trained_embodiments": [
+    "xarm7",
+    "arx_r5",
+    "panda",
+    "ur5e"
+  ],
+  "checkpoint": "/opt/ego2multi/workspace/others/humanego/setting2_arx_20261203/lemon/paper/latest.pt",
+  "sha256": "03bf1b2b71d7e894371cc8bf7467fd3811daa16ef4dbce317ec5a69167e360ce",
+  "source_manifest_sha256": "476515be60615ac7035ef2801f6ca0ecd94f289b792c732bc8a684528ff8b1e6",
+  "checkpoint_sha256": "03bf1b2b71d7e894371cc8bf7467fd3811daa16ef4dbce317ec5a69167e360ce",
+  "robots": [
+    "xarm7",
+    "arx_r5",
+    "panda",
+    "ur5e"
+  ],
+  "raw_marker_manifest_sha256": "476515be60615ac7035ef2801f6ca0ecd94f289b792c732bc8a684528ff8b1e6",
+  "dataset_manifest_sha256": "c3cd3f71af52fa956d29abfcbe8d632fffc050557040a5dd0b74ed6fb86d0471",
+  "epochs": 48,
+  "steps": 8976
+}

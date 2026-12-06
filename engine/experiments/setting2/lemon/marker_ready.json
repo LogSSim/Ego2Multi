@@ -1,0 +1,65 @@
+{
+  "task": "lemon",
+  "checkpoint": "/opt/ego2multi/workspace/others/humanego/setting2_arx_20261203/lemon/marker/policy.pt",
+  "sha256": "eee3a141fccbc5c9ba77d8922dec6586318f2ba98445c6596e811066ab7ea6d4",
+  "checkpoint_sha256": "eee3a141fccbc5c9ba77d8922dec6586318f2ba98445c6596e811066ab7ea6d4",
+  "robots": [
+    "xarm7",
+    "arx_r5",
+    "panda",
+    "ur5e"
+  ],
+  "manifest": "/opt/ego2multi/workspace/data/humanego/setting2_arx_20261203/lemon/four_arx_r5/marker_pinch/manifest.json",
+  "manifest_sha256": "8dd967658ecc98300d3d8f8b280aa4385c5c5abafe9a3fb853ab27d0b232980b",
+  "epochs": 48,
+  "steps": 8976,
+  "trained_embodiments": [
+    "xarm7",
+    "arx_r5",
+    "panda",
+    "ur5e"
+  ],
+  "arm_token_indices": {
+    "xarm7": 1,
+    "arx_r5": 2,
+    "panda": 3,
+    "ur5e": 4
+  },
+  "action_representation": {
+    "schema": "pinch_center_marker_v1",
+    "action_layout": "marker XYZ pinch center, rotation 6D, binary grasp",
+    "free_tcp_to_pinch_m": [
+      -0.002073,
+      0.000832,
+      0.01297
+    ],
+    "native_tcp_to_pinch_m": {
+      "xarm7": [
+        -0.002073,
+        0.000832,
+        0.01297
+      ],
+      "arx_r5": [
+        -0.002073,
+        0.000832,
+        0.01297
+      ],
+      "panda": [
+        -0.002073,
+        0.000832,
+        0.01297
+      ],
+      "ur5e": [
+        -0.002073,
+        0.000832,
+        0.01297
+      ]
+    },
+    "offset_frame": "local TCP: lateral X, forward Y, right-handed Z",
+    "free_offset_source": "LEMON_OFFSET_TCP_M, median policy TCP-to-object offset from 49 training recordings",
+    "native_offset_source": "LEMON_OFFSET_TCP_M in original prepare/build-model inward pad calibration",
+    "hand_state_frame": "pinch center; object-relative hand positions also translated",
+    "images": "unchanged paired FIX/right-side arm-removed RGB and virtual gripper",
+    "rotation_and_grasp": "unchanged"
+  }
+}

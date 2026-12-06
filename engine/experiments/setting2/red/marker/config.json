@@ -1,0 +1,29 @@
+{
+  "initialization": "random",
+  "architecture_metadata_sha256": "004b41d68b06787a611ecae2bdcdb2416c417b72d76bf445b68378d2442e05c7",
+  "stats_source": "native training trajectory positions only",
+  "embodiment_conditioning": "native_arm_one_hot_v1",
+  "data_manifest_sha256": "5467b1fea3e7f109c4b783e8dc14de0dbdc1730b4bd7c1b5a4f9f37fed41d30d",
+  "profiles_sha256": "3e0a8a90db9c33daaa96ab51b0a3fcb5d8cb9caea4496c2b5571cd25575ab64b",
+  "seed": 7,
+  "epochs": 48,
+  "batch": 64,
+  "lr": 0.0002,
+  "layouts": [
+    "fix",
+    "fix_right",
+    "fix_right_masked",
+    "fix_right_front_dropout"
+  ],
+  "selection": "fixed final EMA epoch",
+  "right_rgbd_pose": "right_aligned_depth_center_v1",
+  "front_augmentation": {
+    "dual_view_probabilities": {
+      "fix_right": 0.6,
+      "fix_right_masked": 0.25,
+      "fix_right_front_dropout": 0.15
+    },
+    "mask": "random black rectangle held for the replay",
+    "dropout": "front rgb zeroed and excluded from geometry"
+  }
+}

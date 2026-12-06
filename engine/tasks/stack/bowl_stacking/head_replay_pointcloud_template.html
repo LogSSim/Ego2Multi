@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>叠碗回放 · 点云、骨架与路径点</title>
+<style>
+  :root { color-scheme: dark; background:#09111c; color:#edf5ff; font:13px/1.5 system-ui,sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; }
+  header { padding:12px 17px; background:#152539; }
+  h1 { margin:0; font-size:19px; }
+  #subtitle { margin-top:4px; color:#bacce1; }
+  .bar { display:flex; flex-wrap:wrap; align-items:center; gap:7px 11px; padding:8px 14px;
+         background:#122033; border-bottom:1px solid #31465c; }
+  .bar label { display:flex; gap:5px; align-items:center; }
+  .bar button,.bar select { border:1px solid #45617f; border-radius:5px; color:#edf5ff;
+                            background:#1d344d; min-height:29px; padding:3px 8px; font:inherit; }
+  button:enabled { cursor:pointer; }
+  button:enabled:hover { background:#294964; }
+  button:disabled,select:disabled { opacity:.45; }
+  button:focus-visible,select:focus-visible,input:focus-visible { outline:2px solid #7bd5c5; outline-offset:2px; }
+  #clip { max-width:min(390px,77vw); }
+  #seek { min-width:100px; flex:1; accent-color:#72dbd2; }
+  .canvases { display:grid; grid-template-columns:1fr 1fr; gap:1px; height:clamp(340px,calc(100vh - 268px),730px); }
+  .panel { position:relative; min-width:0; overflow:hidden; }
+  canvas { width:100%; height:100%; display:block; background:#070f19; cursor:grab; touch-action:none; }
+  canvas:active { cursor:grabbing; }
+  .badge { pointer-events:none; position:absolute; top:10px; left:11px; background:#122033e6;
+           padding:5px 8px; border-radius:4px; font-size:12px; }
+  .right .badge { color:#9aedca; }
+  #frameDetails { min-height:36px; padding:8px 14px; background:#152539; color:#dcecff; }
+  #error { margin:0; padding:7px 14px; background:#40232d; color:#ffc4bd; }
+  #error:empty { display:none; }
+  footer { padding:8px 14px; color:#bacce1; }
+  @media(max-width:760px){
+    .canvases { height:auto; grid-template-columns:1fr; }
+    .panel { height:340px; }
+  }
+</style>
+</head>
+<body>
+<header><h1>叠碗回放 · 点云、骨架与路径点</h1><div id="subtitle"></div></header>
+<nav class="bar" aria-label="选择片段或动作时刻">
+  <label>片段 <select id="clip"></select></label>
+  <button id="closed">闭爪</button><button id="lifted">起抬</button>
+  <button id="opened">松爪</button><button id="end">末帧</button>
+  <button id="focusFrame">重点帧</button>
+</nav>
+<div class="bar">
+  <button id="previous" aria-label="上一帧">◀</button><button id="play">播放</button>
+  <button id="next" aria-label="下一帧">▶</button>
+  <label>速度 <select id="speed"><option value="1">1×</option><option value=".5">0.5×</option><option value=".25">0.25×</option></select></label>
+  <input id="seek" type="range" min="0" max="0" aria-label="查看源帧"><span id="frameLabel"></span>
+</div>
+<div class="bar">
+  <label><input type="checkbox" id="hands" checked>双目拟合手骨架</label>
+  <label><input type="checkbox" id="hawor">HaWoR 骨架</label>
+  <label><input type="checkbox" id="referenceHand">右侧叠加手骨架</label>
+  <label><input type="checkbox" id="jaws" checked>夹爪骨架</label>
+  <label><input type="checkbox" id="waypoints" checked>提取路径点</label>
+  <label><input type="checkbox" id="actual" checked>仿真实际轨迹</label>
+  <label><input type="checkbox" id="background" checked>场景点云</label>
+</div>
+<div class="bar">
+  <button id="camera">同帧相机视角</button><button id="markerView">固定 marker 视角</button>
+  <button id="oblique">斜视</button><button id="focus">聚焦夹爪</button>
+  <span>紫色开爪 · 橙色闭爪 · 绿色仿真实际路径 · 红点当前中心</span>
+</div>
+<p id="error" role="alert"></p>
+<main class="canvases">
+  <section class="panel"><canvas id="real" aria-label="真实 HEAD 点云"></canvas>
+    <div class="badge">真实 HEAD 实测深度 · 青色手骨架 · 黄色虚拟夹爪</div></section>
+  <section class="panel right"><canvas id="simulation" aria-label="同帧 MuJoCo 点云"></canvas>
+    <div class="badge">MuJoCo 深度 · 黄色实际夹爪骨架</div></section>
+</main>
+<div id="frameDetails" aria-live="polite"></div>
+<footer>拖动同步旋转 · Shift 或右键拖动平移 · 滚轮缩放 · 左右方向键逐帧。两边使用桌面 marker 坐标系。</footer>
+<script type="application/json" id="recordings">POINTCLOUD_REPLAY_PAYLOAD</script>
+<script>
+(() => {
+  'use strict';
+  const el=id=>document.getElementById(id);
+  const enabled=id=>el(id).checked;
+  const source=el('recordings');
+  const clips=JSON.parse(source.textContent);
+  source.remove();
+  const segments=[[0,1,2,3,4],[0,5,6,7,8],[0,9,10,11,12],[0,13,14,15,16],[0,17,18,19,20]];
+  const frameAxes=['#ff6a70','#65e891','#7cb9ff'];
+  const colors={open:'#a48aff',closed:'#ffa450',actual:'#65f49b',hand:'#46dfec',
+                hawor:'#e38add',jaws:'#ffe28b',current:'#ff6370'};
+  const state={clip:clips[0],frames:[],index:0,frame:null,assets:null,cache:new Map(),
+    sequence:0,playToken:0,playing:false,follow:false,reference:null,pivot:null,
+    yaw:.36,pitch:-.21,zoom:1.22,pan:[0,0],drag:null};
+
+  const center=pose=>pose.slice(0,3).map(row=>row[3]);
+  const valid=point=>Array.isArray(point)&&point.length===3&&point.every(Number.isFinite);
+  function transform(matrix,x,y,z){
+    return matrix.slice(0,3).map(row=>row[0]*x+row[1]*y+row[2]*z+row[3]);
+  }
+  function view(canvas){
+    const {width,height}=canvas.getBoundingClientRect(),ratio=Math.min(window.devicePixelRatio||1,1.65);
+    const w=Math.max(1,Math.round(width*ratio)),h=Math.max(1,Math.round(height*ratio));
+    if(canvas.width!==w||canvas.height!==h){
+      canvas.width=w;
+      canvas.height=h;
+    }
+    const ctx=canvas.getContext('2d');
+    ctx.setTransform(ratio,0,0,ratio,0,0);
+    ctx.fillStyle='#080f19';
+    ctx.fillRect(0,0,width,height);
+    return {ctx,width,height};
+  }
+  function projector(width,height) {
+    const matrix=state.follow?state.frame.world_to_head:state.reference;
+    const K=state.clip.K,[imW,imH]=state.clip.image_size;
+    const scale=Math.min(width/imW,height/imH);
+    const anchor=transform(matrix,...state.pivot);
+    const cy=Math.cos(state.yaw),sy=Math.sin(state.yaw),cp=Math.cos(state.pitch),sp=Math.sin(state.pitch);
+    return (x,y,z)=>{
+      const p=transform(matrix,x,y,z);
+      const u=p[0]-anchor[0],v=p[1]-anchor[1],w=p[2]-anchor[2];
+      const xx=cy*u+sy*w,zz=-sy*u+cy*w;
+      const zz2=sp*v+cp*zz+anchor[2];
+      if(zz2<=.015)return null;
+      const screenX=scale*(K[0][0]*(xx+anchor[0])/zz2+K[0][2]-imW/2);
+      const screenY=scale*(K[1][1]*(cp*v-sp*zz+anchor[1])/zz2+K[1][2]-imH/2);
+      return [width/2+state.pan[0]+screenX*state.zoom,height/2+state.pan[1]+screenY*state.zoom,zz2];
+    };
+  }
+  function line(ctx,points,project,color,width=2,dash=false){
+    ctx.beginPath();
+    ctx.strokeStyle=color;
+    ctx.lineWidth=width;
+    ctx.setLineDash(dash?[3,3]:[]);
+    let active=false;
+    for(const point of points){
+      const pos=valid(point)?project(...point):null;
+      if(!pos||Math.max(Math.abs(pos[0]),Math.abs(pos[1]))>50000){ active=false; continue; }
+      if(active)ctx.lineTo(pos[0],pos[1]);
+      else ctx.moveTo(pos[0],pos[1]);
+      active=true;
+    }
+    ctx.stroke();
+    ctx.setLineDash([]);
+  }
+  function dot(ctx,point,project,color,radius){
+    if(!valid(point))return;
+    const p=project(...point);
+    if(!p)return;
+    ctx.beginPath();
+    ctx.arc(p[0],p[1],radius,0,2*Math.PI);
+    ctx.fillStyle=color;
+    ctx.fill();
+  }
+  function skeleton(ctx,joints,project,color){
+    if(!joints)return;
+    for(const link of segments){
+      const points=link.map(index=>joints[index]);
+      line(ctx,points,project,'#102030',4.1);
+      line(ctx,points,project,color,2);
+    }
+    for(const joint of joints)dot(ctx,joint,project,color,1.9);
+  }
+  function drawOverlays(ctx,project,isReal){
+    const frame=state.frame,path=state.clip.trace;
+    if(!isReal&&enabled('actual'))line(ctx,path.actual_xyz,project,colors.actual,2);
+    if(enabled('waypoints')){
+      for(let index=1;index<path.command_xyz.length;index++){
+        line(ctx,path.command_xyz.slice(index-1,index+1),project,
+             path.closed[index]?colors.closed:colors.open,isReal?2:1.25,!isReal);
+      }
+      for(let i=Math.max(0,frame.i-4);i<Math.min(path.command_xyz.length,frame.i+5);i++){
+        dot(ctx,path.command_xyz[i],project,path.closed[i]?colors.closed:colors.open,1.8);
+      }
+    }
+    if(isReal||enabled('referenceHand')){
+      if(enabled('hands'))skeleton(ctx,frame.hand,project,colors.hand);
+      if(enabled('hawor'))skeleton(ctx,frame.hawor,project,colors.hawor);
+    }
+    const pose=isReal?frame.command:frame.executed;
+    const jaw=isReal?frame.virtual_gripper:frame.replay_gripper;
+    if(enabled('jaws')){
+      for(const edge of jaw)line(ctx,edge,project,colors.jaws,isReal?1.9:2.3,isReal);
+    }
+    const tcp=center(pose);
+    for(const [axis,color] of frameAxes.entries()){
+      line(ctx,[tcp,tcp.map((coord,i)=>coord+.047*pose[i][axis])],project,color,1.7);
+    }
+    dot(ctx,tcp,project,'#111b27',7);
+    dot(ctx,tcp,project,colors.current,4);
+  }
+  function drawCloud(canvas,asset,isReal){
+    const {ctx,width,height}=view(canvas);
+    const project=projector(width,height);
+    const show=enabled('background')?asset.count:asset.local;
+    const points=[];
+    for(let i=0;i<show;i++){
+      const j=3*i;
+      const p=project(asset.xyz[j],asset.xyz[j+1],asset.xyz[j+2]);
+      if(p&&p[0]>-3&&p[1]>-3&&p[0]<width+3&&p[1]<height+3)points.push([i,p]);
+    }
+    points.sort((a,b)=>b[1][2]-a[1][2]);
+    for(const [i,p] of points){
+      const j=3*i, r=i<asset.local?2.3:1.7;
+      ctx.fillStyle=`rgb(${asset.rgb[j]},${asset.rgb[j+1]},${asset.rgb[j+2]})`;
+      ctx.fillRect(p[0]-r/2,p[1]-r/2,r,r);
+    }
+    drawOverlays(ctx,project,isReal);
+  }
+  function render(){
+    if(!state.frame||!state.assets)return;
+    drawCloud(el('real'),state.assets[0],true);
+    drawCloud(el('simulation'),state.assets[1],false);
+  }
+  async function decompress(item){
+    const buffer=Uint8Array.from(atob(item.data),value=>value.charCodeAt(0));
+    const bytes=await new Response(new Blob([buffer]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer();
+    if(bytes.byteLength!==9*item.count)throw Error('点云数据长度错误');
+    return {count:item.count,local:item.local,
+      xyz:Float32Array.from(new Int16Array(bytes,0,3*item.count),value=>value*.00025),
+      rgb:new Uint8Array(bytes,6*item.count,3*item.count)};
+  }
+  function assets(frame){
+    if(state.cache.has(frame.i))return state.cache.get(frame.i);
+    const pending=Promise.all([decompress(frame.real),decompress(frame.simulation)]);
+    state.cache.set(frame.i,pending);
+    while(state.cache.size>6)state.cache.delete(state.cache.keys().next().value);
+    return pending;
+  }
+  async function display(index){
+    const token=++state.sequence;
+    state.index=Math.max(0,Math.min(index,state.frames.length-1));
+    const frame=state.frames[state.index],clip=state.clip;
+    el('seek').value=state.index;
+    try{
+      const data=await assets(frame);
+      if(token!==state.sequence)return;
+      state.frame=frame;
+      state.assets=data;
+      el('error').textContent='';
+      const count=clip.full?'':` · 关键帧 ${state.index+1}/${state.frames.length}`;
+      el('frameLabel').textContent=`源帧 ${frame.i} / ${clip.source_frames-1}${count}`;
+      const a=center(frame.command),b=center(frame.executed);
+      const difference=Math.hypot(...a.map((value,i)=>value-b[i]))*1000;
+      const xyz=a.map(value=>(1000*value).toFixed(1)).join(', ');
+      el('frameDetails').textContent=`${frame.time_s.toFixed(3)} s · 开合指令 ${frame.closed?'闭合':'打开'} · 目标 XYZ [${xyz}] mm · 仿真实际中心偏差 ${difference.toFixed(2)} mm · 仿真上碗抬升 ${frame.lift_mm.toFixed(1)} mm`;
+      el('previous').disabled=state.index===0;
+      el('next').disabled=state.index===state.frames.length-1;
+      render();
+    }catch(error){
+      if(token!==state.sequence)return;
+      stop();
+      el('error').textContent=error.message;
+    }
+  }
+  function stop(){
+    state.playing=false;
+    state.playToken++;
+    el('play').textContent='播放';
+  }
+  function jump(sourceFrame){
+    stop();
+    const at=state.frames.findIndex(frame=>frame.i===sourceFrame);
+    if(at>=0)display(at);
+  }
+  async function tick(token) {
+    if(!state.playing||token!==state.playToken)return;
+    const next=state.index+1;
+    if(next>=state.frames.length){stop();return;}
+    const previous=state.frames[state.index];
+    const delay=1000*(state.frames[next].time_s-previous.time_s)/Number(el('speed').value);
+    const start=performance.now();
+    await display(next);
+    if(state.playing&&token===state.playToken){
+      setTimeout(()=>tick(token),Math.max(0,delay-(performance.now()-start)));
+    }
+  }
+  function play(){
+    if(!state.clip.full)return;
+    if(state.playing){stop();return;}
+    state.playing=true;
+    el('play').textContent='暂停';
+    const token=++state.playToken;
+    if(state.index>=state.frames.length-1)display(0).then(()=>tick(token));
+    else tick(token);
+  }
+  function select(id){
+    stop();
+    state.clip=clips.find(item=>item.id===id);
+    state.frames=state.clip.frames;
+    state.cache.clear();
+    state.frame=null;
+    state.assets=null;
+    state.follow=false;
+    state.pan=[0,0];
+    state.yaw=.36;
+    state.pitch=-.21;
+    state.zoom=1.22;
+    const focus=state.frames.find(frame=>frame.i===state.clip.focus);
+    state.reference=focus.world_to_head;
+    state.pivot=center(focus.command);
+    el('seek').max=state.frames.length-1;
+    el('play').disabled=!state.clip.full;
+    el('speed').disabled=!state.clip.full;
+    el('lifted').textContent=state.clip.lifted?'起抬':'最高处';
+    el('subtitle').textContent=`${state.clip.id} · ${state.clip.label} · 固定下碗 · 手掌跟随 · ${state.clip.source_frames} 个源帧`;
+    jump(state.clip.focus);
+  }
+  function setView(follow,yaw,pitch,zoom){
+    state.follow=follow;
+    state.yaw=yaw;
+    state.pitch=pitch;
+    state.zoom=zoom;
+    state.pan=[0,0];
+    render();
+  }
+
+  for(const clip of clips){
+    el('clip').add(new Option(`${clip.id} · ${clip.label} · ${clip.full?'逐帧':'关键帧'}`,clip.id));
+  }
+  el('clip').onchange=event=>select(event.target.value);
+  el('seek').oninput=event=>{stop();display(Number(event.target.value));};
+  el('previous').onclick=()=>{stop();display(state.index-1);};
+  el('next').onclick=()=>{stop();display(state.index+1);};
+  el('play').onclick=play;
+  for(const [control,stage] of [['closed','close'],['lifted','lift'],['opened','open'],['end','end']]){
+    el(control).onclick=()=>jump(state.clip.markers[stage]);
+  }
+  el('focusFrame').onclick=()=>jump(state.clip.focus);
+  el('camera').onclick=()=>setView(true,0,0,1);
+  el('markerView').onclick=()=>setView(false,0,0,1);
+  el('oblique').onclick=()=>setView(false,.36,-.21,1.22);
+  el('focus').onclick=()=>{
+    if(!state.frame)return;
+    state.pivot=center(state.frame.command);
+    state.zoom=2.8;
+    state.pan=[0,0];
+    const {width,height}=el('real').getBoundingClientRect();
+    const p=projector(width,height)(...state.pivot);
+    if(p)state.pan=[width/2-p[0],height/2-p[1]];
+    render();
+  };
+  for(const id of ['hands','hawor','referenceHand','jaws','waypoints','actual','background']){
+    el(id).onchange=render;
+  }
+  for(const id of ['real','simulation']){
+    const canvas=el(id);
+    canvas.oncontextmenu=event=>event.preventDefault();
+    canvas.onpointerdown=event=>{
+      state.drag={x:event.clientX,y:event.clientY,move:event.shiftKey||event.button===2};
+      canvas.setPointerCapture(event.pointerId);
+    };
+    canvas.onpointermove=event=>{
+      if(!state.drag)return;
+      const dx=event.clientX-state.drag.x,dy=event.clientY-state.drag.y;
+      if(state.drag.move){
+        state.pan[0]+=dx;
+        state.pan[1]+=dy;
+      }else{
+        state.yaw+=dx*.007;
+        state.pitch=Math.max(-1.56,Math.min(1.56,state.pitch+dy*.007));
+      }
+      state.drag.x=event.clientX;
+      state.drag.y=event.clientY;
+      render();
+    };
+    for(const name of ['pointerup','pointercancel'])canvas.addEventListener(name,()=>{state.drag=null;});
+    canvas.addEventListener('wheel',event=>{
+      event.preventDefault();
+      state.zoom=Math.max(.2,Math.min(10,state.zoom*Math.exp(-event.deltaY*.001)));
+      render();
+    },{passive:false});
+  }
+  window.addEventListener('resize',render);
+  window.addEventListener('keydown',event=>{
+    if(['INPUT','SELECT','BUTTON'].includes(document.activeElement.tagName))return;
+    if(event.key==='ArrowLeft')el('previous').click();
+    if(event.key==='ArrowRight')el('next').click();
+    if(event.code==='Space'){event.preventDefault();play();}
+  });
+  select(clips[0].id);
+})();
+</script>
+</body>
+</html>
