@@ -1,6 +1,6 @@
 # Camera mounts
 
-Both mounts use the ZED Mini V7 open head ring and its adjustable M6 tilt joint. The repository includes the generators, design parameters, geometry reports, and preview images. The printable meshes are in the separate `Ego2Multi-hardware-meshes.zip` archive.
+Both mounts use the ZED Mini V7 open head ring and its adjustable M6 tilt joint. Print the shared head ring and the cradle for your camera at 100% scale in millimetres. [Download the printable STL archive](https://github.com/LogSSim/Ego2Multi/releases/download/camera-mount-v1/Ego2Multi-hardware-meshes.zip)
 
 | Mount | Printable STL paths under `hardware/` | Assembly guide |
 | --- | --- | --- |
@@ -11,7 +11,7 @@ The published geometry reports cover computational checks. Both designs still re
 
 ## Restore the meshes
 
-Extract the archive into the repository root so its `hardware/` paths match the source layout.
+Extract the archive into the repository root so its `hardware/` paths match the source layout. The `optional_fit_checks/` meshes are for fit checks before printing the full assembly.
 
 ```bash
 python -m zipfile -e /path/to/Ego2Multi-hardware-meshes.zip .

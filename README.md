@@ -17,15 +17,26 @@
 
 **Ego2Multi trains multi-view robot policies from human demonstrations recorded with a single head-mounted RGB-D camera.** It maps 3D trajectories and gripper actions into a shared tabletop marker frame, then replays them in MuJoCo to render calibrated side views. A dual-view flow-matching policy learns from synchronized observations with shared action labels. Arm inpainting and a virtual-gripper overlay give the policy a consistent visual representation across human, simulated, and robot views.
 
+## From a head-mounted camera to a robot policy
+
+1. **Print and assemble the camera mount.** Use the shared head ring and the cradle for your camera. The STL download and assembly instructions cover ZED Mini and RealSense D435. [Camera mount guide](hardware/README.md)
+2. **Record a demonstration.** Fix a measured AprilTag to the table and record the task from the head-mounted ZED. The recorder saves synchronized stereo RGB, left-aligned depth in metres, calibration and device timestamps to `episode.hdf5`. [Recorder source](ego2multi/record_zed.py) · [Capture commands](docs/workflows/reproduction.md#2-record-a-demonstration)
+3. **Extract marker-frame actions.** Convert the capture to per-frame files, estimate camera poses relative to the tag, then follow the processing skill for 3D pinch tracking, gripper pose and opening, arm removal and virtual-gripper rendering. Keep the timestamp and validity of each 10D action. [Processing skill](engine/shared/demonstration_pipeline/SKILL.md) · [Preprocessing steps](docs/workflows/reproduction.md#3-process-the-demonstration)
+4. **Replay in MuJoCo.** Fit a metric scene from a clear RGB-D frame and replay the marker-frame trajectory. Render a fixed side camera at the same timestamps as the recorded head view. [Real-to-Sim steps](docs/workflows/reproduction.md#4-build-the-scene-and-render-the-side-view)
+5. **Train and evaluate.** Pair the processed head view with the rendered side view and shared actions for dual-view flow matching. Simulation experiments also use fully rendered pairs. [Training workflows](docs/workflows/reproduction.md#5-train-and-evaluate-the-policy)
+6. **Deploy with two real cameras.** Run the frozen policy on fixed front and side views, transform its marker-frame targets to the robot base, and execute them with the robot's IK and gripper interface. [Deployment interface](docs/workflows/reproduction.md#6-connect-the-real-robot)
+
+The current release contains the recorder, preprocessing components, and experiment code. New captures need task configuration and the external perception weights. The paper's datasets, policy checkpoints, and xArm/ARX R5 deployment runner are outside this release. [Inputs and release coverage](docs/workflows/reproduction.md)
+
 ## Benchmarks
 
 The paper evaluates three tasks: 🍋 **lemon into a ring**, 🟥 **red block into a bowl**, and 🧱 **block stacking**. These results use the paper's hardest front-view occlusion condition in simulation and its physical occlusion condition on real robots.
 
 | Evaluation | Training replay | Single-view Marker | Ego2Multi |
 | --- | --- | ---: | ---: |
-| Simulation · Zero-shot cross-embodiment transfer (Fig. 3) | Standalone gripper replay, then transfer to four simulated arms | 8.1% | **76.6%** |
-| Simulation · Mixed-embodiment co-training (Fig. 5) | Joint training on replay from four simulated robot embodiments | 13.8% | **84.2%** |
-| Physical xArm and ARX R5 · Fig. 4 | Standalone gripper replay, then transfer to physical robots | 14.2% | **70.8%** |
+| Simulation · Zero-shot cross-embodiment transfer (Fig. 4) | Standalone gripper replay, then transfer to four simulated arms | 8.1% | **76.6%** |
+| Simulation · Mixed-embodiment co-training (Fig. 6) | Joint training on replay from four simulated robot embodiments | 13.8% | **84.2%** |
+| Physical xArm and ARX R5 · Fig. 5 | Recorded head view paired with standalone-gripper side replay | 14.2% | **70.8%** |
 
 Both simulation experiments evaluate xArm7, Franka Panda, UR5e, and ARX R5. The bundled co-training results table covers **14,400** closed-loop trials across three tasks, four robots, three policy variants, and four test conditions. The paper reports **76.7%** overall on the physical robots across clear and occluded views. [Mixed-embodiment co-training results (CSV)](results/setting2_success_rates.csv)
 
@@ -73,15 +84,11 @@ python -m ego2multi doctor --workflow sim-eval --task lemon --strict \
 
 The preflight flags configure the checks. The workflow scripts resolve their own runtime paths and verify artifacts during execution. [Mixed-embodiment co-training guide](docs/workflows/setting2.md) · [Hybrid-view training](docs/workflows/hybrid/README.md) · [Zero-shot cross-embodiment transfer scripts](engine/experiments/setting1/)
 
-## Camera hardware
-
-The hardware guide covers the adjustable head mount, printable parts, and assembly for ZED Mini and RealSense D435. The repository includes generator scripts, design parameters, and previews. Printable meshes are distributed in a separate optional archive. [Camera mount guide](hardware/README.md)
-
 ## Repository map
 
 | Path | Contents |
 | --- | --- |
-| [`ego2multi/`](ego2multi/) | Workflow browser, preflight checks, and experiment workspace setup |
+| [`ego2multi/`](ego2multi/) | ZED recorder, workflow browser, preflight checks, and workspace setup |
 | [`engine/`](engine/README.md) | Task implementations, experiment scripts, shared code, models and scene assets |
 | [`docs/`](docs/) | Workflow guides, dependency snapshots, and provenance |
 | [`hardware/`](hardware/) | CAD generators, geometry reports, and assembly guides |
