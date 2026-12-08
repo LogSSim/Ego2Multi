@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Zero-Shot Transfer from Human Egocentric Demonstrations<br>to Multi-View Robot Manipulation</strong></p>
 
-<p align="center"><a href="https://logssim.github.io/Ego2Multi-website/"><strong>Project page</strong></a></p>
+<p align="center"><a href="https://logssim.github.io/Ego2Multi-website/"><strong>Project page</strong></a> · <a href="https://arxiv.org/abs/2612.09895"><strong>arXiv</strong></a></p>
 
 <p align="center">
   <a href="#quick-start"><img alt="Quick start" src="docs/assets/badge-quick-start.png" height="32"></a>
